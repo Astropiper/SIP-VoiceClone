@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>语音信息合成｜三条训练路线</title>
+<style>
+:root{color-scheme:light;--paper:#f7f3e9;--ink:#172c2a;--muted:#415754;--line:#a2afa5;--light:#fffcf4;--main:#005a46;--soft:#e4f2e8;--stop:#8c3827;--warm:#fae9e1;--ash:#ecefe9;--u:.5rem}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}header,main,footer{max-width:72rem;margin:auto;padding:calc(3*var(--u)) clamp(1rem,4vw,3rem)}header{border-top:.65rem solid var(--main);padding-top:calc(5*var(--u))}h1,h2,h3{font-family:"Noto Serif CJK SC",serif;line-height:1.35}h1{font-size:clamp(2.1rem,5vw,3.8rem);margin:.3em 0}h2{font-size:clamp(1.45rem,3.6vw,2rem);margin:0 0 .65em}h3{font-size:1.12rem;margin:.65em 0 .35em}p{margin:.4em 0 .8em}.eyebrow,.lane-title{font-weight:750;letter-spacing:.04em;color:var(--main)}header p{max-width:56rem}.note{border-left:.25rem solid var(--main);background:var(--soft);padding:.65rem 1rem}.small,small{color:var(--muted);font-size:.875rem}nav{display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;margin-top:1.25rem}a{color:#004d3e;text-underline-offset:.18em}a:focus-visible{outline:.16rem solid var(--main);outline-offset:.2rem}.route,.reference{padding:1.45rem 0 1.65rem;border-top:1px solid var(--line);scroll-margin-top:1rem}.route-main{border-top:.3rem solid var(--main)}.badge{display:inline-block;vertical-align:middle;font:700 .8rem/1.35 "Noto Sans CJK SC",sans-serif;padding:.25rem .55rem;margin:.2rem 0 .2rem .25rem;border:1px solid currentColor}.closed{color:var(--stop);background:var(--warm)}.held{color:var(--ink);background:var(--ash)}.active{color:var(--main);background:var(--soft)}.flow{list-style:none;display:flex;align-items:stretch;gap:1.6rem;padding:0;margin:.45rem 0 1rem}.flow li{position:relative;flex:1 1 0;min-width:0;background:var(--light);border:1px solid var(--line);border-top:.21rem solid var(--main);padding:.66rem .72rem}.flow li:not(:last-child)::after{content:'→';position:absolute;left:calc(100% + .15rem);width:1.35rem;text-align:center;top:50%;transform:translateY(-50%);color:var(--main);font-weight:bold}.flow li.pending{border-top-style:dashed;background:var(--ash)}.flow li.stop{border-top-color:var(--stop);background:var(--warm)}.flow strong,.flow small{display:block}.flow small{margin-top:.25rem}.next{border-left:.22rem solid var(--stop);padding:.4rem .85rem;background:var(--light)}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:.75rem 0}.metrics article{padding:.72rem .9rem;background:var(--light);border-left:.2rem solid var(--main)}.metrics h3{margin:0 0 .35rem}.metrics p{margin:0}.checklist{margin:.4rem 0;padding-left:1.45rem}.checklist li{margin:.5rem 0}.sources{display:flex;gap:.25rem 1.3rem;flex-wrap:wrap;padding-left:1.35rem}code{font-size:.91em}@media(max-width:44rem){.flow{flex-direction:column;gap:1.38rem}.flow li:not(:last-child)::after{content:'↓';width:1.25rem;top:100%;left:50%;transform:translateX(-50%)}.metrics{grid-template-columns:1fr}}@media print{body{background:white}header,main,footer{padding:1rem}nav{display:none}.flow,.metrics,.next{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">项目路线图 · 三条路线分别走到哪里</p>
+  <h1>先会还原，再学读稿</h1>
+  <p class="note"><strong>用“大家晚上好”理解差别：</strong>还原时给一段主播录音，①提取声音特征，③配合固定发声器把特征变回声音。读稿时只给文字，②替①产生同一类特征，交给已经验收的③。<strong>准备顺序是先定①、再验③、最后练②；真正读新稿时不再需要原录音或①。</strong></p>
+  <p class="small">“维”是每个时间格里的数字个数；“内部宽度”不是输出维数。图里的后续步骤是条件计划，不是已定开跑任务。</p>
+  <nav aria-label="跳到路线"><a href="#direct">直连路线</a><a href="#scratch">从头预训练</a><a href="#distill">蒸馏路线</a><a href="#interface">尺寸与读稿接口</a><a href="#evaluation">评测清单</a></nav>
+</header>
+<main>
+<section class="route route-main" id="direct">
+  <h2>路线 C · 直接用现成模型 <span class="badge active">当前主线</span> <span class="badge closed">③已练完，未放行</span></h2>
+  <p>固定项目内的中文 HuBERT（修订版 <code>fce03754</code>），不改它的参数；让③学会用它提取的录音信息还原主播。</p>
+  <h3 class="lane-title">用已有录音训练与还原：已运行</h3>
+  <ol class="flow" aria-label="直连还原流程">
+    <li><strong>主播录音</strong><small>机筛保留 20,304 段 · 40.36 小时 · 773 场；不等逐段人工听审。</small></li>
+    <li><strong>① 固定中文 HuBERT</strong><small>12 层、12 头；16 千赫输入，每 20 毫秒输出 768 维。无需预训练。</small></li>
+    <li><strong>③ 只训练还原层</strong><small>768 → 内部宽度 128、4 个残差块 → 100 维频谱；目标来自同一段原音。</small></li>
+    <li><strong>固定发声器 → 还原音</strong><small>Vocos 把频谱变成 24 千赫录音；不重新训练它。</small></li>
+  </ol>
+  <p><strong>全量实测：</strong>3 轮、30,456 步，累计约 19 分 41 秒；拿去评测的是第 24,000 步，不是末步。旧版对照用 43 段训练、取第 10,000 步。两版训练量和步数都不同，不把差异全归给数据量。</p>
+  <div class="metrics">
+    <article><h3>开发题：部分变好</h3><p>旧→新频谱误差 0.7013 → 0.4781；「补1」机器转写出入 3/64 → 0/64。用户听新版仍觉得略闷、轻微电音、音色不对；真实频谱重新发声更接近原音。</p></article>
+    <article><h3>封存题：不放行</h3><p>一场的同一原件，9 段、30.968 秒；旧→新机器转写出入 <strong>10/103 → 17/103</strong>，声音相似分数中位数 <strong>0.629 → 0.608</strong>；音高与频谱虽有改善，不能抵消退步。不推断跨场表现。</p></article>
+  </div>
+  <p class="next"><strong>现在只做：</strong>盲听已指定的随机两段和最差两段（去重后），写清哪些问题来自字词、音色或电音；只用开发材料定位和设计后续改进，不用已开封句反复选存档，不自动加步数。</p>
+  <h3 class="lane-title">只给新稿读出来：③听评通过后才做</h3>
+  <ol class="flow" aria-label="直连读稿的条件流程">
+    <li class="pending"><strong>新文字</strong><small>训练时另有同句录音，供固定①出答案。</small></li>
+    <li class="pending"><strong>② 拟输出 768 维</strong><small>每 20 毫秒一格；建议先复用 4＋4 层文本模型。输入文字，训练目标是①的特征。</small></li>
+    <li class="pending"><strong>接同版③及发声器</strong><small>核对来源、宽度、首格时间及长度，现有合成入口会拒绝直连③存档。</small></li>
+    <li class="pending"><strong>新稿声音</strong><small>短句与自然长段均需验收；未实现直连接入，未开训。</small></li>
+  </ol>
+</section>
+<section class="route" id="scratch">
+  <h2>路线 A · 从头预训练 <span class="badge closed">已关闭，不续跑</span></h2>
+  <h3 class="lane-title">①先学保住字音：已试过两种教法</h3>
+  <ol class="flow" aria-label="从头预训练流程">
+    <li><strong>主播录音</strong><small>扩量试验用 118.739 小时；转写只给后面的文字监督试验。</small></li>
+    <li><strong>① 从随机参数开始</strong><small>遮住一段再猜：6 层／256 维。另试汉字监督 6 层／256 维，拼音监督 10 层／512 维；均为约 20 毫秒一格。</small></li>
+    <li class="stop"><strong>内容检查未能放行</strong><small>遮罩版 2 万步后，③还原小样的补1只识别成「啊」。汉字和拼音两轮都停在①的文字检查。</small></li>
+    <li class="pending"><strong>如果将来重开</strong><small>①先过线并固定；③重练对应输入宽度（256 或 512）；③盲听合格后，②再学预测同一类特征。</small></li>
+  </ol>
+  <p><strong>怎么验①：</strong>汉字版 4 万步末点 <strong>57.34%</strong>，门槛 ≤35%；拼音版 4.5 万步末点 <strong>38.73%</strong>，门槛 ≤25%。都是同七条未练开发录音直接读出、逐句取平均；不经过③，也不能和还原音字错率排在一张成绩表里。</p>
+  <p class="next"><strong>当前没有后续开跑计划。</strong>老自训及遮罩扩量版做过③的小样；后来两轮文字监督没有做③和音色听评。保留原始记录和评分勘误，不拿关闭路线挡主线。</p>
+</section>
+<section class="route" id="distill">
+  <h2>路线 B · 让小模型跟学 <span class="badge held">保留 2 万步版作对照</span></h2>
+  <h3 class="lane-title">训练时有老师，使用时只留小模型</h3>
+  <ol class="flow" aria-label="蒸馏训练流程">
+    <li><strong>同一段录音给两边</strong><small>老师是固定中文 HuBERT：12 层、768 维；学生学老师提供的特征，不更新老师。</small></li>
+    <li><strong>① 留小模型</strong><small>6 层、4 头、256 维、每 20 毫秒一格。保留第 20,000 步，不继续加练。</small></li>
+    <li><strong>③ 配自己的还原层</strong><small>输入 256、内部宽度 128、4 个残差块，输出 100 维频谱。43 段、1 万步的小样已测。</small></li>
+    <li class="pending"><strong>如果启用备用路线</strong><small>固定 2 万步的①，才用新料训配套③；③听评通过后，②输出该①的 256 维特征。</small></li>
+  </ol>
+  <p><strong>怎么验：</strong>经过③还原再用固定识别器。2 万步版训练句 1/13、「补1」9/64（14.06%）；4 万步版「补1」约 17.2%，没带来收益。旧挑法选出第 1,000 步，补1达到 100%；这说明遮罩预测误差不能代替听清楚。训练句 ≤15%、补1 ≤35% 是旧小样检查线，不是正式放行线。</p>
+  <p class="next"><strong>现在只留作比较，不排训练。</strong>蒸馏③、直连③各吃不同来源的特征，不能混用；即使某两版宽度碰巧相同，来源仍要一致。</p>
+</section>
+<section class="reference" id="interface">
+  <h2>共同接口：②预测的不是频谱</h2>
+  <ol class="flow" aria-label="声学尺寸与时间规格">
+    <li><strong>①／②的声音特征</strong><small>20 毫秒一格。直连 768 维；蒸馏 256 维；自训随具体存档为 256 或 512 维。</small></li>
+    <li><strong>③对齐时间再还原</strong><small>100 维对数梅尔频谱，约 10.67 毫秒一格；用原音的频谱当训练答案。</small></li>
+    <li><strong>固定 Vocos 发声</strong><small>本地固定配置：8 层、内部宽度 512；输出 24 千赫音频。只用于发声，不更新参数。</small></li>
+  </ol>
+  <p><strong>②代码默认，不是直连实测：</strong>文字读入 4 层、逐格预测 4 层；内部宽度 256，4 个注意力头，前馈宽度 1,024，丢弃率 0.1。用同句原音经①产生的特征和末帧停止标记作答案，只练②。默认生成最多 500 格（约 10 秒），停止分数达到 0.5 才主动停；长段单列上限和触顶记录，不能把截断算成通过。直连若沿用这套内部宽度，②仍须输出 768 维。固定 HuBERT 的首格中心是 12.46875 毫秒；本地自训基线是 12.5 毫秒。步距相同不意味着接口能混用。</p>
+</section>
+<section class="reference" id="evaluation">
+  <h2>评测清单：一道题，分开查三件事</h2>
+  <ol class="checklist">
+    <li><strong>先固定题目：</strong>开发题保留补1，再从未参加训练的场次固定短句和自然长段；记录句子编号、场次、时长、原音与人工核对文字。开发题用来选，未开封题用来验；已开封的封存片段仅复盘，不调参。补2约 0.77 秒，只作辅助。</li>
+    <li><strong>③同句四路听：</strong>原音／用真实频谱重新发声／旧版／新版。匹配响度，新旧顺序打乱；分开记字词、是否像主播、发闷或电音，并标出发生位置。两种重新发声都差，先查共同的发声链；真实频谱清楚、预测版不清楚，再查①到③的链，不凭一个症状断定根因。</li>
+    <li><strong>机器分数只辅助定位：</strong>字错率是（增字＋删字＋改字）除以人工核对的参考字数，并报分子分母；若参照仍是机器转写，只叫“转写出入”。用同一独立的主播参考，比较声音相似度与首、中、尾表现，并保留最差片段。频谱误差、音高差及高频能量只辅助定位，不用一个加权分抵消字词或身份退步。</li>
+    <li><strong>②先分清是“没读对”还是“没停对”：</strong>同一句以同一个③输出两版：用①从原音提取的特征，和②只看文字预测的特征。分别记逐格特征误差、停止判断误差、自由生成长度相差多少格、触顶条数／总条数；试听短句与自然长段首中尾，记漏读、重复、异常停顿或换音色。只有②那版变差，先查文字和生成过程。</li>
+    <li><strong>放行与留档：</strong>开跑卡先写版本、数据、评测题、预算、停止条件和不得退步项。结尾保存每次判断的原始数字、存档、同题试听和失例。③需确认字句清楚、像主播、无明显电音后才推进②；取消的是训练录音逐段听审，不是对模型输出的听评。</li>
+  </ol>
+</section>
+</main>
+<footer class="reference">
+  <h2>参数与结果来源</h2>
+  <ul class="sources">
+    <li><a href="三路线节点总结.md">节点总结</a></li><li><a href="从零训练复盘.md">从零训练复盘</a></li><li><a href="../../实验/直接与蒸馏对照/evidence.json">小样同题核验</a></li><li><a href="../../实验/还原全量直连-001/evidence.json">全量直连核验</a></li><li><a href="../../实验/还原封存测评-001/结果.md">封存测评结果</a></li><li><a href="../../实验/还原封存测评-001/判法.md">封存判法</a></li><li><a href="report.md">训练验收与留档</a></li><li><a href="../../tts-env/src/SIP-VoiceClone/configs/model_config.json">文本与频谱模型默认配置</a></li><li><a href="../../tts-env/src/SIP-VoiceClone/tts/text.py">文字生成实现</a></li><li><a href="../../tts-env/src/SIP-VoiceClone/tts/mel.py">频谱实现</a></li><li><a href="../../tts-env/vocos-hf/files/config.yaml">发声器固定配置</a></li>
+  </ul>
+</footer>
+</body>
+</html>

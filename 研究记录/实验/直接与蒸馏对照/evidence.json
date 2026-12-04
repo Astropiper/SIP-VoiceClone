@@ -1,0 +1,429 @@
+{
+  "task": "①直接使用 HuBERT 与①蒸馏后，各配对应③的同句对照",
+  "generated_date": "2026-12-03",
+  "verification": {
+    "replay": "用每条路线标明的①和③在处理器上重新生成；本页四条还原音频与对应原产物逐字节一致。浏览服务对每条音频复核 SHA-256 才加载。",
+    "recognition": "固定千问语音识别 1.7B（模型/ASR-project-verified-001）。直连两条用本页相同指纹的文件复测；蒸馏读取各文件原有评分。两边均按 gate_asr.py 的去标点规则，与同一段原音的识别文本比较。"
+  },
+  "remote": {
+    "host": "5090-1",
+    "project_root": "/data/wsl/语音信息合成/",
+    "read_only_method": "SSH 只读；checkpoint 内嵌元数据用只读 CPU python 读取：docker run --rm --network none --entrypoint /usr/bin/python3 -v <project>:/<project>:ro <image> -c 'torch.load(path, map_location=\"cpu\", weights_only=False)'",
+    "torch_version": "2.11.0+cu130",
+    "container_image_sha256": "sha256:647d7bb04632b49ff12a9716856f087cfb8171f4f42d9d11f8f06b5c1c3399b4"
+  },
+  "hubert": {
+    "role": "直连对照臂的冻结特征源；蒸馏臂的教师",
+    "repo": "TencentGameMate/chinese-hubert-base",
+    "revision": "fce0375452b1dd6c080ac3248d423d4d037bc831",
+    "local_dir": "模型/chinese-hubert-base-fce03754",
+    "content_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+    "pinned_constants_source": "实验/编码器蒸馏-001/src/tts/hubert.py (HUBERT_REPO / HUBERT_REVISION / HUBERT_WEIGHT_SHA256 / HUBERT_CONFIG_BLOB_SHA1 / HUBERT_PREPROCESSOR_BLOB_SHA1)",
+    "weights": {
+      "file": "模型/chinese-hubert-base-fce03754/pytorch_model.bin",
+      "sha256_measured": "2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+      "sha256_pinned": "2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+      "match": true
+    },
+    "config": {
+      "file": "模型/chinese-hubert-base-fce03754/config.json",
+      "git_blob_sha1_measured": "ff578cc6320e2cea57f4fa2f15809e8a6dc3d466",
+      "git_blob_sha1_pinned": "ff578cc6320e2cea57f4fa2f15809e8a6dc3d466",
+      "match": true,
+      "hidden_size": 768,
+      "num_hidden_layers": 12,
+      "num_attention_heads": 12,
+      "vocab_size": 32,
+      "model_type": "hubert"
+    },
+    "preprocessor": {
+      "file": "模型/chinese-hubert-base-fce03754/preprocessor_config.json",
+      "git_blob_sha1_measured": "409547bbb99588f69a603019a707505610fa38d3",
+      "git_blob_sha1_pinned": "409547bbb99588f69a603019a707505610fa38d3",
+      "match": true,
+      "sampling_rate": 16000
+    },
+    "frame": {
+      "first_frame_seconds": 0.01246875,
+      "frame_step_seconds": 0.02,
+      "dim": 768,
+      "note": "来自 src/tts/hubert.py 的 HUBERT_FIRST_FRAME_SECONDS / HUBERT_FRAME_STEP_SECONDS / HUBERT_DIM；linear-probe.json 中 hubert 的 first_frame_seconds=0.01246875、frame_step_seconds=0.02、dim=768 与之相符。"
+    }
+  },
+  "manifests_and_configs": {
+    "conclusion": "两边的③使用相同训练与开发清单、训练配方及模型配置文件。实际③分别从零训练，输入宽度随①变为 768 或 256；比较的是同训练条件下的完整还原路线，不是只替换权重却共用同一套③。",
+    "train_manifest": {
+      "path": "实验/首轮-001/训练清单-合并审核-001/train.jsonl",
+      "sha256_measured": "18924e42ef975b73a35ee495e0420f2d13dbbcd837faf20f3232ce9eef63a19f",
+      "segments": 43,
+      "used_by": [
+        "实验/编码器小样对照-001/probe/hubert/mel/training_config.json (train_manifest)",
+        "实验/编码器蒸馏-001/gate-last/mel/training_config.json (train_manifest)",
+        "实验/编码器蒸馏-001/gate.py (AUDIT)"
+      ]
+    },
+    "dev_manifest": {
+      "path": "实验/首轮-001/无配乐还原-001/dev.jsonl",
+      "sha256_measured": "3d23812040f08d81a5a7f7c16729ab380487dfa9b60f767a769538d8e3ee8977",
+      "used_by": [
+        "实验/编码器小样对照-001/probe/hubert/mel/training_config.json (valid_manifest)",
+        "实验/编码器蒸馏-001/gate-last/mel/training_config.json (valid_manifest)",
+        "实验/编码器蒸馏-001/gate.py (DEV)"
+      ]
+    },
+    "embedded_manifest_sha256_check": {
+      "probe_hubert_checkpoint": [
+        "18924e42ef975b73a35ee495e0420f2d13dbbcd837faf20f3232ce9eef63a19f",
+        "3d23812040f08d81a5a7f7c16729ab380487dfa9b60f767a769538d8e3ee8977"
+      ],
+      "gate_last_checkpoint": [
+        "18924e42ef975b73a35ee495e0420f2d13dbbcd837faf20f3232ce9eef63a19f",
+        "3d23812040f08d81a5a7f7c16729ab380487dfa9b60f767a769538d8e3ee8977"
+      ],
+      "training_config_both_same": true
+    },
+    "model_config": {
+      "path_direct": "程序/SIP-VoiceClone/configs/model_config.json",
+      "path_distilled": "实验/编码器蒸馏-001/src/configs/model_config.json",
+      "sha256_both": "aec09b6d312b4d0a0c22d0848f0a57d636ea60bbb79d84256d93a1214e30f349",
+      "match": true,
+      "decoder_config_from_checkpoint": {
+        "direct_probe_hubert": {"acoustic_dim": 768, "width": 128, "layers": 4},
+        "distilled_gate_last": {"acoustic_dim": 256, "width": 128, "layers": 4}
+      }
+    },
+    "shared_recipe": {
+      "updates": 10000,
+      "batch_size": 1,
+      "accumulate": 1,
+      "lr": 0.0002,
+      "weight_decay": 0.01,
+      "seed": 0,
+      "workers": 0,
+      "log_every": 250,
+      "eval_every": 250,
+      "no_plot": true,
+      "device_used": "cuda:0 (训练)；render 用 CPU"
+    },
+    "note_on_encoder_pretrain_manifests": {
+      "text": "蒸馏 encoder 自身预训练 (实验/编码器蒸馏-001/model) 用的是全库清单与固定开发集，和两臂的③闸门清单不同；这是上游阶段，不用于两臂对照饲料。",
+      "encoder_pretrain_train_manifest": {
+        "path": "实验/全库训练数据-001/train.jsonl",
+        "sha256_measured": "2244237a8089688f64a07d10ff2066b3ac23dcc889da63297c8802950ea4dfc2"
+      },
+      "encoder_pretrain_dev_manifest": {
+        "path": "实验/首轮-001/批次人工放行-001/dev.jsonl",
+        "sha256_measured": "a1f997d3df405ab0a6149b47f000dd31d4ccaf1fb2918002133208ddb0f629c0"
+      }
+    }
+  },
+  "renderers": {
+    "direct": {
+      "path": "实验/编码器小样对照-001/render_probe.py",
+      "cpu_only": true,
+      "command_shape": "python3 -B -u render_probe.py hubert",
+      "check": "load_hubert(HUBERT, cpu) → encoder.content_id；_load_mel_decoder(probe/hubert/mel/last.pt, cpu) → decoder_id；不同则 SystemExit('decoder was trained on a different encoder')。",
+      "output": "probe/hubert/hubert-train1.wav, probe/hubert/hubert-heldout.wav, probe/hubert/probe.json",
+      "note": "脚本要求 probe/hubert/mel/last.pt 已存在且 probe.json 不存在；本次只读核验，未运行。"
+    },
+    "distilled": {
+      "path": "实验/编码器蒸馏-001/gate.py",
+      "command_shape": "python3 gate.py <stage1-checkpoint> <output-dir> (本次为 model/last.pt → gate-last/)",
+      "train_then_render": "先 train-mel 10000 步（与直连同清单同配方），再 CPU 渲染 train1/补1/补2 的 predicted 与 reference。",
+      "check": "load_frozen_encoder(encoder_path, cpu) → encoder_id；_load_mel_decoder(out/mel/last.pt, cpu) → decoder_id；不同则 SystemExit('gate decoder was trained on a different encoder')。",
+      "output": "gate-last/gate.json, gate-last/{train1,补1,补2}-{predicted,reference}.wav",
+      "note": "本次只读核验，未运行。"
+    }
+  },
+  "arms": {
+    "direct_probe_hubert": {
+      "label": "①直连 HuBERT 冻结特征 → 同配方③ Mel 解码器",
+      "experiment_dir": "实验/编码器小样对照-001/",
+      "probe_summary_file": "实验/编码器小样对照-001/probe/hubert/probe.json",
+      "probe_summary": {
+        "mode": "hubert",
+        "updates": 10000,
+        "training_clips": 43,
+        "encoder": "hubert",
+        "first_validation_loss": 1.1080500630206835,
+        "last_validation_loss": 0.7013600974157111,
+        "best_validation_loss": 0.6961781244592065
+      },
+      "checkpoints": {
+        "last": {
+          "file": "实验/编码器小样对照-001/probe/hubert/mel/last.pt",
+          "sha256": "ca39ff482d21302e96b6586b565ff20727044a00318deded2a508f2f9eb6d6f0",
+          "embedded": {
+            "version": 1,
+            "stage": "train-mel",
+            "update": 10000,
+            "epoch": 232,
+            "best_loss": 0.6961781244592065,
+            "encoder_sha256": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+            "model_config": {"acoustic_dim": 768, "width": 128, "layers": 4},
+            "settings_updates": 10000
+          }
+        },
+        "best": {
+          "file": "实验/编码器小样对照-001/probe/hubert/mel/best.pt",
+          "sha256": "ca81a18855655285d3f374ada0dd9dc18ca66e039ab8b5cf68d67823a3126709",
+          "embedded": {
+            "stage": "train-mel",
+            "update": 6500,
+            "best_loss": 0.6961781244592065,
+            "encoder_sha256": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+            "model_config": {"acoustic_dim": 768, "width": 128, "layers": 4}
+          }
+        },
+        "note": "两存档 encoder_sha256 都是同一 HuBERT content_id；render_probe.py 用的是 last.pt。"
+      },
+      "validation": {
+        "source": "实验/编码器小样对照-001/probe/hubert/mel/metrics.jsonl",
+        "split": "validation",
+        "n_validation_records": 40,
+        "first": {"update": 250, "loss": 1.1080500630206835, "best_checkpoint": true},
+        "best": {"update": 6500, "loss": 0.6961781244592065, "best_checkpoint": true},
+        "final": {"update": 10000, "loss": 0.7013600974157111, "best_checkpoint": false}
+      },
+      "dimensions": {
+        "encoder_dim": 768,
+        "decoder_acoustic_dim": 768,
+        "decoder_width": 128,
+        "decoder_layers": 4,
+        "mel_frames_train1": null,
+        "mel_frames_heldout": null,
+        "note": "维度取自 checkpoint 内嵌 model_config 与 linear-probe.json 的 hubert.dim=768；linear-probe.json 给 train1/训练句 mel_frames=228/197/369、heldout=1020，但 probe/hubert 渲染 wav 的帧数未另行解码统计。"
+      },
+      "renders": [
+        {
+          "tag": "train1",
+          "file": "实验/编码器小样对照-001/probe/hubert/hubert-train1.wav",
+          "sha256": "c580b9632bf7d91fbe1e2bec52f5244be1a53714811fefe700583edc1654a905",
+          "audio": {"samplerate": 24000, "channels": 1, "frames": 58112, "duration_seconds": 2.4213},
+          "source_file": "实验/首轮-001/适配/真实首轮/clips/r004/2af02ad8f251eb5f.flac",
+          "source_sha256": "5bcb027893d155f1f5e4541c69c0032b8e5571e5bf04c6403cb069389e1311b1",
+          "mel_error": 0.27604570984840393,
+          "expected_text_from_manifest": "我再把再把压画质压缩一下呢。",
+          "asr_text": "我再把再把压画质压缩一下呢。",
+          "cer": 0.0
+        },
+        {
+          "tag": "heldout",
+          "file": "实验/编码器小样对照-001/probe/hubert/hubert-heldout.wav",
+          "sha256": "67a193ec75b668547ccfce483b1cbef10f43b3198dc796ecceaacca987ae4f65",
+          "audio": {"samplerate": 24000, "channels": 1, "frames": 260864, "duration_seconds": 10.8693},
+          "source_file": "实验/首轮-001/无配乐还原-001/heldout/dev1.flac",
+          "source_sha256": "82a5a66160a0bd62b925e84b5c1eb49daf7d9c6201946e8c9b5593cda54f903d",
+          "mel_error": 0.6981921195983887,
+          "expected_text_from_manifest": null,
+          "asr_text": "本来是说有很多人要来的，啊，这个也要来，那个也要来，然后这个也要来，那个也要来，然后我就提交了嘛，提交完之后，大家又说，哎呀，这个没抢到票，那个没抢到票。",
+          "cer": 0.046875
+        }
+      ],
+      "asr_status": {
+        "method": "用固定千问语音识别 1.7B 对本页两条直连音频实测，复用 gate_asr.py 的音量与字错率计算。参考是蒸馏记录里同一条原音的识别文本；训练句 0/13，补1 3/64。"
+      },
+      "linear_probe_reference": {
+        "file": "实验/编码器小样对照-001/linear-probe.json",
+        "file_heldout": "实验/编码器小样对照-001/linear-probe-heldout.json",
+        "note": "线性探针相对误差（同一段补1、同一岭回归与时间切分）：HuBERT 0.8835，旧① 1.0354，本轮① 1.0324；出处 实验/编码器蒸馏-001/探针结论.md。这是选教师的证据，不是本表渲染的 CER。"
+      }
+    },
+    "distilled_gate_last": {
+      "label": "③HuBERT 蒸馏 encoder（第 20000 步）→ 同配方 Mel 解码器 gate-last",
+      "experiment_dir": "实验/编码器蒸馏-001/",
+      "gate_file": "实验/编码器蒸馏-001/gate-last/gate.json",
+      "gate_result_file": "实验/编码器蒸馏-001/gate-last/gate-result.json",
+      "gate_summary": {
+        "encoder": "实验/编码器蒸馏-001/model/last.pt",
+        "updates": 10000,
+        "first_validation_loss": 1.0960542010475711,
+        "last_validation_loss": 0.8404862257393805,
+        "best_validation_loss": 0.7991583391492343,
+        "encoder_sha256": "c52a4fd8f9bd28e25392e8616628e41c0c058e7510ba352bcf08d0879ec72377",
+        "passed": true
+      },
+      "upstream_encoder": {
+        "file": "实验/编码器蒸馏-001/model/last.pt",
+        "sha256": "c52a4fd8f9bd28e25392e8616628e41c0c058e7510ba352bcf08d0879ec72377",
+        "embedded": {
+          "version": 1,
+          "stage": "pretrain",
+          "update": 20000,
+          "epoch": 1,
+          "best_loss": 0.05516344734977158,
+          "model_config": {"conv_channels": 128, "dim": 256, "layers": 6, "heads": 4, "ff_dim": 1024, "teacher_layers": 4, "dropout": 0.1},
+          "settings": {"updates": 20000, "batch_size": 4, "lr": 0.0002, "weight_decay": 0.01, "seed": 0, "manifest_sha256": ["2244237a8089688f64a07d10ff2066b3ac23dcc889da63297c8802950ea4dfc2", "a1f997d3df405ab0a6149b47f000dd31d4ccaf1fb2918002133208ddb0f629c0"]}
+        },
+        "sha_matches_gate_encoder_sha256": true,
+        "pretrain_validation": {
+          "source": "实验/编码器蒸馏-001/model/metrics.jsonl",
+          "n_validation_records": 20,
+          "first": {"update": 1000, "loss": 0.1114201720382245, "regression_loss": 0.05516344734977158, "distill_loss": 0.05625375263603791, "content_check_passed": true},
+          "best_by_loss": {"update": 1000, "loss": 0.1114201720382245, "regression_loss": 0.05516344734977158},
+          "final": {"update": 20000, "loss": 0.2797859901527189, "regression_loss": 0.24184031176538962, "distill_loss": 0.037945677324215756, "content_check_passed": true},
+          "note": "报告中的『开发回归最低 0.0552（第 1000 步）』是 regression_loss/best.pt 的 best_loss，不是 gate 的 CER；20 次验证内容检查全过（实验/编码器蒸馏-001/报告.md）。"
+        },
+        "train_loss_first_to_final": {"update_250_loss": 0.48980008194004543, "update_250_distill_loss": 0.17134158402543004, "update_20000_loss": 0.25014669532309297, "update_20000_distill_loss": 0.030676248314346285}
+      },
+      "checkpoints": {
+        "last": {
+          "file": "实验/编码器蒸馏-001/gate-last/mel/last.pt",
+          "sha256": "cc2e5f8c5b7f005738e48bdf337cab828a5965cdb901eca98a72db6ceddcfb31",
+          "embedded": {
+            "stage": "train-mel",
+            "update": 10000,
+            "epoch": 232,
+            "best_loss": 0.7991583391492343,
+            "encoder_sha256": "c52a4fd8f9bd28e25392e8616628e41c0c058e7510ba352bcf08d0879ec72377",
+            "model_config": {"acoustic_dim": 256, "width": 128, "layers": 4},
+            "settings_updates": 10000
+          }
+        },
+        "best": {
+          "file": "实验/编码器蒸馏-001/gate-last/mel/best.pt",
+          "sha256": "e335b06fbd9230e21da14fea13b84639adb807139e087186cd4482291a3e3007",
+          "embedded": {
+            "stage": "train-mel",
+            "update": 3500,
+            "best_loss": 0.7991583391492343,
+            "encoder_sha256": "c52a4fd8f9bd28e25392e8616628e41c0c058e7510ba352bcf08d0879ec72377",
+            "model_config": {"acoustic_dim": 256, "width": 128, "layers": 4}
+          }
+        },
+        "note": "gate-last 用的是 last.pt（第 10000 步）；best.pt 是第 3500 步，未用于 gate-last 渲染。"
+      },
+      "validation": {
+        "source": "实验/编码器蒸馏-001/gate-last/mel/metrics.jsonl",
+        "split": "validation",
+        "n_validation_records": 40,
+        "first": {"update": 250, "loss": 1.0960542010475711, "best_checkpoint": true},
+        "best": {"update": 3500, "loss": 0.7991583391492343, "best_checkpoint": true},
+        "final": {"update": 10000, "loss": 0.8404862257393805, "best_checkpoint": false}
+      },
+      "dimensions": {
+        "encoder_dim": 256,
+        "decoder_acoustic_dim": 256,
+        "decoder_width": 128,
+        "decoder_layers": 4,
+        "note": "取自 checkpoint 内嵌 model_config 与 gate-last/mel/model_config.json。"
+      },
+      "renders": [
+        {
+          "tag": "train1",
+          "predicted": {"file": "实验/编码器蒸馏-001/gate-last/train1-predicted.wav", "sha256": "6d160ea47a7c870d0185406f88fa0164397bf4460601597011c0a8df6b8c77dc", "audio": {"samplerate": 24000, "channels": 1, "frames": 58112, "duration_seconds": 2.4213}},
+          "reference": {"file": "实验/编码器蒸馏-001/gate-last/train1-reference.wav", "sha256": "10d495548bcd7e14eb42897edd2601756642b880c136d59444385411ec35323f"},
+          "source_file": "实验/首轮-001/适配/真实首轮/clips/r004/2af02ad8f251eb5f.flac",
+          "source_sha256": "5bcb027893d155f1f5e4541c69c0032b8e5571e5bf04c6403cb069389e1311b1",
+          "mel_error": 0.3138567805290222,
+          "asr": {
+            "source_file": "gate-result.json",
+            "original_text": "我再把再把压画质压缩一下呢。",
+            "reference_mel_text": "我再把再把压画质压缩一下呢。",
+            "predicted_text": "我再把再把压画质压缩一下吧。",
+            "cer_predicted": 0.07692307692307693,
+            "cer_reference_mel": 0.0
+          }
+        },
+        {
+          "tag": "补1",
+          "predicted": {"file": "实验/编码器蒸馏-001/gate-last/补1-predicted.wav", "sha256": "452d4469e3d52b8e4b9874be25df2fe78f61ad5c9a6ac07cd1135288dc2248ea", "audio": {"samplerate": 24000, "channels": 1, "frames": 260864, "duration_seconds": 10.8693}},
+          "reference": {"file": "实验/编码器蒸馏-001/gate-last/补1-reference.wav", "sha256": "02f37c3c96d7f206639574763bcf5d796d85c0278dd44027b7f41e0e10c58224"},
+          "source_file": "实验/首轮-001/无配乐还原-001/heldout/dev1.flac",
+          "source_sha256": "82a5a66160a0bd62b925e84b5c1eb49daf7d9c6201946e8c9b5593cda54f903d",
+          "mel_error": 0.8408612012863159,
+          "asr": {
+            "source_file": "gate-result.json",
+            "original_text": "本来是说有很多人要来的啊，这个要来，那个要来，然后这个也要来，那个也要来，然后我就提交了嘛。提交完了之后，大家又说：“哎呀，这个没抢到票，那个没抢到票。”",
+            "reference_mel_text": "本来是说有很多人要来的啊，这个要来，那个要来，然后这个也要来，那个也要来，然后我就提交了嘛。提交完了之后，大家又说：“哎呀，这个没抢到票，那个也没抢到票。”",
+            "predicted_text": "本来是说有很多要来的，啊，这个要来，那个要来，然后这里也要来，那里也要来，然后我就提交了嘛，提交完之后，他们说哎呀，这个没抢到票，这个也没抢到票。",
+            "cer_predicted": 0.140625,
+            "cer_reference_mel": 0.015625
+          }
+        },
+        {
+          "tag": "补2",
+          "predicted": {"file": "实验/编码器蒸馏-001/gate-last/补2-predicted.wav", "sha256": "564994110e78f3db4385ab5565316f574fcd8a933aa5c575eaf5e05c4076392f", "audio": {"samplerate": 24000, "channels": 1, "frames": 18432, "duration_seconds": 0.768}},
+          "reference": {"file": "实验/编码器蒸馏-001/gate-last/补2-reference.wav", "sha256": "a9600c3927f38e7e3ffc4cd4d6d2a172c2d44017a919759d52f93f766c3dcaa6"},
+          "source_file": "实验/首轮-001/无配乐还原-001/heldout/dev2.flac",
+          "source_sha256": "07109a9679f37eb9cb44643f73de3c0735ad22ea0b4ccb01c28440a582d54e2a",
+          "mel_error": 0.8350132703781128,
+          "asr": {
+            "source_file": "gate-result.json",
+            "original_text": "对，不是说。",
+            "reference_mel_text": "对，不是说。",
+            "predicted_text": "百哥说。",
+            "cer_predicted": 0.75,
+            "cer_reference_mel": 0.0
+          }
+        }
+      ],
+      "asr_status": {
+        "has_certified_asr_json": true,
+        "file": "实验/编码器蒸馏-001/gate-last/gate-result.json",
+        "method": "gate_asr.py：每段与自身原音同次识别，CER = 编辑距离/参考字数（去标点 NFKC）。",
+        "passed": true,
+        "pass_rule": "train1 CER<=0.15、补1 CER<=0.35；补2 无门槛（0.768 秒，0.75 不作判据）。",
+        "note": "gate-result.json 的 passed=true 来自 gate_asr.py 的 zip(results,(0.15,0.35,1.0))，补2 上限 1.0。"
+      }
+    }
+  },
+  "sha256_index": {
+    "note": "所有 sha256 均在 5090-1 上用 sha256sum 实测；checkpoint 内嵌 encoder_sha256 与对应文件 sha256 一致。",
+    "raw_audio": {
+      "实验/首轮-001/适配/真实首轮/clips/r004/2af02ad8f251eb5f.flac": "5bcb027893d155f1f5e4541c69c0032b8e5571e5bf04c6403cb069389e1311b1",
+      "实验/首轮-001/无配乐还原-001/heldout/dev1.flac": "82a5a66160a0bd62b925e84b5c1eb49daf7d9c6201946e8c9b5593cda54f903d",
+      "实验/首轮-001/无配乐还原-001/heldout/dev2.flac": "07109a9679f37eb9cb44643f73de3c0735ad22ea0b4ccb01c28440a582d54e2a"
+    },
+    "rendered_audio": {
+      "实验/编码器小样对照-001/probe/hubert/hubert-train1.wav": "c580b9632bf7d91fbe1e2bec52f5244be1a53714811fefe700583edc1654a905",
+      "实验/编码器小样对照-001/probe/hubert/hubert-heldout.wav": "67a193ec75b668547ccfce483b1cbef10f43b3198dc796ecceaacca987ae4f65",
+      "实验/编码器蒸馏-001/gate-last/train1-predicted.wav": "6d160ea47a7c870d0185406f88fa0164397bf4460601597011c0a8df6b8c77dc",
+      "实验/编码器蒸馏-001/gate-last/train1-reference.wav": "10d495548bcd7e14eb42897edd2601756642b880c136d59444385411ec35323f",
+      "实验/编码器蒸馏-001/gate-last/补1-predicted.wav": "452d4469e3d52b8e4b9874be25df2fe78f61ad5c9a6ac07cd1135288dc2248ea",
+      "实验/编码器蒸馏-001/gate-last/补1-reference.wav": "02f37c3c96d7f206639574763bcf5d796d85c0278dd44027b7f41e0e10c58224",
+      "实验/编码器蒸馏-001/gate-last/补2-predicted.wav": "564994110e78f3db4385ab5565316f574fcd8a933aa5c575eaf5e05c4076392f",
+      "实验/编码器蒸馏-001/gate-last/补2-reference.wav": "a9600c3927f38e7e3ffc4cd4d6d2a172c2d44017a919759d52f93f766c3dcaa6"
+    },
+    "checkpoints": {
+      "模型/chinese-hubert-base-fce03754/pytorch_model.bin": "2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+      "模型/chinese-hubert-base-fce03754/config.json": "f6bd1bdef239518d022edcef31243acf344a2afa33d5428e16f221cac09cbcd0",
+      "模型/chinese-hubert-base-fce03754/preprocessor_config.json": "dcd684124d06722947939d41ea6ae58dbf10968c60a11a29f23ddc602c64a29b",
+      "实验/编码器扩量-003/model/best.pt": "611d5bc0d21587be999e0b7902e2895928600c289bd79406245e1b1ca59e01a5",
+      "实验/编码器重训-002/model/best.pt": "c081fa42448af84a32e5815982435e3a6ce1038bff02edda78194fe300177769",
+      "实验/编码器蒸馏-001/model/best.pt": "7ef685f63998d48c53139f7ae814a41ff040bdf0733cac4a69705b3f02012e94",
+      "实验/编码器蒸馏-001/model/last.pt": "c52a4fd8f9bd28e25392e8616628e41c0c058e7510ba352bcf08d0879ec72377",
+      "实验/编码器小样对照-001/probe/hubert/mel/best.pt": "ca81a18855655285d3f374ada0dd9dc18ca66e039ab8b5cf68d67823a3126709",
+      "实验/编码器小样对照-001/probe/hubert/mel/last.pt": "ca39ff482d21302e96b6586b565ff20727044a00318deded2a508f2f9eb6d6f0",
+      "实验/编码器蒸馏-001/gate-last/mel/best.pt": "e335b06fbd9230e21da14fea13b84639adb807139e087186cd4482291a3e3007",
+      "实验/编码器蒸馏-001/gate-last/mel/last.pt": "cc2e5f8c5b7f005738e48bdf337cab828a5965cdb901eca98a72db6ceddcfb31"
+    },
+    "manifests": {
+      "实验/首轮-001/训练清单-合并审核-001/train.jsonl": "18924e42ef975b73a35ee495e0420f2d13dbbcd837faf20f3232ce9eef63a19f",
+      "实验/首轮-001/无配乐还原-001/dev.jsonl": "3d23812040f08d81a5a7f7c16729ab380487dfa9b60f767a769538d8e3ee8977",
+      "实验/全库训练数据-001/train.jsonl": "2244237a8089688f64a07d10ff2066b3ac23dcc889da63297c8802950ea4dfc2",
+      "实验/首轮-001/批次人工放行-001/dev.jsonl": "a1f997d3df405ab0a6149b47f000dd31d4ccaf1fb2918002133208ddb0f629c0"
+    }
+  },
+  "extras": {
+    "human_readable_provenance": [
+      "直连臂：实验/编码器小样对照-001/probe/hubert/{probe.json, mel/last.pt, hubert-train1.wav, hubert-heldout.wav}；渲染脚本 实验/编码器小样对照-001/render_probe.py。",
+      "蒸馏臂：实验/编码器蒸馏-001/{model/last.pt, gate-last/gate.json, gate-last/gate-result.json, gate-last/mel/last.pt, gate-last/*-predicted.wav}；闸门脚本 实验/编码器蒸馏-001/gate.py，识别脚本 实验/编码器蒸馏-001/gate_asr.py。",
+      "饲料：实验/首轮-001/训练清单-合并审核-001/train.jsonl（43 段）与 实验/首轮-001/无配乐还原-001/dev.jsonl，两臂同哈希。",
+      "教师/直连特征：模型/chinese-hubert-base-fce03754，revision fce0375452b1dd6c080ac3248d423d4d037bc831，权重/配置指纹见 hubert 节。",
+      "上游蒸馏 encoder 的饲料与选点背景：实验/编码器蒸馏-001/{command.json, 报告.md, 待定-选点规则.md, 探针结论.md, 教师选型.md}。",
+      "远端根目录 /data/wsl/语音信息合成/；所有相对路径均相对该项目根。"
+    ],
+    "do_not_use": [
+      "实验/编码器小样对照-001/trained-check/asr-extra.json 的 text 是 HuBERT005 渲染（05-*-hubert005.wav）与 04-new.wav 的识别结果，不是 probe/hubert 渲染；本证据未引用其文本或 CER。",
+      "linear-probe*.json 的 text/相对误差是线性探针证据，不是渲染 CER。"
+    ],
+    "differences_between_arms": {
+      "encoder_source": "直连用冻结 HuBERT（768 维）；蒸馏用 20000 步蒸馏 encoder（256 维）。",
+      "decoder_acoustic_dim": "直连 768；蒸馏 256。",
+      "checkpoint_steps": "直连 mel last=10000（best=6500）；蒸馏 mel last=10000（best=3500）；蒸馏 encoder=20000。",
+      "renders": "直连 2 段（train1/heldout）；蒸馏闸门 3 段（train1/补1/补2）+ reference。",
+      "asr": "同一识别模型、同一原音转写参照；两条直连录音均在本次按实际文件复测。"
+    }
+  }
+}

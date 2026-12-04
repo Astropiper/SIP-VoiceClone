@@ -1,0 +1,212 @@
+{
+  "encoder": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+  "baseline_sha256": "ca39ff482d21302e96b6586b565ff20727044a00318deded2a508f2f9eb6d6f0",
+  "candidate_sha256": "03c88bf5a9c04c27c2138e1a35df47784f8c77de01c8886bc3664ee212168c9d",
+  "last_sha256": "b0295cb44ef0761f47cd42f044b4b2a12eb699db69c92c8abdea588a83889ca7",
+  "training_first": {
+    "split": "train",
+    "update": 250,
+    "loss": 1.8673390725133188,
+    "lr": 3.2851511169513796e-05
+  },
+  "training_last": {
+    "split": "train",
+    "update": 30456,
+    "loss": 0.5034355189240379,
+    "lr": 5.89457904709434e-13
+  },
+  "validation_count": 31,
+  "validation_first_three": [
+    {
+      "split": "validation",
+      "update": 1000,
+      "loss": 0.8007028698921204,
+      "best_checkpoint": true
+    },
+    {
+      "split": "validation",
+      "update": 2000,
+      "loss": 0.6561368703842163,
+      "best_checkpoint": true
+    },
+    {
+      "split": "validation",
+      "update": 3000,
+      "loss": 0.5955284237861633,
+      "best_checkpoint": true
+    }
+  ],
+  "validation_last_three": [
+    {
+      "split": "validation",
+      "update": 29000,
+      "loss": 0.4837356209754944,
+      "best_checkpoint": false
+    },
+    {
+      "split": "validation",
+      "update": 30000,
+      "loss": 0.48324519395828247,
+      "best_checkpoint": false
+    },
+    {
+      "split": "validation",
+      "update": 30456,
+      "loss": 0.48334115743637085,
+      "best_checkpoint": false
+    }
+  ],
+  "best": {
+    "split": "validation",
+    "update": 24000,
+    "loss": 0.47810763120651245,
+    "best_checkpoint": true
+  },
+  "final": {
+    "split": "validation",
+    "update": 30456,
+    "loss": 0.48334115743637085,
+    "best_checkpoint": false
+  },
+  "loss_cpu": {
+    "baseline": 0.7013072328869079,
+    "candidate": 0.4780756578218161
+  },
+  "clips": [
+    {
+      "clip": "补1",
+      "original": {
+        "path": "/data/wsl/语音信息合成/实验/首轮-001/无配乐还原-001/heldout/dev1.flac",
+        "sha256": "82a5a66160a0bd62b925e84b5c1eb49daf7d9c6201946e8c9b5593cda54f903d",
+        "rms": 0.13055306673049927
+      },
+      "variants": {
+        "reference": {
+          "file": "/data/wsl/语音信息合成/实验/还原全量直连-001/试听/1-reference.wav",
+          "sha256": "02f37c3c96d7f206639574763bcf5d796d85c0278dd44027b7f41e0e10c58224",
+          "frames": 260864,
+          "mel_error": 0.0,
+          "rms": 0.12591253221035004,
+          "peak": 0.7560604214668274
+        },
+        "baseline": {
+          "file": "/data/wsl/语音信息合成/实验/还原全量直连-001/试听/1-baseline.wav",
+          "sha256": "9b66a67f32d2a1f7e47c74a21bb0ce1df7fa399498914efdb4992676383e78b8",
+          "frames": 260864,
+          "mel_error": 0.6981919407844543,
+          "rms": 0.16639386117458344,
+          "peak": 1.0
+        },
+        "candidate": {
+          "file": "/data/wsl/语音信息合成/实验/还原全量直连-001/试听/1-candidate.wav",
+          "sha256": "89d8fb87eb4ecef3a52fbf3f9f0c92d63096977a9da43b7fde7719ee68c3917d",
+          "frames": 260864,
+          "mel_error": 0.4752758741378784,
+          "rms": 0.13595515489578247,
+          "peak": 0.8617026209831238
+        }
+      },
+      "play_order": [
+        "baseline",
+        "candidate"
+      ]
+    },
+    {
+      "clip": "补2",
+      "original": {
+        "path": "/data/wsl/语音信息合成/实验/首轮-001/无配乐还原-001/heldout/dev2.flac",
+        "sha256": "07109a9679f37eb9cb44643f73de3c0735ad22ea0b4ccb01c28440a582d54e2a",
+        "rms": 0.13456706702709198
+      },
+      "variants": {
+        "reference": {
+          "file": "/data/wsl/语音信息合成/实验/还原全量直连-001/试听/2-reference.wav",
+          "sha256": "e9f4f6d2ff35ac1bec45a8362783273b870b9b50e2ea9b6aba5b1e3f8526279c",
+          "frames": 18432,
+          "mel_error": 0.0,
+          "rms": 0.1337180882692337,
+          "peak": 0.6620038151741028
+        },
+        "baseline": {
+          "file": "/data/wsl/语音信息合成/实验/还原全量直连-001/试听/2-baseline.wav",
+          "sha256": "3ac02330d52c9d6acae19aba0e189706df4553cb788c4c03b7f1b02910584d71",
+          "frames": 18432,
+          "mel_error": 0.7453972697257996,
+          "rms": 0.09780135005712509,
+          "peak": 0.5665308833122253
+        },
+        "candidate": {
+          "file": "/data/wsl/语音信息合成/实验/还原全量直连-001/试听/2-candidate.wav",
+          "sha256": "abb449c274601c5e03a0c30297114dddaecb67ff3510997fbf019a20521a74a0",
+          "frames": 18432,
+          "mel_error": 0.5177003741264343,
+          "rms": 0.1201765239238739,
+          "peak": 0.6635459661483765
+        }
+      },
+      "play_order": [
+        "baseline",
+        "candidate"
+      ]
+    }
+  ],
+  "run": {
+    "elapsed_s": 1181.482,
+    "first_elapsed_s": 999.876,
+    "resume_elapsed_s": 181.606,
+    "resumed_from": 26000,
+    "update": 30456,
+    "validated_update": 30456,
+    "peak_memory_mib": 1630,
+    "trainer_exit": 0,
+    "failure": null,
+    "prior_interruption": "interruption-26000/run-result.json"
+  },
+  "recognition": {
+    "reference": "machine transcript of the original, not human-verified",
+    "clips": [
+      {
+        "clip": "补1",
+        "original": "本来是说有很多人要来的啊，这个要来，那个要来，然后这个也要来，那个也要来，然后我就提交了嘛。提交完了之后，大家又说：“哎呀，这个没抢到票，那个没抢到票。”",
+        "variants": {
+          "reference": {
+            "text": "本来是说有很多人要来的啊，这个要来，那个要来，然后这个也要来，那个也要来，然后我就提交了嘛。提交完了之后，大家又说：“哎呀，这个没抢到票，那个也没抢到票。”",
+            "edits": 1,
+            "reference_chars": 64
+          },
+          "baseline": {
+            "text": "本来是说有很多人要来的，啊，这个也要来，那个也要来，然后这个也要来，那个也要来，然后我就提交了嘛，提交完之后，大家又说，哎呀，这个没抢到票，那个没抢到票。",
+            "edits": 3,
+            "reference_chars": 64
+          },
+          "candidate": {
+            "text": "本来是说有很多人要来的啊，这个要来，那个要来，然后这个也要来，那个也要来，然后我就提交了嘛。提交完了之后，大家又说，哎呀，这个没抢到票，那个没抢到票。",
+            "edits": 0,
+            "reference_chars": 64
+          }
+        }
+      },
+      {
+        "clip": "补2",
+        "original": "对，不是说。",
+        "variants": {
+          "reference": {
+            "text": "对，不是说。",
+            "edits": 0,
+            "reference_chars": 4
+          },
+          "baseline": {
+            "text": "对，不是说。",
+            "edits": 0,
+            "reference_chars": 4
+          },
+          "candidate": {
+            "text": "对，不是说。",
+            "edits": 0,
+            "reference_chars": 4
+          }
+        }
+      }
+    ]
+  }
+}
