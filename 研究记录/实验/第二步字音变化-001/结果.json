@@ -1,0 +1,1901 @@
+{
+  "diagnostics": {
+    "dev": {
+      "n": 6,
+      "ref": 75,
+      "score": {
+        "original": 74,
+        "total_only": 74,
+        "reference": 4,
+        "inferred_counts": 73,
+        "real_change": 11,
+        "real_mean": 72,
+        "gain": 74,
+        "shuffled": 557
+      },
+      "spoken_over": 3,
+      "pause_over": 3,
+      "rows": [
+        [
+          "0001",
+          16,
+          0
+        ],
+        [
+          "0005",
+          16,
+          0
+        ],
+        [
+          "0006",
+          8,
+          2
+        ],
+        [
+          "0007",
+          12,
+          1
+        ],
+        [
+          "0008",
+          12,
+          1
+        ],
+        [
+          "0009",
+          11,
+          0
+        ]
+      ]
+    },
+    "train": {
+      "n": 8,
+      "ref": 151,
+      "score": {
+        "original": 149,
+        "total_only": 149,
+        "reference": 7,
+        "inferred_counts": 149,
+        "real_change": 34,
+        "real_mean": 141,
+        "gain": 150,
+        "shuffled": 1050
+      },
+      "spoken_over": 1,
+      "pause_over": 4,
+      "rows": [
+        [
+          "train-001",
+          21,
+          2
+        ],
+        [
+          "train-002",
+          16,
+          0
+        ],
+        [
+          "train-003",
+          13,
+          1
+        ],
+        [
+          "train-004",
+          10,
+          2
+        ],
+        [
+          "train-005",
+          24,
+          1
+        ],
+        [
+          "train-006",
+          27,
+          0
+        ],
+        [
+          "train-007",
+          19,
+          1
+        ],
+        [
+          "train-008",
+          21,
+          0
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "training_clips": 160,
+    "training_scenes": 127,
+    "updates_per_arm": 1200,
+    "run": "字音变化-task21-hBr9sV"
+  },
+  "holdout": {
+    "covered_groups": 2,
+    "covered_count": 4,
+    "covered_unknown": 0,
+    "extra_count": 0,
+    "extra_scene_count": 0,
+    "extra_status": "no_qualified_additional_manifest_frozen",
+    "manifest_sha256": "01e5653d30b0467278bf90e87703732d62d94e35aa59d7cd768d94bfa5df2751"
+  },
+  "training_allocation": {
+    "timing_control": {
+      "one_frame_spoken": 0.8851093370357515,
+      "one_frame_pause": 0.44466403162055335,
+      "over_half_clips": 115,
+      "spoken_pairs": 7176,
+      "spoken_units": 2881
+    },
+    "timing_candidate": {
+      "one_frame_spoken": 0,
+      "one_frame_pause": 0.019762845849802372,
+      "over_half_clips": 0,
+      "spoken_pairs": 20868,
+      "spoken_units": 2881
+    }
+  },
+  "routes": [
+    {
+      "run": "timing-21301",
+      "nine": {
+        "control": {
+          "n": 9,
+          "characters": 148,
+          "edits": 147,
+          "median_seconds": 1.92,
+          "unknown": 8,
+          "hit": 0
+        },
+        "candidate": {
+          "n": 9,
+          "characters": 148,
+          "edits": 148,
+          "median_seconds": 2.474666666666667,
+          "unknown": 8,
+          "hit": 0
+        },
+        "scenes": {
+          "1": {
+            "control": 16,
+            "candidate": 16
+          },
+          "2": {
+            "control": 65,
+            "candidate": 65
+          },
+          "3": {
+            "control": 32,
+            "candidate": 32
+          },
+          "4": {
+            "control": 34,
+            "candidate": 35
+          }
+        },
+        "gain": -1,
+        "regressed_scenes": 1
+      },
+      "old_pairs": {
+        "control": [
+          false,
+          false
+        ],
+        "candidate": [
+          false,
+          false
+        ]
+      },
+      "covered_pairs": {
+        "control": [
+          false,
+          false
+        ],
+        "candidate": [
+          false,
+          false
+        ]
+      },
+      "new": {
+        "control": {
+          "n": 2,
+          "characters": 23,
+          "edits": 23,
+          "median_seconds": 0.96,
+          "unknown": 1,
+          "hit": 0
+        },
+        "candidate": {
+          "n": 2,
+          "characters": 23,
+          "edits": 266,
+          "median_seconds": 1.909333333333333,
+          "unknown": 1,
+          "hit": 0
+        }
+      },
+      "screen_pass": false,
+      "checkpoints": {
+        "control": "8c5df0dbe51d41d634e03f8080b2908382fce5cd30754749062c80e80ff28fbd",
+        "candidate": "a20010bb37435611278646c7aaf1299e4d08227157594d416f32b70e46f8b554"
+      },
+      "trace_matched": true,
+      "fixed": [
+        75,
+        73,
+        75
+      ],
+      "saves": {
+        "control": {
+          "status": "completed",
+          "step": 1200,
+          "seconds": 43.41369223501533
+        },
+        "candidate": {
+          "status": "completed",
+          "step": 1200,
+          "seconds": 43.11502905189991
+        }
+      },
+      "results": [
+        {
+          "id": "0001",
+          "kind": "dev",
+          "n": 16,
+          "scene": "1",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 122,
+              "seconds": 2.4426666666666668,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 143,
+              "seconds": 2.8586666666666667,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 199,
+              "seconds": 3.978666666666667
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 199,
+              "seconds": 3.978666666666667
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.1033528745174408,
+            "candidate": 0.10232778638601303
+          }
+        },
+        {
+          "id": "0002",
+          "kind": "dev",
+          "n": 35,
+          "scene": "2",
+          "tracks": {
+            "control": {
+              "substitutions": 2,
+              "deletions": 33,
+              "insertions": 0,
+              "edit_distance": 35,
+              "frames": 182,
+              "seconds": 3.6373333333333333,
+              "unknown": 4,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 34,
+              "insertions": 0,
+              "edit_distance": 35,
+              "frames": 282,
+              "seconds": 5.642666666666667,
+              "unknown": 4,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "0003",
+          "kind": "dev",
+          "n": 30,
+          "scene": "2",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 29,
+              "insertions": 0,
+              "edit_distance": 30,
+              "frames": 92,
+              "seconds": 1.8346666666666667,
+              "unknown": 3,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 8,
+              "deletions": 22,
+              "insertions": 0,
+              "edit_distance": 30,
+              "frames": 225,
+              "seconds": 4.501333333333333,
+              "unknown": 3,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "0004",
+          "kind": "dev",
+          "n": 8,
+          "scene": "3",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 106,
+              "seconds": 2.1226666666666665,
+              "unknown": 1,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 88,
+              "seconds": 1.76,
+              "unknown": 1,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "0005",
+          "kind": "dev",
+          "n": 16,
+          "scene": "3",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 38,
+              "seconds": 0.7573333333333333,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 6,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 126,
+              "seconds": 2.517333333333333,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 181,
+              "seconds": 3.616
+            },
+            "candidate_fixed": {
+              "substitutions": 6,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 181,
+              "seconds": 3.616
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.0964975580573082,
+            "candidate": 0.09482088685035706
+          }
+        },
+        {
+          "id": "0006",
+          "kind": "dev",
+          "n": 8,
+          "scene": "3",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 10,
+              "seconds": 0.20266666666666666,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 67,
+              "seconds": 1.344,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 0,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 81,
+              "seconds": 1.6213333333333333
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 81,
+              "seconds": 1.6213333333333333
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.11061328649520874,
+            "candidate": 0.10925547033548355
+          }
+        },
+        {
+          "id": "0007",
+          "kind": "dev",
+          "n": 12,
+          "scene": "4",
+          "tracks": {
+            "control": {
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 103,
+              "seconds": 2.058666666666667,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 123,
+              "seconds": 2.464,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 110,
+              "seconds": 2.1973333333333334
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 110,
+              "seconds": 2.1973333333333334
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.1210804134607315,
+            "candidate": 0.12012235075235367
+          }
+        },
+        {
+          "id": "0008",
+          "kind": "dev",
+          "n": 12,
+          "scene": "4",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 96,
+              "seconds": 1.92,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 120,
+              "seconds": 2.4,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 3,
+              "deletions": 9,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 106,
+              "seconds": 2.1226666666666665
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 106,
+              "seconds": 2.1226666666666665
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.12357968837022781,
+            "candidate": 0.12322016805410385
+          }
+        },
+        {
+          "id": "0009",
+          "kind": "dev",
+          "n": 11,
+          "scene": "4",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 41,
+              "seconds": 0.8213333333333334,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 4,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 124,
+              "seconds": 2.474666666666667,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 89,
+              "seconds": 1.7813333333333334
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 89,
+              "seconds": 1.7813333333333334
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.12603135406970978,
+            "candidate": 0.12587998807430267
+          }
+        },
+        {
+          "id": "new-1",
+          "kind": "new",
+          "n": 10,
+          "scene": "new",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 9,
+              "insertions": 0,
+              "edit_distance": 10,
+              "frames": 37,
+              "seconds": 0.736,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 9,
+              "insertions": 0,
+              "edit_distance": 10,
+              "frames": 85,
+              "seconds": 1.696,
+              "unknown": 0,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "new-2",
+          "kind": "new",
+          "n": 13,
+          "scene": "new",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 12,
+              "insertions": 0,
+              "edit_distance": 13,
+              "frames": 59,
+              "seconds": 1.184,
+              "unknown": 1,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 13,
+              "deletions": 0,
+              "insertions": 243,
+              "edit_distance": 256,
+              "frames": 106,
+              "seconds": 2.1226666666666665,
+              "unknown": 1,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-1",
+          "kind": "probe",
+          "n": 7,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 27,
+              "seconds": 0.544,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 60,
+              "seconds": 1.1946666666666668,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-2",
+          "kind": "probe",
+          "n": 7,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 26,
+              "seconds": 0.5226666666666666,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 61,
+              "seconds": 1.216,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-3",
+          "kind": "probe",
+          "n": 5,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 9,
+              "seconds": 0.18133333333333335,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 39,
+              "seconds": 0.7786666666666666,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-4",
+          "kind": "probe",
+          "n": 5,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 8,
+              "seconds": 0.16,
+              "unknown": 2,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 41,
+              "seconds": 0.8213333333333334,
+              "unknown": 2,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-1-1",
+          "kind": "covered",
+          "n": 7,
+          "scene": "C1",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 21,
+              "seconds": 0.416,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 63,
+              "seconds": 1.2586666666666666,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-1-2",
+          "kind": "covered",
+          "n": 7,
+          "scene": "C1",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 16,
+              "seconds": 0.32,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 3,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 56,
+              "seconds": 1.12,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-2-1",
+          "kind": "covered",
+          "n": 5,
+          "scene": "C2",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 8,
+              "seconds": 0.16,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 3,
+              "deletions": 2,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 41,
+              "seconds": 0.8213333333333334,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-2-2",
+          "kind": "covered",
+          "n": 5,
+          "scene": "C2",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 11,
+              "seconds": 0.224,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 46,
+              "seconds": 0.9173333333333333,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        }
+      ]
+    },
+    {
+      "run": "delta-21302",
+      "nine": {
+        "control": {
+          "n": 9,
+          "characters": 148,
+          "edits": 147,
+          "median_seconds": 2.464,
+          "unknown": 8,
+          "hit": 0
+        },
+        "candidate": {
+          "n": 9,
+          "characters": 148,
+          "edits": 147,
+          "median_seconds": 2.4426666666666668,
+          "unknown": 8,
+          "hit": 0
+        },
+        "scenes": {
+          "1": {
+            "control": 16,
+            "candidate": 16
+          },
+          "2": {
+            "control": 65,
+            "candidate": 65
+          },
+          "3": {
+            "control": 31,
+            "candidate": 32
+          },
+          "4": {
+            "control": 35,
+            "candidate": 34
+          }
+        },
+        "gain": 0,
+        "regressed_scenes": 1
+      },
+      "old_pairs": {
+        "control": [
+          false,
+          false
+        ],
+        "candidate": [
+          false,
+          false
+        ]
+      },
+      "covered_pairs": {
+        "control": [
+          false,
+          false
+        ],
+        "candidate": [
+          false,
+          false
+        ]
+      },
+      "new": {
+        "control": {
+          "n": 2,
+          "characters": 23,
+          "edits": 23,
+          "median_seconds": 1.8453333333333333,
+          "unknown": 1,
+          "hit": 0
+        },
+        "candidate": {
+          "n": 2,
+          "characters": 23,
+          "edits": 23,
+          "median_seconds": 1.8453333333333333,
+          "unknown": 1,
+          "hit": 0
+        }
+      },
+      "screen_pass": false,
+      "checkpoints": {
+        "control": "11426b87f212e120d78d9ccc8e94f4d294f0970fffab274077f1ef7f8b24a8d1",
+        "candidate": "71f829e019481a2cc6ce690446127c7434ee852069e479664eb3826f4edd0fa6"
+      },
+      "trace_matched": true,
+      "fixed": [
+        75,
+        73,
+        74
+      ],
+      "saves": {
+        "control": {
+          "status": "completed",
+          "step": 1200,
+          "seconds": 42.932412473950535
+        },
+        "candidate": {
+          "status": "completed",
+          "step": 1200,
+          "seconds": 44.43762825615704
+        }
+      },
+      "results": [
+        {
+          "id": "0001",
+          "kind": "dev",
+          "n": 16,
+          "scene": "1",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 137,
+              "seconds": 2.7413333333333334,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 136,
+              "seconds": 2.72,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 199,
+              "seconds": 3.978666666666667
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 199,
+              "seconds": 3.978666666666667
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.10237140208482742,
+            "candidate": 0.10231418907642365
+          }
+        },
+        {
+          "id": "0002",
+          "kind": "dev",
+          "n": 35,
+          "scene": "2",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 34,
+              "insertions": 0,
+              "edit_distance": 35,
+              "frames": 272,
+              "seconds": 5.44,
+              "unknown": 4,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 34,
+              "insertions": 0,
+              "edit_distance": 35,
+              "frames": 272,
+              "seconds": 5.44,
+              "unknown": 4,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "0003",
+          "kind": "dev",
+          "n": 30,
+          "scene": "2",
+          "tracks": {
+            "control": {
+              "substitutions": 8,
+              "deletions": 22,
+              "insertions": 0,
+              "edit_distance": 30,
+              "frames": 227,
+              "seconds": 4.544,
+              "unknown": 3,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 9,
+              "deletions": 21,
+              "insertions": 0,
+              "edit_distance": 30,
+              "frames": 227,
+              "seconds": 4.544,
+              "unknown": 3,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "0004",
+          "kind": "dev",
+          "n": 8,
+          "scene": "3",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 91,
+              "seconds": 1.824,
+              "unknown": 1,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 7,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 89,
+              "seconds": 1.7813333333333334,
+              "unknown": 1,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "0005",
+          "kind": "dev",
+          "n": 16,
+          "scene": "3",
+          "tracks": {
+            "control": {
+              "substitutions": 6,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 126,
+              "seconds": 2.517333333333333,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 10,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 126,
+              "seconds": 2.517333333333333,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 8,
+              "deletions": 8,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 181,
+              "seconds": 3.616
+            },
+            "candidate_fixed": {
+              "substitutions": 8,
+              "deletions": 8,
+              "insertions": 0,
+              "edit_distance": 16,
+              "frames": 181,
+              "seconds": 3.616
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.09480644017457962,
+            "candidate": 0.09470867365598679
+          }
+        },
+        {
+          "id": "0006",
+          "kind": "dev",
+          "n": 8,
+          "scene": "3",
+          "tracks": {
+            "control": {
+              "substitutions": 2,
+              "deletions": 5,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 64,
+              "seconds": 1.28,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 3,
+              "deletions": 5,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 63,
+              "seconds": 1.2586666666666666,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 81,
+              "seconds": 1.6213333333333333
+            },
+            "candidate_fixed": {
+              "substitutions": 2,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 8,
+              "frames": 81,
+              "seconds": 1.6213333333333333
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.10932382196187973,
+            "candidate": 0.10971023142337799
+          }
+        },
+        {
+          "id": "0007",
+          "kind": "dev",
+          "n": 12,
+          "scene": "4",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 120,
+              "seconds": 2.4,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 119,
+              "seconds": 2.3786666666666667,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 110,
+              "seconds": 2.1973333333333334
+            },
+            "candidate_fixed": {
+              "substitutions": 0,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 110,
+              "seconds": 2.1973333333333334
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.12027706205844879,
+            "candidate": 0.12027361989021301
+          }
+        },
+        {
+          "id": "0008",
+          "kind": "dev",
+          "n": 12,
+          "scene": "4",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 113,
+              "seconds": 2.2613333333333334,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 7,
+              "deletions": 5,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 112,
+              "seconds": 2.24,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 106,
+              "seconds": 2.1226666666666665
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 11,
+              "insertions": 0,
+              "edit_distance": 12,
+              "frames": 106,
+              "seconds": 2.1226666666666665
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.12312399595975876,
+            "candidate": 0.12323665618896484
+          }
+        },
+        {
+          "id": "0009",
+          "kind": "dev",
+          "n": 11,
+          "scene": "4",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 123,
+              "seconds": 2.464,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 122,
+              "seconds": 2.4426666666666668,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "control_fixed": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 89,
+              "seconds": 1.7813333333333334
+            },
+            "candidate_fixed": {
+              "substitutions": 1,
+              "deletions": 10,
+              "insertions": 0,
+              "edit_distance": 11,
+              "frames": 89,
+              "seconds": 1.7813333333333334
+            }
+          },
+          "fixed_delta_l1": {
+            "control": 0.125810906291008,
+            "candidate": 0.1261357218027115
+          }
+        },
+        {
+          "id": "new-1",
+          "kind": "new",
+          "n": 10,
+          "scene": "new",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 9,
+              "insertions": 0,
+              "edit_distance": 10,
+              "frames": 85,
+              "seconds": 1.696,
+              "unknown": 0,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 9,
+              "insertions": 0,
+              "edit_distance": 10,
+              "frames": 85,
+              "seconds": 1.696,
+              "unknown": 0,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "new-2",
+          "kind": "new",
+          "n": 13,
+          "scene": "new",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 12,
+              "insertions": 0,
+              "edit_distance": 13,
+              "frames": 100,
+              "seconds": 1.9946666666666666,
+              "unknown": 1,
+              "hit_limit": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 12,
+              "insertions": 0,
+              "edit_distance": 13,
+              "frames": 100,
+              "seconds": 1.9946666666666666,
+              "unknown": 1,
+              "hit_limit": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-1",
+          "kind": "probe",
+          "n": 7,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 60,
+              "seconds": 1.1946666666666668,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 60,
+              "seconds": 1.1946666666666668,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-2",
+          "kind": "probe",
+          "n": 7,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 59,
+              "seconds": 1.184,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 60,
+              "seconds": 1.1946666666666668,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-3",
+          "kind": "probe",
+          "n": 5,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 38,
+              "seconds": 0.7573333333333333,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 3,
+              "deletions": 2,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 38,
+              "seconds": 0.7573333333333333,
+              "unknown": 1,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "probe-4",
+          "kind": "probe",
+          "n": 5,
+          "scene": "probe",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 40,
+              "seconds": 0.8,
+              "unknown": 2,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 40,
+              "seconds": 0.8,
+              "unknown": 2,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-1-1",
+          "kind": "covered",
+          "n": 7,
+          "scene": "C1",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 64,
+              "seconds": 1.28,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 64,
+              "seconds": 1.28,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-1-2",
+          "kind": "covered",
+          "n": 7,
+          "scene": "C1",
+          "tracks": {
+            "control": {
+              "substitutions": 3,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 55,
+              "seconds": 1.0986666666666667,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 6,
+              "insertions": 0,
+              "edit_distance": 7,
+              "frames": 55,
+              "seconds": 1.0986666666666667,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-2-1",
+          "kind": "covered",
+          "n": 5,
+          "scene": "C2",
+          "tracks": {
+            "control": {
+              "substitutions": 2,
+              "deletions": 3,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 41,
+              "seconds": 0.8213333333333334,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 41,
+              "seconds": 0.8213333333333334,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        },
+        {
+          "id": "covered-2-2",
+          "kind": "covered",
+          "n": 5,
+          "scene": "C2",
+          "tracks": {
+            "control": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 44,
+              "seconds": 0.8746666666666667,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            },
+            "candidate": {
+              "substitutions": 1,
+              "deletions": 4,
+              "insertions": 0,
+              "edit_distance": 5,
+              "frames": 44,
+              "seconds": 0.8746666666666667,
+              "unknown": 0,
+              "hit_limit": false,
+              "swap_success": false
+            }
+          },
+          "fixed_delta_l1": {}
+        }
+      ]
+    }
+  ],
+  "representation_gate": {
+    "status": "completed",
+    "asr": "Qwen3-ASR-1.7B",
+    "k": 512,
+    "seed": 21345,
+    "selection_sha256": "946fa290abfbd4ef7a863b571537aba7da65f9ae00f07b1306b64d20a48b6b59",
+    "codebook_sha256": "0d412cd6f92e8282fd2e3d5c0bee2f47773933382590572b4b3e270770ae77ef",
+    "cases": [
+      {
+        "id": "0001",
+        "characters": 16,
+        "real": 0,
+        "quantized": 3
+      },
+      {
+        "id": "0002",
+        "characters": 35,
+        "real": 0,
+        "quantized": 6
+      },
+      {
+        "id": "0003",
+        "characters": 30,
+        "real": 0,
+        "quantized": 6
+      },
+      {
+        "id": "0004",
+        "characters": 8,
+        "real": 0,
+        "quantized": 4
+      },
+      {
+        "id": "0005",
+        "characters": 16,
+        "real": 0,
+        "quantized": 1
+      },
+      {
+        "id": "0006",
+        "characters": 8,
+        "real": 2,
+        "quantized": 2
+      },
+      {
+        "id": "0007",
+        "characters": 12,
+        "real": 1,
+        "quantized": 1
+      },
+      {
+        "id": "0008",
+        "characters": 12,
+        "real": 1,
+        "quantized": 3
+      },
+      {
+        "id": "0009",
+        "characters": 11,
+        "real": 0,
+        "quantized": 6
+      }
+    ],
+    "total_edits_real": 4,
+    "total_edits_quantized": 32,
+    "extra_edits": 28,
+    "gate_pass": false
+  },
+  "small_fit": {
+    "seed": 21304,
+    "selection": [
+      {
+        "id": "train-002",
+        "reference_chars": 16,
+        "reference_edits": 0
+      },
+      {
+        "id": "train-003",
+        "reference_chars": 13,
+        "reference_edits": 1
+      },
+      {
+        "id": "train-004",
+        "reference_chars": 10,
+        "reference_edits": 2
+      },
+      {
+        "id": "train-007",
+        "reference_chars": 19,
+        "reference_edits": 1
+      }
+    ],
+    "pure": {
+      "control": {
+        "n": 4,
+        "characters": 58,
+        "edits": 33,
+        "median_seconds": 2.9226666666666663,
+        "unknown": 0,
+        "hit": 0
+      },
+      "candidate": {
+        "n": 4,
+        "characters": 58,
+        "edits": 13,
+        "median_seconds": 2.9226666666666663,
+        "unknown": 0,
+        "hit": 0
+      }
+    },
+    "fixed": [
+      58,
+      54,
+      54
+    ],
+    "trace_matched": true,
+    "checkpoints": {
+      "control": "8a41ff4deae14c83b1cfc464708673d85ea430718df9aa12ca07ba0469518170",
+      "candidate": "46bf314035560c875c0266c5e6c6118092a38a7beb4b5487117fa1384302c008"
+    },
+    "per_case": [
+      {
+        "id": "train-002",
+        "characters": 16,
+        "tracks": {
+          "control": 9,
+          "candidate": 2,
+          "control_fixed": 15,
+          "candidate_fixed": 14
+        }
+      },
+      {
+        "id": "train-003",
+        "characters": 13,
+        "tracks": {
+          "control": 3,
+          "candidate": 2,
+          "control_fixed": 12,
+          "candidate_fixed": 13
+        }
+      },
+      {
+        "id": "train-004",
+        "characters": 10,
+        "tracks": {
+          "control": 2,
+          "candidate": 2,
+          "control_fixed": 9,
+          "candidate_fixed": 9
+        }
+      },
+      {
+        "id": "train-007",
+        "characters": 19,
+        "tracks": {
+          "control": 19,
+          "candidate": 7,
+          "control_fixed": 18,
+          "candidate_fixed": 18
+        }
+      }
+    ],
+    "saves": {
+      "control": {
+        "status": "completed",
+        "step": 1200,
+        "seconds": 30.771884388756007
+      },
+      "candidate": {
+        "status": "completed",
+        "step": 1200,
+        "seconds": 32.47675083717331
+      }
+    }
+  },
+  "process_exits": {
+    "diagnostic-final/run.exit": 0,
+    "timing-21301-control.exit": 0,
+    "timing-21301-candidate.exit": 0,
+    "score-timing-21301.exit": 0,
+    "delta-21302-control.exit": 0,
+    "delta-21302-candidate.exit": 0,
+    "score-delta-21302.exit": 0,
+    "discrete-oracle.exit": 0,
+    "small-21304-control.exit": 0,
+    "small-21304-candidate.exit": 0,
+    "score-small-21304.exit": 0
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "run": "四句学习-task21-5XOuOS",
+  "exit": {
+    "status": "completed",
+    "extra": 10000,
+    "gate": true,
+    "seconds": 363.1000442840159
+  },
+  "protocol": {
+    "parent": "46bf314035560c875c0266c5e6c6118092a38a7beb4b5487117fa1384302c008",
+    "indices": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "lr": 0.00006,
+    "max_extra": 20000,
+    "same_optimizer": true,
+    "same_loss": true,
+    "same_allocation": true,
+    "smoke": false
+  },
+  "nodes": [
+    {
+      "step": 1200,
+      "extra": 0,
+      "fit": {
+        "r2": 0.8223969536035367,
+        "delta_ratio": 0.8774721735065131,
+        "delta_cosine": 0.8773250175515734,
+        "cases": [
+          {
+            "index": 1,
+            "r2": 0.8237525278997482,
+            "delta_ratio": 0.881030212798751,
+            "delta_cosine": 0.8780568721739778,
+            "frames": 153,
+            "l1": 0.2517165541648865
+          },
+          {
+            "index": 2,
+            "r2": 0.8302285323792906,
+            "delta_ratio": 0.8927275558776212,
+            "delta_cosine": 0.8934961289488788,
+            "frames": 139,
+            "l1": 0.2616742253303528
+          },
+          {
+            "index": 3,
+            "r2": 0.8192625637703687,
+            "delta_ratio": 0.8640204410772421,
+            "delta_cosine": 0.8654660408507429,
+            "frames": 125,
+            "l1": 0.2606459856033325
+          },
+          {
+            "index": 6,
+            "r2": 0.8179224419614579,
+            "delta_ratio": 0.8733321640980869,
+            "delta_cosine": 0.8740296704991284,
+            "frames": 199,
+            "l1": 0.27095040678977966
+          }
+        ]
+      },
+      "text": {
+        "step": 1200,
+        "edits": 13,
+        "chars": 58,
+        "cases": [
+          {
+            "index": 1,
+            "chars": 16,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2,
+            "frames": 153,
+            "seconds": 3.0613333333333332,
+            "hit_limit": false,
+            "sha256": "4bfdee9ad0b62db54234798bbcba112aeaf5562dcfe96600f1ee0abc17e5bddb"
+          },
+          {
+            "index": 2,
+            "chars": 13,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2,
+            "frames": 139,
+            "seconds": 2.784,
+            "hit_limit": false,
+            "sha256": "0f6959899140889c1bfbde6f11cc464bd0874563773645a12ada3a0fa1dbe56a"
+          },
+          {
+            "index": 3,
+            "chars": 10,
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 2,
+            "frames": 125,
+            "seconds": 2.496,
+            "hit_limit": false,
+            "sha256": "7603c978b19986e12cf85b2c2630d136a8498b3747008c991a0f5c7a306afae9"
+          },
+          {
+            "index": 6,
+            "chars": 19,
+            "substitutions": 6,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 7,
+            "frames": 199,
+            "seconds": 3.978666666666667,
+            "hit_limit": false,
+            "sha256": "092eaa48a3cf3d819395c217febed9086b9c66579c01cc16afd671f06b13c7a5"
+          }
+        ],
+        "hit_limit": 0
+      },
+      "gate": false,
+      "checkpoint": "b3b3b80bf98528614376b27c0b940d967e774387ff7244d5c6cc1130534d783f"
+    },
+    {
+      "step": 3200,
+      "extra": 2000,
+      "fit": {
+        "r2": 0.8391126334400174,
+        "delta_ratio": 0.8936771768034838,
+        "delta_cosine": 0.8890355012323894,
+        "cases": [
+          {
+            "index": 1,
+            "r2": 0.8349956840725523,
+            "delta_ratio": 0.8940351000322152,
+            "delta_cosine": 0.8864217795980266,
+            "frames": 153,
+            "l1": 0.24129405617713928
+          },
+          {
+            "index": 2,
+            "r2": 0.8479408838334499,
+            "delta_ratio": 0.9096958714696806,
+            "delta_cosine": 0.9055970694522982,
+            "frames": 139,
+            "l1": 0.24574993550777435
+          },
+          {
+            "index": 3,
+            "r2": 0.8309651776866314,
+            "delta_ratio": 0.8769485899616404,
+            "delta_cosine": 0.8744611320340059,
+            "frames": 125,
+            "l1": 0.24943239986896515
+          },
+          {
+            "index": 6,
+            "r2": 0.8412830208516251,
+            "delta_ratio": 0.894067236005761,
+            "delta_cosine": 0.8902615221524973,
+            "frames": 199,
+            "l1": 0.25057992339134216
+          }
+        ]
+      },
+      "text": {
+        "step": 3200,
+        "edits": 14,
+        "chars": 58,
+        "cases": [
+          {
+            "index": 1,
+            "chars": 16,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2,
+            "frames": 153,
+            "seconds": 3.0613333333333332,
+            "hit_limit": false,
+            "sha256": "db2c6126b49f94ab78c4c6ad8a38e39073d1ab19c912ddf3f0bbe1e49be8256a"
+          },
+          {
+            "index": 2,
+            "chars": 13,
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3,
+            "frames": 139,
+            "seconds": 2.784,
+            "hit_limit": false,
+            "sha256": "ccb45a62d799cbff9e53106f81a6b5c892e42826c3d5bcaf0853101243b463e5"
+          },
+          {
+            "index": 3,
+            "chars": 10,
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 2,
+            "frames": 125,
+            "seconds": 2.496,
+            "hit_limit": false,
+            "sha256": "4a219403ec997dd49b9869c793e55709e4688e3aab50cbd93c17cc0025987577"
+          },
+          {
+            "index": 6,
+            "chars": 19,
+            "substitutions": 6,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 7,
+            "frames": 199,
+            "seconds": 3.978666666666667,
+            "hit_limit": false,
+            "sha256": "419d5f736ec2a1d0b674198c548d432f34858b3266b67028e23008094954dfee"
+          }
+        ],
+        "hit_limit": 0
+      },
+      "gate": false,
+      "checkpoint": "c002b76ff000aab6e17eb971fdd4b15f4806db78eb90fb37c5b1d68fc518818d"
+    },
+    {
+      "step": 5200,
+      "extra": 4000,
+      "fit": {
+        "r2": 0.8489896399986435,
+        "delta_ratio": 0.9031653290907434,
+        "delta_cosine": 0.8960537223984955,
+        "cases": [
+          {
+            "index": 1,
+            "r2": 0.8413214955813898,
+            "delta_ratio": 0.9008531535462331,
+            "delta_cosine": 0.891281765068044,
+            "frames": 153,
+            "l1": 0.2350037693977356
+          },
+          {
+            "index": 2,
+            "r2": 0.8587968711994807,
+            "delta_ratio": 0.9196276529657169,
+            "delta_cosine": 0.9130972332642361,
+            "frames": 139,
+            "l1": 0.23534266650676727
+          },
+          {
+            "index": 3,
+            "r2": 0.8385392232179181,
+            "delta_ratio": 0.8858226128763937,
+            "delta_cosine": 0.880583437755202,
+            "frames": 125,
+            "l1": 0.24205419421195984
+          },
+          {
+            "index": 6,
+            "r2": 0.8546426493340661,
+            "delta_ratio": 0.9060281265831617,
+            "delta_cosine": 0.8994534195628422,
+            "frames": 199,
+            "l1": 0.2375963181257248
+          }
+        ]
+      },
+      "text": {
+        "step": 5200,
+        "edits": 12,
+        "chars": 58,
+        "cases": [
+          {
+            "index": 1,
+            "chars": 16,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2,
+            "frames": 153,
+            "seconds": 3.0613333333333332,
+            "hit_limit": false,
+            "sha256": "e54edca04d5227aa0443ff9eeb5ba034e7888ca94acbbf010549748aceca6c84"
+          },
+          {
+            "index": 2,
+            "chars": 13,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2,
+            "frames": 139,
+            "seconds": 2.784,
+            "hit_limit": false,
+            "sha256": "de6ec53e52b4db4c060a58f5592803ce015101bcdc01c3d0d65c68372a44c1cc"
+          },
+          {
+            "index": 3,
+            "chars": 10,
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 2,
+            "frames": 125,
+            "seconds": 2.496,
+            "hit_limit": false,
+            "sha256": "a175ea0e55525b428c401f707e581e929d78acafdc8701c6bd0ad49573ae8b7c"
+          },
+          {
+            "index": 6,
+            "chars": 19,
+            "substitutions": 6,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 6,
+            "frames": 198,
+            "seconds": 3.957333333333333,
+            "hit_limit": false,
+            "sha256": "af591d4a27f1f2bb93b69fd317de75d0aa2f6ddc56887bb573dcfa77fc3c764b"
+          }
+        ],
+        "hit_limit": 0
+      },
+      "gate": false,
+      "checkpoint": "ba8849de99783c4d2d349b0219029a5f9c2d66134564673945b75808b63f06ee"
+    },
+    {
+      "step": 7200,
+      "extra": 6000,
+      "fit": {
+        "r2": 0.8556339709423013,
+        "delta_ratio": 0.9093011015383828,
+        "delta_cosine": 0.900775622678496,
+        "cases": [
+          {
+            "index": 1,
+            "r2": 0.845862266302315,
+            "delta_ratio": 0.9061082215669639,
+            "delta_cosine": 0.8946613752322287,
+            "frames": 153,
+            "l1": 0.2311987727880478
+          },
+          {
+            "index": 2,
+            "r2": 0.8654562598788597,
+            "delta_ratio": 0.9253581085763671,
+            "delta_cosine": 0.9175393441347209,
+            "frames": 139,
+            "l1": 0.22897395491600037
+          },
+          {
+            "index": 3,
+            "r2": 0.8441327041584081,
+            "delta_ratio": 0.8911132451541826,
+            "delta_cosine": 0.8851506967345021,
+            "frames": 125,
+            "l1": 0.23717224597930908
+          },
+          {
+            "index": 6,
+            "r2": 0.8635430630589017,
+            "delta_ratio": 0.9137669352209645,
+            "delta_cosine": 0.905641696281628,
+            "frames": 199,
+            "l1": 0.22930867969989777
+          }
+        ]
+      },
+      "text": {
+        "step": 7200,
+        "edits": 17,
+        "chars": 58,
+        "cases": [
+          {
+            "index": 1,
+            "chars": 16,
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 2,
+            "edit_distance": 5,
+            "frames": 153,
+            "seconds": 3.0613333333333332,
+            "hit_limit": false,
+            "sha256": "426e72b615561b277b8f05093d1180423ee6363466eca640fe76df8969b26bc7"
+          },
+          {
+            "index": 2,
+            "chars": 13,
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3,
+            "frames": 139,
+            "seconds": 2.784,
+            "hit_limit": false,
+            "sha256": "f3b73129297132b9af1d6f9a8d4d948a021d34ef628a1032c18ba29ea120f7e3"
+          },
+          {
+            "index": 3,
+            "chars": 10,
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 2,
+            "frames": 125,
+            "seconds": 2.496,
+            "hit_limit": false,
+            "sha256": "8ee80d4d5ead5115154ec357f567c65be2de292faf6d25353ac3f302d45eaeb9"
+          },
+          {
+            "index": 6,
+            "chars": 19,
+            "substitutions": 6,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 7,
+            "frames": 199,
+            "seconds": 3.978666666666667,
+            "hit_limit": false,
+            "sha256": "7b6ca4178c9d27ff861c5ef61e11a80e9d5e5ad66add3835655076e3ee463f5b"
+          }
+        ],
+        "hit_limit": 0
+      },
+      "gate": false,
+      "checkpoint": "86a54132e5a876a5c9838698520436d28a015fb453d95e448f040cf7dd4440f3"
+    },
+    {
+      "step": 9200,
+      "extra": 8000,
+      "fit": {
+        "r2": 0.8609636345686957,
+        "delta_ratio": 0.9144601705642095,
+        "delta_cosine": 0.9045700889031602,
+        "cases": [
+          {
+            "index": 1,
+            "r2": 0.8495391932588567,
+            "delta_ratio": 0.9103177734345695,
+            "delta_cosine": 0.8974452122620028,
+            "frames": 153,
+            "l1": 0.2278938740491867
+          },
+          {
+            "index": 2,
+            "r2": 0.8703085442920234,
+            "delta_ratio": 0.9297615856814754,
+            "delta_cosine": 0.9206452100220844,
+            "frames": 139,
+            "l1": 0.22390665113925934
+          },
+          {
+            "index": 3,
+            "r2": 0.8492496735471187,
+            "delta_ratio": 0.8961430532323083,
+            "delta_cosine": 0.8893080369209001,
+            "frames": 125,
+            "l1": 0.2327568382024765
+          },
+          {
+            "index": 6,
+            "r2": 0.8705970532428856,
+            "delta_ratio": 0.9203431134485488,
+            "delta_cosine": 0.9105345389621337,
+            "frames": 199,
+            "l1": 0.2223665565252304
+          }
+        ]
+      },
+      "text": {
+        "step": 9200,
+        "edits": 12,
+        "chars": 58,
+        "cases": [
+          {
+            "index": 1,
+            "chars": 16,
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2,
+            "frames": 153,
+            "seconds": 3.0613333333333332,
+            "hit_limit": false,
+            "sha256": "614d12f469e0fb1f129c041d4d91bce98fef9b5d82dfc152bd14ded7b0c84473"
+          },
+          {
+            "index": 2,
+            "chars": 13,
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3,
+            "frames": 139,
+            "seconds": 2.784,
+            "hit_limit": false,
+            "sha256": "538aecc503e7937300e0dd9fd3955b6b245a2db7221111ac121caa6d2baa3220"
+          },
+          {
+            "index": 3,
+            "chars": 10,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0,
+            "frames": 125,
+            "seconds": 2.496,
+            "hit_limit": false,
+            "sha256": "33ec82fb39e6fecf87fa06a57578f674af06f94501a0d40cbf9efee4be2f5c7d"
+          },
+          {
+            "index": 6,
+            "chars": 19,
+            "substitutions": 6,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 7,
+            "frames": 199,
+            "seconds": 3.978666666666667,
+            "hit_limit": false,
+            "sha256": "ee1fa6c379fff3f22f90713bf6ff9ab5d221ce5e006d73bf8f32702ae777559d"
+          }
+        ],
+        "hit_limit": 0
+      },
+      "gate": false,
+      "checkpoint": "27cba1e3002a014621c82dea1605b2ef497314fa506934c35bf8e6d353efec7b"
+    },
+    {
+      "step": 11200,
+      "extra": 10000,
+      "fit": {
+        "r2": 0.8651185712041698,
+        "delta_ratio": 0.9181940379071121,
+        "delta_cosine": 0.9075888056022486,
+        "cases": [
+          {
+            "index": 1,
+            "r2": 0.8525296029630969,
+            "delta_ratio": 0.9135101040083671,
+            "delta_cosine": 0.899759925600801,
+            "frames": 153,
+            "l1": 0.22568096220493317
+          },
+          {
+            "index": 2,
+            "r2": 0.8739524161754073,
+            "delta_ratio": 0.9329474292611192,
+            "delta_cosine": 0.9229292876104906,
+            "frames": 139,
+            "l1": 0.22045812010765076
+          },
+          {
+            "index": 3,
+            "r2": 0.8536832949637467,
+            "delta_ratio": 0.9003396985838849,
+            "delta_cosine": 0.8929978387003483,
+            "frames": 125,
+            "l1": 0.22946138679981232
+          },
+          {
+            "index": 6,
+            "r2": 0.87581744165791,
+            "delta_ratio": 0.924606692385165,
+            "delta_cosine": 0.9142076740113259,
+            "frames": 199,
+            "l1": 0.2179444283246994
+          }
+        ]
+      },
+      "text": {
+        "step": 11200,
+        "edits": 9,
+        "chars": 58,
+        "cases": [
+          {
+            "index": 1,
+            "chars": 16,
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3,
+            "frames": 153,
+            "seconds": 3.0613333333333332,
+            "hit_limit": false,
+            "sha256": "6d289bfb8b10306d511003274f67fda130a79635197cf83027a39bd9ef3252fb"
+          },
+          {
+            "index": 2,
+            "chars": 13,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0,
+            "frames": 139,
+            "seconds": 2.784,
+            "hit_limit": false,
+            "sha256": "72b9d232108c7e384d0dcf65ce975b2f6eb196290e77aa940bd5b452b8f4f89c"
+          },
+          {
+            "index": 3,
+            "chars": 10,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0,
+            "frames": 125,
+            "seconds": 2.496,
+            "hit_limit": false,
+            "sha256": "96fca009c0d81e3844e0a47ed77836fc345fa2299ae9b1efc7a864c8a7bc50f5"
+          },
+          {
+            "index": 6,
+            "chars": 19,
+            "substitutions": 6,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 6,
+            "frames": 199,
+            "seconds": 3.978666666666667,
+            "hit_limit": false,
+            "sha256": "f6931d67f8b3e6535f6aeaab0b05a2ecee067e0a956104afbd95361b48dbbc0e"
+          }
+        ],
+        "hit_limit": 0
+      },
+      "gate": true,
+      "checkpoint": "6f5066ad5d81349abd8126801e581d4bdb1b5010a04042095e467841b2ad2225"
+    }
+  ],
+  "verified_audio_tracks": 24,
+  "verified_updates": 10000,
+  "head_diagnostic": null
+}

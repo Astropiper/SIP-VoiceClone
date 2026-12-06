@@ -1,0 +1,229 @@
+{
+  "checkpoint": "10000",
+  "dev_frame_fit": {
+    "1200": {
+      "mean_cosine": 0.38723815492274155,
+      "residual_cosine": 0.11172040557409464,
+      "frame_cosine": 0.0640399761295611,
+      "predicted_residual_rms": 0.037323686733962864,
+      "real_residual_rms": 0.2055916777284137,
+      "residual_ratio": 0.18287925254342421,
+      "predicted_norm_rms": 0.2930587977170944,
+      "target_norm_rms": 0.9967095156510671,
+      "r2": -0.04552888714558575,
+      "l1_prediction": 0.8032062749067942,
+      "l1_block_mean": 0.8038709397051998,
+      "l1_prototype": 0.8195292750994364,
+      "l1_zero": 0.8018786609172821,
+      "output_weight_norm": 14.920571327209473,
+      "prototype_weight_norm": 13.448250770568848,
+      "sentences": 6,
+      "skipped_unknown": [
+        "0002",
+        "0003",
+        "0004"
+      ],
+      "tokens": 85,
+      "one_frame_fraction": 0.27058823529411763,
+      "repeated_token_types": 20,
+      "repeated_mean_predicted_similarity": 0.6788182905829749,
+      "repeated_mean_real_similarity": 0.6915595267334859
+    },
+    "10000": {
+      "mean_cosine": 0.39986329195812825,
+      "residual_cosine": 0.06460339556055077,
+      "frame_cosine": 0.12360564325046271,
+      "predicted_residual_rms": 0.05319242241110908,
+      "real_residual_rms": 0.18728244964005958,
+      "residual_ratio": 0.2839097866369595,
+      "predicted_norm_rms": 0.3088448643684387,
+      "target_norm_rms": 0.9986912343237135,
+      "r2": 0.0017313436117965973,
+      "l1_prediction": 0.8007829387982687,
+      "l1_block_mean": 0.8025600582234952,
+      "l1_prototype": 0.7999002734820048,
+      "l1_zero": 0.8034524122873942,
+      "output_weight_norm": 14.335578918457031,
+      "prototype_weight_norm": 7.164513111114502,
+      "sentences": 9,
+      "skipped_unknown": [],
+      "tokens": 169,
+      "one_frame_fraction": 0.0,
+      "repeated_token_types": 35,
+      "repeated_mean_predicted_similarity": 0.9657231168397914,
+      "repeated_mean_real_similarity": 0.977216128401267
+    }
+  },
+  "train_frame_fit": {
+    "zero_l1": 0.8009266257286072,
+    "prediction_l1": 0.7509734034538269,
+    "prototype_l1": 0.7812017649412155,
+    "r2": 0.10338227716682216,
+    "frame_cosine": 0.29327882893545737,
+    "predicted_rms": 0.34807269275188446,
+    "target_rms": 0.9957961589097977
+  },
+  "content_decomposition": {
+    "characters": 148,
+    "totals": {
+      "predicted": 138,
+      "real": 4,
+      "predicted_mean_real_change": 51,
+      "real_mean_predicted_change": 140,
+      "real_mean": 141
+    },
+    "cases": [
+      {
+        "id": "0001",
+        "chars": 16,
+        "edits": {
+          "predicted": 16,
+          "real": 0,
+          "predicted_mean_real_change": 1,
+          "real_mean_predicted_change": 16,
+          "real_mean": 15
+        },
+        "residual_rms": {
+          "predicted": 0.042754292977299165,
+          "real": 0.19098677684267454
+        }
+      },
+      {
+        "id": "0002",
+        "chars": 35,
+        "edits": {
+          "predicted": 32,
+          "real": 0,
+          "predicted_mean_real_change": 8,
+          "real_mean_predicted_change": 33,
+          "real_mean": 33
+        },
+        "residual_rms": {
+          "predicted": 0.034788731884080853,
+          "real": 0.18969180508309236
+        }
+      },
+      {
+        "id": "0003",
+        "chars": 30,
+        "edits": {
+          "predicted": 30,
+          "real": 0,
+          "predicted_mean_real_change": 20,
+          "real_mean_predicted_change": 28,
+          "real_mean": 28
+        },
+        "residual_rms": {
+          "predicted": 0.037981447865810064,
+          "real": 0.1886080057094644
+        }
+      },
+      {
+        "id": "0004",
+        "chars": 8,
+        "edits": {
+          "predicted": 8,
+          "real": 0,
+          "predicted_mean_real_change": 2,
+          "real_mean_predicted_change": 7,
+          "real_mean": 8
+        },
+        "residual_rms": {
+          "predicted": 0.05514024063016941,
+          "real": 0.18371871842066959
+        }
+      },
+      {
+        "id": "0005",
+        "chars": 16,
+        "edits": {
+          "predicted": 14,
+          "real": 0,
+          "predicted_mean_real_change": 5,
+          "real_mean_predicted_change": 16,
+          "real_mean": 16
+        },
+        "residual_rms": {
+          "predicted": 0.04854613960219144,
+          "real": 0.17288507258848151
+        }
+      },
+      {
+        "id": "0006",
+        "chars": 8,
+        "edits": {
+          "predicted": 8,
+          "real": 2,
+          "predicted_mean_real_change": 6,
+          "real_mean_predicted_change": 8,
+          "real_mean": 8
+        },
+        "residual_rms": {
+          "predicted": 0.06573684880376642,
+          "real": 0.19021365156032713
+        }
+      },
+      {
+        "id": "0007",
+        "chars": 12,
+        "edits": {
+          "predicted": 10,
+          "real": 1,
+          "predicted_mean_real_change": 1,
+          "real_mean_predicted_change": 12,
+          "real_mean": 12
+        },
+        "residual_rms": {
+          "predicted": 0.06794237697923891,
+          "real": 0.19097130935781456
+        }
+      },
+      {
+        "id": "0008",
+        "chars": 12,
+        "edits": {
+          "predicted": 12,
+          "real": 1,
+          "predicted_mean_real_change": 4,
+          "real_mean_predicted_change": 11,
+          "real_mean": 10
+        },
+        "residual_rms": {
+          "predicted": 0.05633789668524795,
+          "real": 0.18690531374783828
+        }
+      },
+      {
+        "id": "0009",
+        "chars": 11,
+        "edits": {
+          "predicted": 8,
+          "real": 0,
+          "predicted_mean_real_change": 4,
+          "real_mean_predicted_change": 9,
+          "real_mean": 11
+        },
+        "residual_rms": {
+          "predicted": 0.06950382627217751,
+          "real": 0.19156139345017392
+        }
+      }
+    ]
+  },
+  "token_mean_ceiling": {
+    "status": "completed",
+    "clips": 160,
+    "r2": 0.0003356803117845475,
+    "l1": 0.8046168967605549,
+    "predicted_rms": 0.0029567882986826126,
+    "target_rms": 0.9999999974771383,
+    "frame_cosine": 0.09112283807917351,
+    "tokens": 490,
+    "caveat": "alignment is model-derived, not a clean upper bound; RMS near zero shows cross-context averaging cancels token features"
+  },
+  "scoring_verification": {
+    "tracks": 45,
+    "method": "independent Levenshtein recomputation from private recognitions",
+    "totals_match": true
+  }
+}

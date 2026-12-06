@@ -1,0 +1,1447 @@
+{
+  "diagnostic": {
+    "status": "completed",
+    "source_sha256": "7df5c2e0699fe5ed539002efbacaeb01bc542c4ea9761e4a057f1b7d2d76123b",
+    "asr": "Qwen3-ASR-1.7B",
+    "cases": [
+      {
+        "id": "0001",
+        "scene": "1",
+        "chars": 16,
+        "scores": {
+          "pure": {
+            "substitutions": 10,
+            "deletions": 6,
+            "insertions": 0,
+            "edit_distance": 16
+          },
+          "fixed_free": {
+            "substitutions": 12,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 16
+          },
+          "teacher": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "teacher_wrong_text": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "previous_copy": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          }
+        },
+        "errors": {
+          "free": 0.8841556906700134,
+          "teacher": 0.5577713847160339,
+          "wrong_text": 0.558587908744812,
+          "previous_copy": 0.6454555988311768
+        },
+        "teacher_text_distance": 0.09250472486019135,
+        "counts": [
+          8,
+          7,
+          11,
+          3,
+          17,
+          3,
+          4,
+          9,
+          24,
+          19,
+          10,
+          7,
+          6,
+          20,
+          9,
+          8,
+          25,
+          9
+        ]
+      },
+      {
+        "id": "0002",
+        "scene": "2",
+        "chars": 35,
+        "scores": {
+          "pure": {
+            "substitutions": 20,
+            "deletions": 13,
+            "insertions": 0,
+            "edit_distance": 33
+          },
+          "fixed_free": {
+            "substitutions": 34,
+            "deletions": 0,
+            "insertions": 222,
+            "edit_distance": 256
+          },
+          "teacher": {
+            "substitutions": 3,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 4
+          },
+          "teacher_wrong_text": {
+            "substitutions": 3,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 4
+          },
+          "previous_copy": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          }
+        },
+        "errors": {
+          "free": 0.8881773948669434,
+          "teacher": 0.5634085536003113,
+          "wrong_text": 0.5638803243637085,
+          "previous_copy": 0.5910898447036743
+        },
+        "teacher_text_distance": 0.08173282444477081,
+        "counts": [
+          8,
+          13,
+          22,
+          9,
+          15,
+          9,
+          7,
+          25,
+          10,
+          12,
+          12,
+          21,
+          12,
+          12,
+          10,
+          7,
+          15,
+          16,
+          7,
+          10,
+          18,
+          12,
+          12,
+          15,
+          12,
+          25,
+          12,
+          12,
+          10,
+          25,
+          21,
+          19,
+          18,
+          9,
+          6,
+          21,
+          5,
+          7,
+          27,
+          12,
+          9
+        ]
+      },
+      {
+        "id": "0003",
+        "scene": "2",
+        "chars": 30,
+        "scores": {
+          "pure": {
+            "substitutions": 19,
+            "deletions": 11,
+            "insertions": 0,
+            "edit_distance": 30
+          },
+          "fixed_free": {
+            "substitutions": 15,
+            "deletions": 15,
+            "insertions": 0,
+            "edit_distance": 30
+          },
+          "teacher": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "teacher_wrong_text": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "previous_copy": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          }
+        },
+        "errors": {
+          "free": 0.8741793632507324,
+          "teacher": 0.5646957755088806,
+          "wrong_text": 0.5651488900184631,
+          "previous_copy": 0.7478508949279785
+        },
+        "teacher_text_distance": 0.10101479291915894,
+        "counts": [
+          6,
+          5,
+          6,
+          6,
+          2,
+          2,
+          3,
+          4,
+          3,
+          12,
+          11,
+          5,
+          15,
+          5,
+          12,
+          13,
+          5,
+          15,
+          4,
+          10,
+          17,
+          6,
+          9,
+          13,
+          6,
+          9,
+          4,
+          9,
+          5,
+          12,
+          7,
+          17,
+          8
+        ]
+      },
+      {
+        "id": "0004",
+        "scene": "3",
+        "chars": 8,
+        "scores": {
+          "pure": {
+            "substitutions": 7,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 8
+          },
+          "fixed_free": {
+            "substitutions": 4,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 8
+          },
+          "teacher": {
+            "substitutions": 3,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 4
+          },
+          "teacher_wrong_text": {
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "previous_copy": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          }
+        },
+        "errors": {
+          "free": 0.8732632398605347,
+          "teacher": 0.5966190695762634,
+          "wrong_text": 0.5991401672363281,
+          "previous_copy": 0.722489058971405
+        },
+        "teacher_text_distance": 0.08772490173578262,
+        "counts": [
+          8,
+          14,
+          6,
+          4,
+          8,
+          6,
+          9,
+          4,
+          5,
+          9
+        ]
+      },
+      {
+        "id": "0005",
+        "scene": "3",
+        "chars": 16,
+        "scores": {
+          "pure": {
+            "substitutions": 7,
+            "deletions": 7,
+            "insertions": 0,
+            "edit_distance": 14
+          },
+          "fixed_free": {
+            "substitutions": 13,
+            "deletions": 2,
+            "insertions": 0,
+            "edit_distance": 15
+          },
+          "teacher": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "teacher_wrong_text": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "previous_copy": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          }
+        },
+        "errors": {
+          "free": 0.9077375531196594,
+          "teacher": 0.5635995268821716,
+          "wrong_text": 0.5645983219146729,
+          "previous_copy": 0.583434522151947
+        },
+        "teacher_text_distance": 0.10521016269922256,
+        "counts": [
+          22,
+          12,
+          9,
+          9,
+          6,
+          8,
+          9,
+          5,
+          11,
+          8,
+          21,
+          6,
+          9,
+          9,
+          15,
+          14,
+          8
+        ]
+      },
+      {
+        "id": "0006",
+        "scene": "3",
+        "chars": 8,
+        "scores": {
+          "pure": {
+            "substitutions": 3,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 8
+          },
+          "fixed_free": {
+            "substitutions": 3,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 8
+          },
+          "teacher": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "teacher_wrong_text": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "previous_copy": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "reference": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          }
+        },
+        "errors": {
+          "free": 0.8669147491455078,
+          "teacher": 0.5608812570571899,
+          "wrong_text": 0.5665870904922485,
+          "previous_copy": 0.6574385762214661
+        },
+        "teacher_text_distance": 0.12027048319578171,
+        "counts": [
+          7,
+          11,
+          13,
+          5,
+          6,
+          6,
+          4,
+          22,
+          7
+        ]
+      },
+      {
+        "id": "0007",
+        "scene": "4",
+        "chars": 12,
+        "scores": {
+          "pure": {
+            "substitutions": 9,
+            "deletions": 2,
+            "insertions": 0,
+            "edit_distance": 11
+          },
+          "fixed_free": {
+            "substitutions": 7,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 12
+          },
+          "teacher": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "teacher_wrong_text": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "previous_copy": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          }
+        },
+        "errors": {
+          "free": 0.8906459212303162,
+          "teacher": 0.5803417563438416,
+          "wrong_text": 0.58391273021698,
+          "previous_copy": 0.7228614687919617
+        },
+        "teacher_text_distance": 0.10399757325649261,
+        "counts": [
+          7,
+          4,
+          10,
+          4,
+          5,
+          13,
+          14,
+          5,
+          10,
+          10,
+          4,
+          3,
+          16,
+          5
+        ]
+      },
+      {
+        "id": "0008",
+        "scene": "4",
+        "chars": 12,
+        "scores": {
+          "pure": {
+            "substitutions": 7,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 12
+          },
+          "fixed_free": {
+            "substitutions": 7,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 12
+          },
+          "teacher": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "teacher_wrong_text": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "previous_copy": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "reference": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          }
+        },
+        "errors": {
+          "free": 0.8599705696105957,
+          "teacher": 0.5494660139083862,
+          "wrong_text": 0.5541273355484009,
+          "previous_copy": 0.7578584551811218
+        },
+        "teacher_text_distance": 0.09448252618312836,
+        "counts": [
+          8,
+          12,
+          14,
+          5,
+          5,
+          7,
+          3,
+          4,
+          16,
+          4,
+          5,
+          4,
+          11,
+          8
+        ]
+      },
+      {
+        "id": "0009",
+        "scene": "4",
+        "chars": 11,
+        "scores": {
+          "pure": {
+            "substitutions": 5,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 9
+          },
+          "fixed_free": {
+            "substitutions": 5,
+            "deletions": 6,
+            "insertions": 0,
+            "edit_distance": 11
+          },
+          "teacher": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "teacher_wrong_text": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "previous_copy": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "reference": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          }
+        },
+        "errors": {
+          "free": 0.8256548047065735,
+          "teacher": 0.5488990545272827,
+          "wrong_text": 0.5590154528617859,
+          "previous_copy": 0.7808411717414856
+        },
+        "teacher_text_distance": 0.09198593348264694,
+        "counts": [
+          9,
+          6,
+          9,
+          4,
+          4,
+          9,
+          14,
+          6,
+          5,
+          6,
+          4,
+          7,
+          6
+        ]
+      }
+    ],
+    "totals": {
+      "pure": 141,
+      "fixed_free": 368,
+      "teacher": 13,
+      "teacher_wrong_text": 12,
+      "previous_copy": 5,
+      "reference": 4
+    },
+    "teacher_rescue": true,
+    "wrong_text_extra_edits": -1
+  },
+  "records": {
+    "control": {
+      "exit": {
+        "status": "completed",
+        "step": 10000,
+        "seconds": 902.3904523560777
+      },
+      "protocol": {
+        "seed": 21330,
+        "steps": 10000,
+        "arm": "control",
+        "source": "7df5c2e0699fe5ed539002efbacaeb01bc542c4ea9761e4a057f1b7d2d76123b",
+        "cache_sha256": "768589e5bade621810fba5dc20eed7de576ba9cf1ecfd75ecc03efac7148df57",
+        "allocation_sha256": "cf1751873fddaa1c870544ad5493e751a55e5eb1e116530362725a0a8dc53cba",
+        "previous_target_zeroed": false,
+        "same_generated_previous": true,
+        "smoke": false
+      },
+      "score": {
+        "status": "completed",
+        "step": 10000,
+        "checkpoint": "45b56be94e9e4c57110d9d2bbb99f92ec5f831a60b6f696cac2f59bde3f456ca",
+        "asr": "Qwen3-ASR-1.7B",
+        "cases": [
+          {
+            "id": "0001",
+            "kind": "dev",
+            "scene": "1",
+            "substitutions": 12,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 16,
+            "chars": 16,
+            "seconds": 3.936,
+            "frames": 197,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "4440f34d8aadaac7a7e25d0d65ac3508d6c94118fd3fc7d732be350c5a5ebc56"
+          },
+          {
+            "id": "0002",
+            "kind": "dev",
+            "scene": "2",
+            "substitutions": 34,
+            "deletions": 0,
+            "insertions": 94,
+            "edit_distance": 128,
+            "chars": 35,
+            "seconds": 6.944,
+            "frames": 347,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "5eee4f749d31f6e62c017c4b141f200f60242ab20d2851ba5c3362ac9a3d2a2d"
+          },
+          {
+            "id": "0003",
+            "kind": "dev",
+            "scene": "2",
+            "substitutions": 14,
+            "deletions": 15,
+            "insertions": 0,
+            "edit_distance": 29,
+            "chars": 30,
+            "seconds": 7.317333333333333,
+            "frames": 366,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "39e4bc9ea3a4244fe10f0358492459478b9239290ac9a3cf478ef5eda74b6693"
+          },
+          {
+            "id": "0004",
+            "kind": "dev",
+            "scene": "3",
+            "substitutions": 2,
+            "deletions": 6,
+            "insertions": 0,
+            "edit_distance": 8,
+            "chars": 8,
+            "seconds": 1.5573333333333332,
+            "frames": 78,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "36f61a8c9ea9b857e3e7824d2c2537d05aaab768a91d7045deff4fe8e6165700"
+          },
+          {
+            "id": "0005",
+            "kind": "dev",
+            "scene": "3",
+            "substitutions": 7,
+            "deletions": 9,
+            "insertions": 0,
+            "edit_distance": 16,
+            "chars": 16,
+            "seconds": 2.421333333333333,
+            "frames": 121,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "70b6ed09eaa3eda2afba20426a35e1a39854f270947f5edef357fd2d15c47af9"
+          },
+          {
+            "id": "0006",
+            "kind": "dev",
+            "scene": "3",
+            "substitutions": 3,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 8,
+            "chars": 8,
+            "seconds": 1.536,
+            "frames": 77,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "59593fa8657305170f874cd0a849e536d20121d91f00407e5278438fabc0db5b"
+          },
+          {
+            "id": "0007",
+            "kind": "dev",
+            "scene": "4",
+            "substitutions": 4,
+            "deletions": 6,
+            "insertions": 0,
+            "edit_distance": 10,
+            "chars": 12,
+            "seconds": 2.72,
+            "frames": 136,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "0408530514ea92e2972e9d3c1bab982445e0d76d84563d34879ba91c387a96ad"
+          },
+          {
+            "id": "0008",
+            "kind": "dev",
+            "scene": "4",
+            "substitutions": 2,
+            "deletions": 10,
+            "insertions": 0,
+            "edit_distance": 12,
+            "chars": 12,
+            "seconds": 2.058666666666667,
+            "frames": 103,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "b172ea5f2d7c61b7c09941e4e1083f0a747bb1ab7a2da76120f473a606345029"
+          },
+          {
+            "id": "0009",
+            "kind": "dev",
+            "scene": "4",
+            "substitutions": 3,
+            "deletions": 8,
+            "insertions": 0,
+            "edit_distance": 11,
+            "chars": 11,
+            "seconds": 2.944,
+            "frames": 147,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "3ec9dd6e36352e5aae685c443329599b4456668f160425e42caa0dd7d4c95de9"
+          },
+          {
+            "id": "new-1",
+            "kind": "new",
+            "scene": "new",
+            "substitutions": 3,
+            "deletions": 7,
+            "insertions": 0,
+            "edit_distance": 10,
+            "chars": 10,
+            "seconds": 1.8346666666666667,
+            "frames": 92,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "caaea31904db4a39e30e6335789dc9b8248babd96f1b10703248a4277364d59a"
+          },
+          {
+            "id": "new-2",
+            "kind": "new",
+            "scene": "new",
+            "substitutions": 2,
+            "deletions": 9,
+            "insertions": 0,
+            "edit_distance": 11,
+            "chars": 13,
+            "seconds": 2.016,
+            "frames": 101,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "2a8b6af7fd9290fe351dafc90c50423840ff7cc521fcbb878057cd62e31fac76"
+          },
+          {
+            "id": "probe-1",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 3,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.4186666666666667,
+            "frames": 71,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "8535fced8e80e44909cd4654ba6f0892a13a21c586f1ea737c8f551bc0b70d5d",
+            "swap_success": false
+          },
+          {
+            "id": "probe-2",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 3,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.664,
+            "frames": 83,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "a3f20c1be0dbc99f2f2b19e45a368460873e0a970cf8110cab5d6ec50dd0b928",
+            "swap_success": false
+          },
+          {
+            "id": "probe-3",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 1,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 5,
+            "chars": 5,
+            "seconds": 1.536,
+            "frames": 77,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "e9820b02397a95a7f0959f74fb8e7524daffd708be0de0208ab0afb404d22b9f",
+            "swap_success": false
+          },
+          {
+            "id": "probe-4",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 2,
+            "deletions": 3,
+            "insertions": 0,
+            "edit_distance": 5,
+            "chars": 5,
+            "seconds": 1.344,
+            "frames": 67,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "cbb4c3a38fb680dc5f834ca880699f95ae549b310b3ebb6d58e79c4cf6dc5f1b",
+            "swap_success": false
+          },
+          {
+            "id": "covered-1-1",
+            "kind": "covered",
+            "scene": "C1",
+            "substitutions": 2,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.3013333333333332,
+            "frames": 65,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "4653b9784267f87fd580cbbb947285c385ad940d77361fec8396327287ddb44b",
+            "swap_success": false
+          },
+          {
+            "id": "covered-1-2",
+            "kind": "covered",
+            "scene": "C1",
+            "substitutions": 2,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.2586666666666666,
+            "frames": 63,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "379e95a7dff6ad4fe211384fa5588692b1318ee337f922b4d48565995e6cca8f",
+            "swap_success": false
+          },
+          {
+            "id": "covered-2-1",
+            "kind": "covered",
+            "scene": "C2",
+            "substitutions": 0,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 4,
+            "chars": 5,
+            "seconds": 0.8426666666666667,
+            "frames": 42,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "45eb98e628abdde2a71e901cb10c4487fc9d3abf6868bff8eceb6760e12abda5",
+            "swap_success": false
+          },
+          {
+            "id": "covered-2-2",
+            "kind": "covered",
+            "scene": "C2",
+            "substitutions": 2,
+            "deletions": 3,
+            "insertions": 0,
+            "edit_distance": 5,
+            "chars": 5,
+            "seconds": 0.8,
+            "frames": 40,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "1f0e200bf2707d3f2cc5b1fb9b5aa97b16a201b58d4ffbd4ad0aad78a55f8b85",
+            "swap_success": false
+          }
+        ],
+        "dev": {
+          "edits": 238,
+          "chars": 148,
+          "substitutions": 81,
+          "deletions": 63,
+          "insertions": 94,
+          "unknown": 0,
+          "hit_limit": 0,
+          "median_seconds": 2.72
+        },
+        "scenes": {
+          "1": {
+            "edits": 16,
+            "chars": 16,
+            "substitutions": 12,
+            "deletions": 4,
+            "insertions": 0,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 3.936
+          },
+          "2": {
+            "edits": 157,
+            "chars": 65,
+            "substitutions": 48,
+            "deletions": 15,
+            "insertions": 94,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 7.1306666666666665
+          },
+          "3": {
+            "edits": 32,
+            "chars": 32,
+            "substitutions": 12,
+            "deletions": 20,
+            "insertions": 0,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 1.5573333333333332
+          },
+          "4": {
+            "edits": 33,
+            "chars": 35,
+            "substitutions": 9,
+            "deletions": 24,
+            "insertions": 0,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 2.72
+          }
+        },
+        "new": {
+          "edits": 21,
+          "chars": 23,
+          "substitutions": 5,
+          "deletions": 16,
+          "insertions": 0,
+          "unknown": 0,
+          "hit_limit": 0,
+          "median_seconds": 1.9253333333333333
+        },
+        "swaps": {
+          "probe": [
+            false,
+            false
+          ],
+          "covered": [
+            false,
+            false
+          ]
+        },
+        "all_hits": 0
+      }
+    },
+    "restricted": {
+      "exit": {
+        "status": "completed",
+        "step": 10000,
+        "seconds": 894.8034562412649
+      },
+      "protocol": {
+        "seed": 21330,
+        "steps": 10000,
+        "arm": "restricted",
+        "source": "7df5c2e0699fe5ed539002efbacaeb01bc542c4ea9761e4a057f1b7d2d76123b",
+        "cache_sha256": "768589e5bade621810fba5dc20eed7de576ba9cf1ecfd75ecc03efac7148df57",
+        "allocation_sha256": "cf1751873fddaa1c870544ad5493e751a55e5eb1e116530362725a0a8dc53cba",
+        "previous_target_zeroed": true,
+        "same_generated_previous": true,
+        "smoke": false
+      },
+      "score": {
+        "status": "completed",
+        "step": 10000,
+        "checkpoint": "13346065602adaf3a9d6d1252a5111fe82ee2fe64128fa28397df913ae2d44ae",
+        "asr": "Qwen3-ASR-1.7B",
+        "cases": [
+          {
+            "id": "0001",
+            "kind": "dev",
+            "scene": "1",
+            "substitutions": 1,
+            "deletions": 15,
+            "insertions": 0,
+            "edit_distance": 16,
+            "chars": 16,
+            "seconds": 4.16,
+            "frames": 208,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "8d29ce8b27ad3082038136e9c63b7160005726aaef4fa5b7c88e4f6846e7d964"
+          },
+          {
+            "id": "0002",
+            "kind": "dev",
+            "scene": "2",
+            "substitutions": 3,
+            "deletions": 32,
+            "insertions": 0,
+            "edit_distance": 35,
+            "chars": 35,
+            "seconds": 6.997333333333334,
+            "frames": 350,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "963c261c37a7834f12490374898223a94dcb0e94dc07e14c39d6b4ea8ac297f7"
+          },
+          {
+            "id": "0003",
+            "kind": "dev",
+            "scene": "2",
+            "substitutions": 30,
+            "deletions": 0,
+            "insertions": 226,
+            "edit_distance": 256,
+            "chars": 30,
+            "seconds": 7.274666666666667,
+            "frames": 364,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "33435687c8b0c99c84c4d551c8770020503c88409caa4b2d9b804351bbadbedd"
+          },
+          {
+            "id": "0004",
+            "kind": "dev",
+            "scene": "3",
+            "substitutions": 1,
+            "deletions": 7,
+            "insertions": 0,
+            "edit_distance": 8,
+            "chars": 8,
+            "seconds": 1.6426666666666667,
+            "frames": 82,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "f2e6204fe94d20b9ae00e54c3284ec6c48ff8be92481700edd6f0077eb437819"
+          },
+          {
+            "id": "0005",
+            "kind": "dev",
+            "scene": "3",
+            "substitutions": 2,
+            "deletions": 14,
+            "insertions": 0,
+            "edit_distance": 16,
+            "chars": 16,
+            "seconds": 2.538666666666667,
+            "frames": 127,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "9f0137d0f2f463fa92922df0943937b1c130375f4828877e2a808edec31d5e12"
+          },
+          {
+            "id": "0006",
+            "kind": "dev",
+            "scene": "3",
+            "substitutions": 3,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 8,
+            "seconds": 1.5786666666666667,
+            "frames": 79,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "cce7b894bdc76c1e598dc73ae53743d3fe5cbbc81cf124e80d55ab311a7ab7f0"
+          },
+          {
+            "id": "0007",
+            "kind": "dev",
+            "scene": "4",
+            "substitutions": 2,
+            "deletions": 10,
+            "insertions": 0,
+            "edit_distance": 12,
+            "chars": 12,
+            "seconds": 2.88,
+            "frames": 144,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "fbc42fb3ac86cf79d194648281ed163cc8ec266d4915a0d23f70330a53aa7aed"
+          },
+          {
+            "id": "0008",
+            "kind": "dev",
+            "scene": "4",
+            "substitutions": 5,
+            "deletions": 7,
+            "insertions": 0,
+            "edit_distance": 12,
+            "chars": 12,
+            "seconds": 2.2613333333333334,
+            "frames": 113,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "e46ca2aae10f1c7dbb10871e52cfd794df19000ea78932f728d899e210b5a845"
+          },
+          {
+            "id": "0009",
+            "kind": "dev",
+            "scene": "4",
+            "substitutions": 4,
+            "deletions": 7,
+            "insertions": 0,
+            "edit_distance": 11,
+            "chars": 11,
+            "seconds": 2.72,
+            "frames": 136,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "2f991114a75919ac46f23462898fcc5c7e0c56e38e05fbd5481dffb5f661525a"
+          },
+          {
+            "id": "new-1",
+            "kind": "new",
+            "scene": "new",
+            "substitutions": 3,
+            "deletions": 6,
+            "insertions": 0,
+            "edit_distance": 9,
+            "chars": 10,
+            "seconds": 1.8026666666666666,
+            "frames": 90,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "47c875e7cd5bd7b9e6a6a1040815f21a0b439384013dc337e981a78027ba3bf0"
+          },
+          {
+            "id": "new-2",
+            "kind": "new",
+            "scene": "new",
+            "substitutions": 4,
+            "deletions": 9,
+            "insertions": 0,
+            "edit_distance": 13,
+            "chars": 13,
+            "seconds": 1.984,
+            "frames": 99,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "92891928072aba4987bac5cc9ce0d2890d309cef7f06e2c377924c515c783b59"
+          },
+          {
+            "id": "probe-1",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 2,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.4186666666666667,
+            "frames": 71,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "cea14b3ed7dd81d0f621945d7d20f4fab1342d2539cb3df5ddc4ffc79bd48d91",
+            "swap_success": false
+          },
+          {
+            "id": "probe-2",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 2,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.6746666666666667,
+            "frames": 84,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "ce4c4adb3f23e5af3f57ffec995ce58018c531d260e4d599d229f919222c511d",
+            "swap_success": false
+          },
+          {
+            "id": "probe-3",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 1,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 5,
+            "chars": 5,
+            "seconds": 1.504,
+            "frames": 75,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "5fb8605f7810dd6ca6e07f33f403aa9e30c4bce54dbf5ab14c44ec914192acc1",
+            "swap_success": false
+          },
+          {
+            "id": "probe-4",
+            "kind": "probe",
+            "scene": "probe",
+            "substitutions": 1,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 5,
+            "chars": 5,
+            "seconds": 1.216,
+            "frames": 61,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "25af1447549b9846c16116daca2a00e3a17622842c091a31c088a7b07d76b86f",
+            "swap_success": false
+          },
+          {
+            "id": "covered-1-1",
+            "kind": "covered",
+            "scene": "C1",
+            "substitutions": 1,
+            "deletions": 6,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.2586666666666666,
+            "frames": 63,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "40200633436f0730fa89d5d76bfef9362b2af9b377b9ae3b3b7ff26ebb59d9d1",
+            "swap_success": false
+          },
+          {
+            "id": "covered-1-2",
+            "kind": "covered",
+            "scene": "C1",
+            "substitutions": 2,
+            "deletions": 5,
+            "insertions": 0,
+            "edit_distance": 7,
+            "chars": 7,
+            "seconds": 1.216,
+            "frames": 61,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "cabafaedb241fb4f52ef1f87c075ef67470c9456a2d4e2b35e2e387fce100dac",
+            "swap_success": false
+          },
+          {
+            "id": "covered-2-1",
+            "kind": "covered",
+            "scene": "C2",
+            "substitutions": 1,
+            "deletions": 4,
+            "insertions": 0,
+            "edit_distance": 5,
+            "chars": 5,
+            "seconds": 0.8213333333333334,
+            "frames": 41,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "258e798b2ad233200ed2db043eee602c81349899d35c12ffe15983fd8bd95fe4",
+            "swap_success": false
+          },
+          {
+            "id": "covered-2-2",
+            "kind": "covered",
+            "scene": "C2",
+            "substitutions": 1,
+            "deletions": 3,
+            "insertions": 0,
+            "edit_distance": 4,
+            "chars": 5,
+            "seconds": 0.7573333333333333,
+            "frames": 38,
+            "unknown": 0,
+            "hit_limit": false,
+            "sha256": "89414fc62e37c2ddcad14bcb193681a73d782186b8d0709f84611ad5fa453883",
+            "swap_success": false
+          }
+        ],
+        "dev": {
+          "edits": 373,
+          "chars": 148,
+          "substitutions": 51,
+          "deletions": 96,
+          "insertions": 226,
+          "unknown": 0,
+          "hit_limit": 0,
+          "median_seconds": 2.72
+        },
+        "scenes": {
+          "1": {
+            "edits": 16,
+            "chars": 16,
+            "substitutions": 1,
+            "deletions": 15,
+            "insertions": 0,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 4.16
+          },
+          "2": {
+            "edits": 291,
+            "chars": 65,
+            "substitutions": 33,
+            "deletions": 32,
+            "insertions": 226,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 7.136
+          },
+          "3": {
+            "edits": 31,
+            "chars": 32,
+            "substitutions": 6,
+            "deletions": 25,
+            "insertions": 0,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 1.6426666666666667
+          },
+          "4": {
+            "edits": 35,
+            "chars": 35,
+            "substitutions": 11,
+            "deletions": 24,
+            "insertions": 0,
+            "unknown": 0,
+            "hit_limit": 0,
+            "median_seconds": 2.72
+          }
+        },
+        "new": {
+          "edits": 22,
+          "chars": 23,
+          "substitutions": 7,
+          "deletions": 15,
+          "insertions": 0,
+          "unknown": 0,
+          "hit_limit": 0,
+          "median_seconds": 1.8933333333333333
+        },
+        "swaps": {
+          "probe": [
+            false,
+            false
+          ],
+          "covered": [
+            false,
+            false
+          ]
+        },
+        "all_hits": 0
+      }
+    }
+  },
+  "same_trace": true,
+  "gain": -135,
+  "regressed_scenes": 2,
+  "pass": false,
+  "audited_tracks": 92
+}

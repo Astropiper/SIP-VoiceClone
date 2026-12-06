@@ -1,0 +1,92 @@
+{
+  "status": "completed",
+  "aligner_model_sha256": "47831d0e82f96b20e9034dba01a075ee06436654719f6a68289e49f1b65ce0e7",
+  "exit_code": 0,
+  "frame_grid": {
+    "first_frame_s": 0.01246875,
+    "frame_step_s": 0.02
+  },
+  "summary": {
+    "total_sentences": 4,
+    "successful": 2,
+    "full_text_match_all": true,
+    "non_overlapping_all": false,
+    "positive_durations_all": false,
+    "min_frame_ok_all": true,
+    "errors": 0,
+    "per_case": [
+      {
+        "kind": "train",
+        "full_text_match": true,
+        "non_overlapping": true,
+        "positive_durations": true,
+        "duration_reasonable": true,
+        "min_frame_ok": true,
+        "frame_consistency": true,
+        "n_pinyin": 32,
+        "n_cjk_chars": 28,
+        "n_aligner_items": 28,
+        "allocated_frames": 220,
+        "expected_frames": 270,
+        "concentration": 0.0727,
+        "max_slot_frames": 16,
+        "boundary_gaps_positive": 6,
+        "boundary_gap_frames": 44
+      },
+      {
+        "kind": "train",
+        "full_text_match": true,
+        "non_overlapping": false,
+        "positive_durations": false,
+        "duration_reasonable": true,
+        "min_frame_ok": true,
+        "frame_consistency": true,
+        "n_pinyin": 26,
+        "n_cjk_chars": 21,
+        "n_aligner_items": 21,
+        "allocated_frames": 147,
+        "expected_frames": 259,
+        "concentration": 0.1361,
+        "max_slot_frames": 20,
+        "boundary_gaps_positive": 5,
+        "boundary_gap_frames": 35
+      },
+      {
+        "kind": "dev",
+        "full_text_match": true,
+        "non_overlapping": false,
+        "positive_durations": false,
+        "duration_reasonable": true,
+        "min_frame_ok": true,
+        "frame_consistency": true,
+        "n_pinyin": 18,
+        "n_cjk_chars": 16,
+        "n_aligner_items": 16,
+        "allocated_frames": 129,
+        "expected_frames": 199,
+        "concentration": 0.155,
+        "max_slot_frames": 20,
+        "boundary_gaps_positive": 4,
+        "boundary_gap_frames": 64
+      },
+      {
+        "kind": "dev",
+        "full_text_match": true,
+        "non_overlapping": true,
+        "positive_durations": true,
+        "duration_reasonable": true,
+        "min_frame_ok": true,
+        "frame_consistency": true,
+        "n_pinyin": 41,
+        "n_cjk_chars": 35,
+        "n_aligner_items": 35,
+        "allocated_frames": 368,
+        "expected_frames": 559,
+        "concentration": 0.0652,
+        "max_slot_frames": 24,
+        "boundary_gaps_positive": 6,
+        "boundary_gap_frames": 140
+      }
+    ]
+  }
+}
