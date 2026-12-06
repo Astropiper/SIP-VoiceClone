@@ -1,0 +1,98 @@
+{
+  "train": {
+    "clips": 8,
+    "median_mel_l1": 0.727433,
+    "mean_mel_l1": 0.729299625,
+    "worst": 0.790906,
+    "buckets": {
+      "1-3s": {
+        "clips": 1,
+        "median_mel_l1": 0.765322,
+        "mean_mel_l1": 0.765322,
+        "worst": 0.765322
+      },
+      "3-5s": {
+        "clips": 1,
+        "median_mel_l1": 0.727433,
+        "mean_mel_l1": 0.727433,
+        "worst": 0.727433
+      },
+      "5-8s": {
+        "clips": 3,
+        "median_mel_l1": 0.711572,
+        "mean_mel_l1": 0.7299273333333334,
+        "worst": 0.790906
+      },
+      "8-12s": {
+        "clips": 3,
+        "median_mel_l1": 0.718926,
+        "mean_mel_l1": 0.7172866666666667,
+        "worst": 0.786336
+      }
+    }
+  },
+  "valid": {
+    "clips": 12,
+    "median_mel_l1": 1.077737,
+    "mean_mel_l1": 1.02895675,
+    "worst": 1.427963,
+    "buckets": {
+      "1-3s": {
+        "clips": 2,
+        "median_mel_l1": 1.13802,
+        "mean_mel_l1": 0.9675965,
+        "worst": 1.13802
+      },
+      "3-5s": {
+        "clips": 1,
+        "median_mel_l1": 0.740318,
+        "mean_mel_l1": 0.740318,
+        "worst": 0.740318
+      },
+      "5-8s": {
+        "clips": 6,
+        "median_mel_l1": 1.287112,
+        "mean_mel_l1": 1.1701668333333333,
+        "worst": 1.427963
+      },
+      "8-12s": {
+        "clips": 3,
+        "median_mel_l1": 0.820731,
+        "mean_mel_l1": 0.8836563333333333,
+        "worst": 1.077737
+      }
+    }
+  },
+  "test": {
+    "clips": 17,
+    "median_mel_l1": 0.895238,
+    "mean_mel_l1": 0.906285705882353,
+    "worst": 1.26061,
+    "buckets": {
+      "1-3s": {
+        "clips": 4,
+        "median_mel_l1": 0.912469,
+        "mean_mel_l1": 0.8939275,
+        "worst": 1.093875
+      },
+      "3-5s": {
+        "clips": 5,
+        "median_mel_l1": 0.974475,
+        "mean_mel_l1": 0.981962,
+        "worst": 1.26061
+      },
+      "5-8s": {
+        "clips": 2,
+        "median_mel_l1": 1.087493,
+        "mean_mel_l1": 1.0314055,
+        "worst": 1.087493
+      },
+      "8-12s": {
+        "clips": 6,
+        "median_mel_l1": 0.801268,
+        "mean_mel_l1": 0.8097543333333334,
+        "worst": 0.936877
+      }
+    }
+  }
+}

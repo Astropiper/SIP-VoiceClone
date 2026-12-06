@@ -1,0 +1,93 @@
+{
+  "task": "第三步重划-001 任务2/3：小数据重合成与旧 best.pt 在新测试集",
+  "server": "5090-1",
+  "project_root": "/data/wsl/语音信息合成",
+  "experiment_dir": "/data/wsl/语音信息合成/实验/第三步重划-001",
+  "image": "sha256:647d7bb04632b49ff12a9716856f087cfb8171f4f42d9d11f8f06b5c1c3399b4",
+  "gpu": "index 1 (0 MiB / no processes at start)",
+  "encoder": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+  "checkpoints": {
+    "1h": {
+      "path": "runs/1h/model/best.pt",
+      "sha256": "0e801800e5d2ae5071cc130ec8731a9ac7667a4091a90b63eeb2002b79d2ea36",
+      "selected_update": 400,
+      "final_update": 657,
+      "best_valid_loss": 1.0772248650390408,
+      "final_valid_loss": 1.1012249061096828,
+      "container_exit": 0
+    },
+    "0.5h": {
+      "path": "runs/0.5h/model/best.pt",
+      "sha256": "b3e4f202b15d497244e7e1cb5d396c31e53d847518330d4856ad2662ca1e0791",
+      "selected_update": 325,
+      "final_update": 375,
+      "best_valid_loss": 0.8398968115119109,
+      "final_valid_loss": 0.8406325155859425,
+      "container_exit": 0
+    },
+    "old_best": {
+      "path": "实验/还原全量直连-001/model/best.pt",
+      "sha256": "03c88bf5a9c04c27c2138e1a35df47784f8c77de01c8886bc3664ee212168c9d",
+      "selected_update": 24000,
+      "best_valid_loss": 0.47810763120651245,
+      "note": "旧验证集仅 2 段 / 11.651 秒（dev1 10.879 + dev2 0.772）"
+    }
+  },
+  "manifests": {
+    "1h-test": {"clips": 17, "sha256": "cb36381ddcdcc9457b463956a1dd657fa5344252167c3acf79d736705623e8dd"},
+    "0.5h-test": {"clips": 7, "sha256": "b76e61e0903c6e204cc03bc4a04cd5fad4c72214cc0466a685471090606e8871"},
+    "full-test": {"clips": 569, "sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"}
+  },
+  "split_checks": {
+    "1h_test_in_1h_train": 0,
+    "1h_test_in_1h_valid": 0,
+    "0.5h_test_in_0.5h_train": 0,
+    "0.5h_test_in_0.5h_valid": 0,
+    "1h_test_in_old_train": 17,
+    "0.5h_test_in_old_train": 7,
+    "full_test_in_old_train": 569,
+    "1h_test_in_full_test": 0,
+    "0.5h_test_in_full_test": 0
+  },
+  "render": {
+    "script_sha256": "6fea873b2f987e4451adf4404b29852c206e655fe84c6a4dfc32c803294acd11",
+    "launch_sha256": "a2ca07e0c7d09271b644169dddcdb02c8a2578104dc4f412cf2acb92bd768983",
+    "args": "--reference all（三段都出真实频谱重发声）",
+    "outputs": {
+      "1h": {
+        "clips": {"train": 8, "valid": 12, "test": 17},
+        "metrics_sha256": "ac2ddded32e46cda0cad3e7691d017d26b2f4ef18a5356180a3a96925543e4de",
+        "wall_seconds": 24
+      },
+      "0.5h": {
+        "clips": {"train": 8, "valid": 12, "test": 7},
+        "metrics_sha256": "3750adc273d2447132734b4ca482c70c1e60334a31ca2cba8f28710a7f2ed75b",
+        "wall_seconds": 20
+      },
+      "old-best-on-new-test": {
+        "clips": {"test": 569},
+        "metrics_sha256": "6e5cf48d7326fcafbf3b5bdd26583f49a0c6e68217e1ab7720685f1541548552",
+        "wall_seconds": 206
+      }
+    }
+  },
+  "mel_l1": {
+    "1h": {
+      "train": {"n": 8, "median": 0.727433, "mean": 0.729300, "p90": 0.786336, "max": 0.790906},
+      "valid": {"n": 12, "median": 1.077737, "mean": 1.028957, "p90": 1.330629, "max": 1.427963},
+      "test": {"n": 17, "median": 0.895238, "mean": 0.906286, "p90": 1.087493, "max": 1.260610}
+    },
+    "0.5h": {
+      "train": {"n": 8, "median": 0.839522, "mean": 0.832404, "p90": 0.852322, "max": 0.943426},
+      "valid": {"n": 12, "median": 0.819242, "mean": 0.825511, "p90": 0.871095, "max": 0.993099},
+      "test": {"n": 7, "median": 0.874680, "mean": 0.882910, "p90": 0.928390, "max": 0.948711}
+    },
+    "old_best_on_new_test": {
+      "test": {"n": 569, "median": 0.469728, "mean": 0.505933, "p90": 0.604308, "max": 1.614429, "frame_weighted_mean": 0.491940}
+    }
+  },
+  "notes": [
+    "原 render.py 的 decoder 调用传了 valid.sum(dim=1)，而 HuBERT 封装返回 1 维长度张量，直接运行会 IndexError；本轮改成传 valid 并显式传 first_frame_seconds/frame_step_seconds。",
+    "并行会话在同一实验目录另起了 full 重训与 score.py，并改写了 render.py/launch.sh；本轮产物在 20:41–20:45 已完成，metrics.jsonl 摘要与服务器一致，未再改动服务器脚本。"
+  ]
+}
