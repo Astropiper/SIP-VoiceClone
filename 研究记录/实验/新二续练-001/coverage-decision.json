@@ -1,0 +1,195 @@
+{
+  "scope": "development machine checks only; human acceptance pending",
+  "passing": 3,
+  "rows": [
+    {
+      "step": 2000,
+      "expanded_sha256": "811984d494f6a66bb24bba316ebc1818263518652e13e195dba1f703db0e8a4d",
+      "control_sha256": "414ff1d99a3cd44aadecbe01a69e7f74aa523d371308c16b53c5838d799e9eec",
+      "parent": {
+        "nine": 45,
+        "legacy_new": 6,
+        "legacy_pairs": 2,
+        "short_edits": 207,
+        "short_chars": 359,
+        "short_rejected": 11,
+        "new_pairs": 4,
+        "long_edits": 524,
+        "long_chars": 582,
+        "long_rendered": 1,
+        "control": 4
+      },
+      "control": {
+        "nine": 46,
+        "legacy_new": 7,
+        "legacy_pairs": 2,
+        "short_edits": 205,
+        "short_chars": 359,
+        "short_rejected": 11,
+        "new_pairs": 2,
+        "long_edits": 541,
+        "long_chars": 582,
+        "long_rendered": 1,
+        "control": 4
+      },
+      "expanded": {
+        "nine": 29,
+        "legacy_new": 1,
+        "legacy_pairs": 2,
+        "short_edits": 47,
+        "short_chars": 359,
+        "short_rejected": 1,
+        "new_pairs": 6,
+        "long_edits": 202,
+        "long_chars": 582,
+        "long_rendered": 6,
+        "control": 4
+      },
+      "common_short": {
+        "chars": 194,
+        "parent": 42,
+        "control": 40,
+        "expanded": 5,
+        "cases": 13
+      },
+      "checks": {
+        "short_relative_15_percent_vs_control": true,
+        "common_support_no_regression": true,
+        "legacy_nine_no_regression": true,
+        "legacy_pairs_no_regression": true,
+        "new_pairs_no_regression": true,
+        "long_rendered_increase": true,
+        "long_no_new_flags": true,
+        "no_new_short_swap_rejections": true
+      },
+      "all_machine_checks_pass": true
+    },
+    {
+      "step": 4000,
+      "expanded_sha256": "6c7b9a69d5d28794a1377caff18abd90c93a4e277ae2e95634231d1fb4af49f2",
+      "control_sha256": "f459ca68923a5df1ef8bd945c4c9c98ead89d20cd0f13266d1011be60f1f9f1d",
+      "parent": {
+        "nine": 45,
+        "legacy_new": 6,
+        "legacy_pairs": 2,
+        "short_edits": 207,
+        "short_chars": 359,
+        "short_rejected": 11,
+        "new_pairs": 4,
+        "long_edits": 524,
+        "long_chars": 582,
+        "long_rendered": 1,
+        "control": 4
+      },
+      "control": {
+        "nine": 56,
+        "legacy_new": 11,
+        "legacy_pairs": 1,
+        "short_edits": 209,
+        "short_chars": 359,
+        "short_rejected": 11,
+        "new_pairs": 2,
+        "long_edits": 536,
+        "long_chars": 582,
+        "long_rendered": 1,
+        "control": 4
+      },
+      "expanded": {
+        "nine": 25,
+        "legacy_new": 1,
+        "legacy_pairs": 3,
+        "short_edits": 48,
+        "short_chars": 359,
+        "short_rejected": 1,
+        "new_pairs": 6,
+        "long_edits": 181,
+        "long_chars": 582,
+        "long_rendered": 6,
+        "control": 4
+      },
+      "common_short": {
+        "chars": 194,
+        "parent": 42,
+        "control": 44,
+        "expanded": 7,
+        "cases": 13
+      },
+      "checks": {
+        "short_relative_15_percent_vs_control": true,
+        "common_support_no_regression": true,
+        "legacy_nine_no_regression": true,
+        "legacy_pairs_no_regression": true,
+        "new_pairs_no_regression": true,
+        "long_rendered_increase": true,
+        "long_no_new_flags": true,
+        "no_new_short_swap_rejections": true
+      },
+      "all_machine_checks_pass": true
+    },
+    {
+      "step": 6000,
+      "expanded_sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208",
+      "control_sha256": "f5604f6d2b6b7c37f33ee9ff3a8513581569282336dff171867433d56e662a35",
+      "parent": {
+        "nine": 45,
+        "legacy_new": 6,
+        "legacy_pairs": 2,
+        "short_edits": 207,
+        "short_chars": 359,
+        "short_rejected": 11,
+        "new_pairs": 4,
+        "long_edits": 524,
+        "long_chars": 582,
+        "long_rendered": 1,
+        "control": 4
+      },
+      "control": {
+        "nine": 57,
+        "legacy_new": 5,
+        "legacy_pairs": 1,
+        "short_edits": 221,
+        "short_chars": 359,
+        "short_rejected": 11,
+        "new_pairs": 1,
+        "long_edits": 536,
+        "long_chars": 582,
+        "long_rendered": 1,
+        "control": 4
+      },
+      "expanded": {
+        "nine": 23,
+        "legacy_new": 2,
+        "legacy_pairs": 4,
+        "short_edits": 45,
+        "short_chars": 359,
+        "short_rejected": 1,
+        "new_pairs": 5,
+        "long_edits": 201,
+        "long_chars": 582,
+        "long_rendered": 6,
+        "control": 4
+      },
+      "common_short": {
+        "chars": 194,
+        "parent": 42,
+        "control": 56,
+        "expanded": 7,
+        "cases": 13
+      },
+      "checks": {
+        "short_relative_15_percent_vs_control": true,
+        "common_support_no_regression": true,
+        "legacy_nine_no_regression": true,
+        "legacy_pairs_no_regression": true,
+        "new_pairs_no_regression": true,
+        "long_rendered_increase": true,
+        "long_no_new_flags": true,
+        "no_new_short_swap_rejections": true
+      },
+      "all_machine_checks_pass": true
+    }
+  ],
+  "selected_arm": "expanded",
+  "retained_step": 6000,
+  "retained_sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208"
+}

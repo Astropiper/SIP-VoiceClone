@@ -1,0 +1,28 @@
+{
+  "locked_at": "2026-12-06T06:36:43.364126+00:00",
+  "sha256": {
+    "development-questions.json": "2d77d4a04e6ed0919f086f84579479bdc31bc8d9ccf076a3ce1d5de860234344",
+    "final-questions.sealed.json": "5bfa480db4c6a6abb17c6f532c9978b43a2cd608d6423150dae5a7863ccf072c"
+  },
+  "evaluator_sha256": "f700eb281bf7b217fdbaea21163538130b98a38f5b25f42451bed59b6048b5ca",
+  "counts": {
+    "development": [
+      24,
+      12,
+      8
+    ],
+    "final": [
+      30,
+      12,
+      8
+    ]
+  },
+  "development": {
+    "distinct_texts": 56,
+    "unsupported_cases": 26
+  },
+  "final": {
+    "distinct_texts": 62,
+    "unsupported_cases": 30
+  }
+}

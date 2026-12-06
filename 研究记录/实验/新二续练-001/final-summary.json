@@ -1,0 +1,106 @@
+{
+  "checkpoint_sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208",
+  "cache_sha256": "38b4ec595cfe47410b06fc143e8d1b8505a4c8b14e5d7cc28c448d7b8e897b0b",
+  "step": 6000,
+  "status": "completed",
+  "split": "final",
+  "question_sha256": "5bfa480db4c6a6abb17c6f532c9978b43a2cd608d6423150dae5a7863ccf072c",
+  "evaluator_sha256": "628f82ffa15b3a3917ae9b3f57e403b91df46a2c5bc4cf926ba210e9ba8c6337",
+  "seconds": 161.4375227643177,
+  "aggregates": {
+    "short": {
+      "n": 30,
+      "edits": 66,
+      "chars": 409,
+      "rejected": 1,
+      "unknown_cases": 1,
+      "frame_limit": 0
+    },
+    "swap": {
+      "n": 24,
+      "edits": 68,
+      "chars": 224,
+      "rejected": 0,
+      "unknown_cases": 0,
+      "frame_limit": 0
+    },
+    "long": {
+      "n": 8,
+      "edits": 150,
+      "chars": 611,
+      "rejected": 1,
+      "unknown_cases": 1,
+      "frame_limit": 0
+    },
+    "swap_pairs": {
+      "final-swap-01": true,
+      "final-swap-02": true,
+      "final-swap-03": false,
+      "final-swap-04": false,
+      "final-swap-05": false,
+      "final-swap-06": true,
+      "final-swap-07": false,
+      "final-swap-08": false,
+      "final-swap-09": false,
+      "final-swap-10": false,
+      "final-swap-11": true,
+      "final-swap-12": false
+    },
+    "long_flags": {
+      "final-long-01": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "final-long-02": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "final-long-03": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "final-long-04": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "final-long-05": {
+        "missing": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": [],
+        "tail": true,
+        "rejected": "unsupported_text"
+      },
+      "final-long-06": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "final-long-07": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "final-long-08": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      }
+    }
+  },
+  "scope": "text only; unsupported cases count as deletions; machine flags are not human reviews"
+}

@@ -1,0 +1,8 @@
+{
+  "opened_at": "2026-12-06T07:51:29.428091+00:00",
+  "retained_sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208",
+  "decision_sha256": "fdf15ee58fa8fc7ec72c38e3b194a30bf2205314fe0566a47f817925e0827ce8",
+  "bank_sha256": "5bfa480db4c6a6abb17c6f532c9978b43a2cd608d6423150dae5a7863ccf072c",
+  "evaluator_sha256": "628f82ffa15b3a3917ae9b3f57e403b91df46a2c5bc4cf926ba210e9ba8c6337",
+  "scope": "one final score, not used for further training/selection"
+}
