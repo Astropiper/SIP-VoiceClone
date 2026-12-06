@@ -1,0 +1,84 @@
+{
+  "train": {
+    "clips": 8,
+    "frame_weighted_mel_l1": 0.556785,
+    "median_mel_l1": 0.495624,
+    "mean_mel_l1": 0.584696625,
+    "worst": 1.022291,
+    "bins": {
+      "between_3_5s": {
+        "clips": 2,
+        "frame_weighted_mel_l1": 0.789457,
+        "clip_median_mel_l1": 1.022291
+      },
+      "between_5_8s": {
+        "clips": 3,
+        "frame_weighted_mel_l1": 0.577438,
+        "clip_median_mel_l1": 0.495624
+      },
+      "between_8_12s": {
+        "clips": 3,
+        "frame_weighted_mel_l1": 0.462506,
+        "clip_median_mel_l1": 0.458945
+      }
+    }
+  },
+  "valid": {
+    "clips": 12,
+    "frame_weighted_mel_l1": 0.46979,
+    "median_mel_l1": 0.464253,
+    "mean_mel_l1": 0.4721349166666667,
+    "worst": 0.566438,
+    "bins": {
+      "under_3s": {
+        "clips": 2,
+        "frame_weighted_mel_l1": 0.437856,
+        "clip_median_mel_l1": 0.464253
+      },
+      "between_3_5s": {
+        "clips": 3,
+        "frame_weighted_mel_l1": 0.501871,
+        "clip_median_mel_l1": 0.563131
+      },
+      "between_5_8s": {
+        "clips": 1,
+        "frame_weighted_mel_l1": 0.454572,
+        "clip_median_mel_l1": 0.454572
+      },
+      "between_8_12s": {
+        "clips": 6,
+        "frame_weighted_mel_l1": 0.466544,
+        "clip_median_mel_l1": 0.484786
+      }
+    }
+  },
+  "test": {
+    "clips": 569,
+    "frame_weighted_mel_l1": 0.489665,
+    "median_mel_l1": 0.467472,
+    "mean_mel_l1": 0.5050184639718804,
+    "worst": 1.673982,
+    "bins": {
+      "under_3s": {
+        "clips": 50,
+        "frame_weighted_mel_l1": 0.597675,
+        "clip_median_mel_l1": 0.51251
+      },
+      "between_3_5s": {
+        "clips": 85,
+        "frame_weighted_mel_l1": 0.564025,
+        "clip_median_mel_l1": 0.484802
+      },
+      "between_5_8s": {
+        "clips": 135,
+        "frame_weighted_mel_l1": 0.495494,
+        "clip_median_mel_l1": 0.476695
+      },
+      "between_8_12s": {
+        "clips": 299,
+        "frame_weighted_mel_l1": 0.475379,
+        "clip_median_mel_l1": 0.45363
+      }
+    }
+  }
+}

@@ -66,14 +66,51 @@ case "${1:?mode}" in
       --seed 0 --workers 0 --log-every "$log_every" --eval-every "$eval_every" --no-plot
     echo "started voice-split-$run on GPU $gpu ($uuid), updates=$updates"
     ;;
+  score)
+    label=${2:?label}
+    gpu=${3:?gpu index}
+    checkpoint=${4:?checkpoint}
+    shift 4
+    [[ $# -ge 1 ]]
+    uuid=$(gpu_uuid "$gpu")
+    out="$e/score/$label"
+    test ! -e "$out"
+    mkdir -p "$e/score"
+    args=()
+    for item in "$@"; do
+      args+=(--item "$item")
+    done
+    docker run --rm --name "voice-split-score-$label" "${base[@]}" \
+      --gpus "device=$uuid" -e CUDA_VISIBLE_DEVICES=0 \
+      --entrypoint python3 "$image" -B -u "$e/score.py" \
+      --checkpoint "$checkpoint" "${args[@]}" --output "$out" --device cuda:0
+    ;;
   render)
     run=${2:?run}
     gpu=${3:-0}
     shift 3
+    checkpoint=""
+    label="$run"
+    # Backward-compatible positional checkpoint / label, then flags.
+    if [[ $# -gt 0 && $1 != --* ]]; then checkpoint=$1; shift; fi
+    if [[ $# -gt 0 && $1 != --* ]]; then label=$1; shift; fi
+    extra=()
+    while [[ $# -gt 0 ]]; do
+      case "$1" in
+        --checkpoint) checkpoint=$2; shift 2 ;;
+        --label) label=$2; shift 2 ;;
+        *) extra+=("$1"); shift ;;
+      esac
+    done
     uuid=$(gpu_uuid "$gpu")
-    docker run --rm --name "voice-split-render-${run//[^a-zA-Z0-9_.-]/_}" "${base[@]}" \
+    out="$e/render/$label"
+    test ! -e "$out"
+    args=(--run "$run" --output "$out" --device cuda:0)
+    [[ -n $checkpoint ]] && args+=(--checkpoint "$checkpoint")
+    args+=("${extra[@]}")
+    docker run --rm --name "voice-split-render-${label//[^a-zA-Z0-9_.-]/_}" "${base[@]}" \
       --gpus "device=$uuid" -e CUDA_VISIBLE_DEVICES=0 \
-      --entrypoint python3 "$image" -B -u "$e/render.py" --run "$run" --device cuda:0 "$@"
+      --entrypoint python3 "$image" -B -u "$e/render.py" "${args[@]}"
     ;;
   *)
     exit 2

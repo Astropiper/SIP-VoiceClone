@@ -1,0 +1,43 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/还原全量直连-001/model/best.pt",
+  "checkpoint_update": 24000,
+  "checkpoint_best_loss": 0.47810763120651245,
+  "items": {
+    "full-test": {
+      "manifest": "/data/wsl/语音信息合成/实验/第三步重划-001/split/full-test.jsonl",
+      "clips": 569,
+      "seconds": 4368.46,
+      "mel_frames": 409831,
+      "frame_weighted_mel_l1": 0.491912,
+      "clip_mean_mel_l1": 0.50592,
+      "clip_median_mel_l1": 0.469694,
+      "clip_p90_mel_l1": 0.604297,
+      "bins": {
+        "under_3s": {
+          "clips": 50,
+          "frame_weighted_mel_l1": 0.587201,
+          "clip_mean_mel_l1": 0.588898,
+          "clip_median_mel_l1": 0.525576
+        },
+        "between_3_5s": {
+          "clips": 85,
+          "frame_weighted_mel_l1": 0.561209,
+          "clip_mean_mel_l1": 0.560572,
+          "clip_median_mel_l1": 0.491385
+        },
+        "between_5_8s": {
+          "clips": 135,
+          "frame_weighted_mel_l1": 0.498634,
+          "clip_mean_mel_l1": 0.500778,
+          "clip_median_mel_l1": 0.472726
+        },
+        "between_8_12s": {
+          "clips": 299,
+          "frame_weighted_mel_l1": 0.478428,
+          "clip_mean_mel_l1": 0.478829,
+          "clip_median_mel_l1": 0.45542
+        }
+      }
+    }
+  }
+}

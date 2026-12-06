@@ -5,7 +5,6 @@ from __future__ import annotations
 import argparse
 import html
 import json
-import math
 import random
 from pathlib import Path
 
@@ -17,6 +16,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = Path("/data/wsl/语音信息合成")
 HUBERT = ROOT / "模型/chinese-hubert-base-fce03754"
 SPLIT = HERE / "split"
+BINS = ((0.0, 3.0, "under_3s"), (3.0, 5.0, "between_3_5s"),
+        (5.0, 8.0, "between_5_8s"), (8.0, 12.0, "between_8_12s"),
+        (12.0, float("inf"), "over_12s"))
 
 
 def select(rows: list[dict], count: int, seed: int) -> list[dict]:
@@ -25,21 +27,35 @@ def select(rows: list[dict], count: int, seed: int) -> list[dict]:
     return random.Random(seed).sample(rows, count)
 
 
+def bins_of(rows: list[dict]) -> dict:
+    result = {}
+    for low, high, name in BINS:
+        group = [row for row in rows if low <= row["duration_s"] < high]
+        if not group:
+            continue
+        frames = sum(row["mel_frames"] for row in group)
+        result[name] = {
+            "clips": len(group),
+            "frame_weighted_mel_l1": round(
+                sum(row["mel_l1"] * row["mel_frames"] for row in group) / frames, 6),
+            "clip_median_mel_l1": sorted(row["mel_l1"] for row in group)[len(group) // 2],
+        }
+    return result
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run", choices=("full", "1h", "0.5h"), required=True)
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--checkpoint", type=Path)
     parser.add_argument("--output", type=Path)
-    parser.add_argument("--test-limit", type=int, default=0)
     parser.add_argument("--splits", default="train,valid,test")
-    parser.add_argument("--reference", choices=("auto", "all", "none"), default="auto")
+    parser.add_argument("--train-count", type=int, default=8)
+    parser.add_argument("--valid-count", type=int, default=12)
+    parser.add_argument("--test-limit", type=int, default=0)
+    parser.add_argument("--reference", choices=("all", "auto", "none"), default="all")
     parser.add_argument("--label")
     args = parser.parse_args()
-    splits = [name.strip() for name in args.splits.split(",") if name.strip()]
-    if not splits or set(splits) - {"train", "valid", "test"}:
-        parser.error("--splits must be a nonempty subset of train,valid,test")
-    label = args.label or args.run
 
     from tts.data import load_clean_waveforms, read_manifest
     from tts.hubert import load_hubert
@@ -56,17 +72,24 @@ def main() -> None:
         raise ValueError("Mel checkpoint was trained with a different encoder")
     vocoder = load_vocos()
 
+    label = args.label or args.run
     output = args.output or HERE / "render" / label
     output.mkdir(parents=True, exist_ok=False)
 
+    wanted = [name.strip() for name in args.splits.split(",") if name.strip()]
     selections = {}
-    for split in splits:
-        if split == "test":
-            selections[split] = read_manifest(SPLIT / f"{args.run}-test.jsonl")
+    for split in wanted:
+        if split == "train":
+            selections[split] = select(read_manifest(SPLIT / f"{args.run}-train.jsonl"),
+                                       args.train_count, 20261206)
+        elif split == "valid":
+            selections[split] = select(read_manifest(SPLIT / f"{args.run}-valid.jsonl"),
+                                       args.valid_count, 20261206)
+        elif split == "test":
+            rows = read_manifest(SPLIT / f"{args.run}-test.jsonl")
+            selections[split] = rows[:args.test_limit] if args.test_limit else rows
         else:
-            selections[split] = select(read_manifest(SPLIT / f"{args.run}-{split}.jsonl"), 8 if split == "train" else 12, 20261206)
-    if args.test_limit:
-        selections["test"] = selections["test"][:args.test_limit]
+            raise ValueError(f"unknown split {split}")
 
     metrics: list[dict] = []
     for split, clips in selections.items():
@@ -81,11 +104,15 @@ def main() -> None:
                 )
                 reference = vocoder.feature_extractor(mel_waveform.unsqueeze(0)).transpose(1, 2)
                 mel_lengths = torch.tensor([reference.size(1)], device=device)
-                prediction = decoder(
-                    features, valid, mel_lengths,
-                    first_frame_seconds=encoder.first_frame_seconds,
-                    frame_step_seconds=encoder.frame_step_seconds,
-                )
+                kwargs = {}
+                if hasattr(encoder, "first_frame_seconds"):
+                    kwargs["first_frame_seconds"] = encoder.first_frame_seconds
+                if hasattr(encoder, "frame_step_seconds"):
+                    kwargs["frame_step_seconds"] = encoder.frame_step_seconds
+                try:
+                    prediction = decoder(features, valid, mel_lengths, **kwargs)
+                except TypeError:
+                    prediction = decoder(features, valid, mel_lengths)
                 reference_device = reference.to(device)
                 mel_l1 = float(F.l1_loss(prediction, reference_device).item())
 
@@ -101,6 +128,7 @@ def main() -> None:
             metrics.append({
                 "run": label, "split": split, "id": stem,
                 "source": clip.source, "duration_s": round(encoder_waveform.numel() / 16_000, 3),
+                "mel_frames": int(reference.size(1)),
                 "mel_l1": round(mel_l1, 6),
                 "rms_prediction": round(float(predicted_wave.pow(2).mean().sqrt()), 6),
                 "peak_prediction": round(float(predicted_wave.abs().max()), 6),
@@ -114,48 +142,54 @@ def main() -> None:
         for row in metrics:
             stream.write(json.dumps(row, ensure_ascii=False) + "\n")
 
-    def stats(values: list[float]) -> dict:
-        ordered = sorted(values)
-        return {
-            "clips": len(ordered),
-            "median_mel_l1": ordered[len(ordered) // 2] if ordered else None,
-            "mean_mel_l1": sum(ordered) / len(ordered) if ordered else None,
-            "worst": ordered[-1] if ordered else None,
-        }
-
-    buckets = ((1.0, 3.0), (3.0, 5.0), (5.0, 8.0), (8.0, 12.0))
     summary = {}
-    for split in splits:
-        group = [row for row in metrics if row["split"] == split]
-        entry = stats([row["mel_l1"] for row in group])
-        entry["buckets"] = {
-            f"{low:g}-{high:g}s": stats([
-                row["mel_l1"] for row in group
-                if low <= row["duration_s"] < high
-            ])
-            for low, high in buckets
+    for split in wanted:
+        rows = [row for row in metrics if row["split"] == split]
+        values = sorted(row["mel_l1"] for row in rows)
+        frames = sum(row["mel_frames"] for row in rows)
+        buckets = {}
+        for low, high in ((1.0, 3.0), (3.0, 5.0), (5.0, 8.0), (8.0, 12.0)):
+            group = sorted(row["mel_l1"] for row in rows if low <= row["duration_s"] < high)
+            buckets[f"{low:g}-{high:g}s"] = {
+                "clips": len(group),
+                "median_mel_l1": group[len(group) // 2] if group else None,
+                "mean_mel_l1": sum(group) / len(group) if group else None,
+                "worst": group[-1] if group else None,
+            }
+        summary[split] = {
+            "clips": len(values),
+            "frame_weighted_mel_l1": round(
+                sum(row["mel_l1"] * row["mel_frames"] for row in rows) / frames, 6),
+            "median_mel_l1": values[len(values) // 2] if values else None,
+            "mean_mel_l1": sum(values) / len(values) if values else None,
+            "worst": values[-1] if values else None,
+            "bins": bins_of(rows),
+            "buckets": buckets,
         }
-        summary[split] = entry
     (output / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n")
 
     rows = []
-    for split in splits:
+    for split in wanted:
         group = [row for row in metrics if row["split"] == split]
         rows.append(f"<h2>{split}（{len(group)} 条）</h2>")
-        rows.append("<table><thead><tr><th>#</th><th>文本</th><th>时长/s</th><th>Mel L1</th><th>原音</th><th>真实频谱重发声</th><th>模型重发声</th></tr></thead><tbody>")
+        rows.append("<table><thead><tr><th>#</th><th>文本</th><th>时长/s</th><th>Mel L1</th>"
+                    "<th>原音 16 kHz</th><th>真实频谱重发声 24 kHz</th><th>模型重发声 24 kHz</th></tr></thead><tbody>")
         for row in group:
-            reference = ""
+            reference_cell = "<td>（未渲染）</td>"
             if row["rms_reference"] is not None:
-                reference = f'<audio controls preload="none" src="{row["split"]}/{row["id"]}-reference.wav"></audio>'
+                reference_cell = (
+                    f'<td><audio controls preload="none" '
+                    f'src="{split}/{row["id"]}-reference.wav"></audio></td>'
+                )
             rows.append(
                 "<tr>"
                 f"<td>{html.escape(row['id'])}</td>"
                 f"<td>{html.escape(row['text'] or '')}</td>"
                 f"<td>{row['duration_s']}</td>"
                 f"<td>{row['mel_l1']}</td>"
-                f'<td><audio controls preload="none" src="{row["split"]}/{row["id"]}-original.wav"></audio></td>'
-                f"<td>{reference}</td>"
-                f'<td><audio controls preload="none" src="{row["split"]}/{row["id"]}-prediction.wav"></audio></td>'
+                f'<td><audio controls preload="none" src="{split}/{row["id"]}-original.wav"></audio></td>'
+                f"{reference_cell}"
+                f'<td><audio controls preload="none" src="{split}/{row["id"]}-prediction.wav"></audio></td>'
                 "</tr>"
             )
         rows.append("</tbody></table>")
@@ -163,8 +197,9 @@ def main() -> None:
 <title>第三步重划 {html.escape(label)}</title>
 <style>body{{font-family:system-ui,sans-serif;margin:2rem}}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid #ccc;padding:.35rem;vertical-align:top}}audio{{width:220px}}h2{{margin-top:2rem}}code{{background:#eee}}</style>
 <h1>第三步重划：{html.escape(label)}</h1>
-<p>渲染分段：{html.escape(', '.join(splits))}。原音 16 kHz；真实频谱与预测均为同一 Vocos 24 kHz。Mel L1 为有效帧平均绝对误差。</p>
-<p>汇总：<code>{html.escape(json.dumps(summary, ensure_ascii=False))}</code></p>
+<p>训练随机 {len([r for r in metrics if r['split']=='train'])} 条、验证 {len([r for r in metrics if r['split']=='valid'])} 条、测试 {len([r for r in metrics if r['split']=='test'])} 条。原音 16 kHz；真实频谱与预测均为同一 Vocos 24 kHz。Mel L1 为有效帧平均绝对误差。</p>
+<p>按 1–3 / 3–5 / 5–8 / 8–12 秒分段见 <code>summary.json</code>。</p>
+<p>汇总：<code>{html.escape(json.dumps({k: {kk: vv for kk, vv in v.items() if kk not in ('bins', 'buckets')} for k, v in summary.items()}, ensure_ascii=False))}</code></p>
 {''.join(rows)}
 </html>"""
     (output / "index.html").write_text(page, encoding="utf-8")

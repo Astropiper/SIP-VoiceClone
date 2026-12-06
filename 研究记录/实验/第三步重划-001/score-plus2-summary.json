@@ -1,0 +1,79 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full-plus2/model/best.pt",
+  "checkpoint_update": 45540,
+  "checkpoint_best_loss": 0.48975880899844765,
+  "items": {
+    "full-valid": {
+      "manifest": "/data/wsl/语音信息合成/实验/第三步重划-001/split/full-valid.jsonl",
+      "clips": 1376,
+      "seconds": 10173.404,
+      "mel_frames": 954458,
+      "frame_weighted_mel_l1": 0.489219,
+      "clip_mean_mel_l1": 0.492347,
+      "clip_median_mel_l1": 0.465131,
+      "clip_p90_mel_l1": 0.589207,
+      "bins": {
+        "under_3s": {
+          "clips": 112,
+          "frame_weighted_mel_l1": 0.495101,
+          "clip_mean_mel_l1": 0.49556,
+          "clip_median_mel_l1": 0.470791
+        },
+        "between_3_5s": {
+          "clips": 234,
+          "frame_weighted_mel_l1": 0.506073,
+          "clip_mean_mel_l1": 0.503592,
+          "clip_median_mel_l1": 0.473205
+        },
+        "between_5_8s": {
+          "clips": 398,
+          "frame_weighted_mel_l1": 0.498486,
+          "clip_mean_mel_l1": 0.49988,
+          "clip_median_mel_l1": 0.463728
+        },
+        "between_8_12s": {
+          "clips": 632,
+          "frame_weighted_mel_l1": 0.482676,
+          "clip_mean_mel_l1": 0.48287,
+          "clip_median_mel_l1": 0.462254
+        }
+      }
+    },
+    "full-test": {
+      "manifest": "/data/wsl/语音信息合成/实验/第三步重划-001/split/full-test.jsonl",
+      "clips": 569,
+      "seconds": 4368.46,
+      "mel_frames": 409831,
+      "frame_weighted_mel_l1": 0.472825,
+      "clip_mean_mel_l1": 0.488885,
+      "clip_median_mel_l1": 0.453448,
+      "clip_p90_mel_l1": 0.571821,
+      "bins": {
+        "under_3s": {
+          "clips": 50,
+          "frame_weighted_mel_l1": 0.586493,
+          "clip_mean_mel_l1": 0.589021,
+          "clip_median_mel_l1": 0.507418
+        },
+        "between_3_5s": {
+          "clips": 85,
+          "frame_weighted_mel_l1": 0.549653,
+          "clip_mean_mel_l1": 0.54937,
+          "clip_median_mel_l1": 0.46783
+        },
+        "between_5_8s": {
+          "clips": 135,
+          "frame_weighted_mel_l1": 0.478915,
+          "clip_mean_mel_l1": 0.481577,
+          "clip_median_mel_l1": 0.460713
+        },
+        "between_8_12s": {
+          "clips": 299,
+          "frame_weighted_mel_l1": 0.457966,
+          "clip_mean_mel_l1": 0.458245,
+          "clip_median_mel_l1": 0.438545
+        }
+      }
+    }
+  }
+}

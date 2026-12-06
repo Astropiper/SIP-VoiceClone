@@ -1,0 +1,43 @@
+{
+  "test": {
+    "clips": 568,
+    "tracks": {
+      "original": {
+        "pause_rel_db_median": -35.615843468029325,
+        "pause_abs_dbfs_median": -52.31307336384724
+      },
+      "reference": {
+        "pause_rel_db_median": -35.32186313614992,
+        "pause_abs_dbfs_median": -52.52008491429398
+      },
+      "prediction": {
+        "pause_rel_db_median": -35.93956008844755,
+        "pause_abs_dbfs_median": -54.17787643828886
+      },
+      "old": {
+        "pause_rel_db_median": -35.61932562535422,
+        "pause_abs_dbfs_median": -54.47262225798256
+      }
+    },
+    "deltas": {
+      "prediction_minus_reference_db": {
+        "median": -0.5678624174469427,
+        "mean": -0.6807024082368903,
+        "p90": 1.3599041263618787,
+        "frac_gt_3db": 0.01056338028169014
+      },
+      "old_minus_reference_db": {
+        "median": -0.1623154356692762,
+        "mean": -0.28095085113449475,
+        "p90": 1.7100693984562554,
+        "frac_gt_3db": 0.02112676056338028
+      },
+      "original_minus_reference_db": {
+        "median": -0.20185892666587435,
+        "mean": -0.28141452652676224,
+        "p90": 0.21915278475342184,
+        "frac_gt_3db": 0.0
+      }
+    }
+  }
+}

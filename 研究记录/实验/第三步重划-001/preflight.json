@@ -1,0 +1,20 @@
+{
+  "full": {
+    "train": 18359,
+    "valid": 1376,
+    "test": 569
+  },
+  "1h": {
+    "train": 437,
+    "valid": 39,
+    "test": 17
+  },
+  "0.5h": {
+    "train": 250,
+    "valid": 20,
+    "test": 7
+  },
+  "valid_select": 256,
+  "smoke_updates": 2,
+  "smoke_best": true
+}
