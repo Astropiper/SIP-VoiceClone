@@ -1,0 +1,52 @@
+{
+  "status": "partial_effect_confirmed",
+  "date": "2026-12-06",
+  "scope": "approved independent stage-two training; only-text predictions, no real prefix or true duration; machine transcription not human listening; one seed; final checkpoint 6000, training stopped externally at 7358",
+  "training_data": {
+    "path_private": "/data/wsl/语音信息合成/实验/按字对齐-T22-7f3aC9-provenance/aligned-v2-provenance.pt",
+    "sha256": "6abc5a86b12748016948f72930e262d745517dc557c33312bf2c3c54745faf22",
+    "clips": 507,
+    "frames": 100628,
+    "vocabulary_size": 710,
+    "vocabulary_prefix": ["<pad>", "<unk>"],
+    "training_manifest_sha256": "9401e441e3f12f53169103a40725ca41b71f8316e3b0dc91075c2f80b8f759fc",
+    "alignment": "existing offline MFA 3.0.7; character-level labels; machine boundaries, not human truth; zero/overlap/unknown rejected; durations sum to cached frame count"
+  },
+  "model": {
+    "arm": "direct character-conditioned regression",
+    "parameters": 3565057,
+    "threads": 6,
+    "batch": 6,
+    "seed": 22201,
+    "planned_steps": 12000,
+    "complete_checkpoints": [2000, 4000, 6000],
+    "last_seen_step": 7358,
+    "last_seen_reason": "externally stopped after the separate flow candidate was found structurally unable to remove at least 576 of 768 noise dimensions; direct arm itself was not failing"
+  },
+  "actual_only_text_results": {
+    "2000": {"dev_edits_over_148": 46, "new_edits_over_23": 9, "control_real_edits_over_148": 4, "swap_pairs_both_directions": 2},
+    "4000": {"dev_edits_over_148": 63, "new_edits_over_23": 10, "control_real_edits_over_148": 4, "swap_pairs_both_directions": 2},
+    "6000": {"dev_edits_over_148": 45, "new_edits_over_23": 6, "control_real_edits_over_148": 4, "swap_pairs_both_directions": 2,
+             "dev_by_scene_edits": {"1": 8, "2": 16, "3": 9, "4": 12},
+             "swap_target_only": {"pair1_A": true, "pair1_B": true, "pair2_A": true, "pair2_B": true,
+                                   "pair3_A": true, "pair3_B": false, "pair4_A": false, "pair4_B": false}},
+    "old_model_same_questions": {"dev_edits_over_148": 145, "new_edits_over_23": 23, "swap_target_pairs": 0}
+  },
+  "evidence_artifacts_private": {
+    "checkpoint_6000_sha256": "524450f9498c281038e58fecd078ac3c6ac809dd32465594e70f400a9369975b",
+    "score_6000_summary_sha256": "08dde200e1334d3a2c04c6932e9ee448e99db3dfe200bf53eb588ceff1efc16b",
+    "root": "/data/wsl/语音信息合成/实验/按字生成-T22-001/direct"
+  },
+  "caveats": [
+    "Only one seed and one partial training trajectory; 2000/4000/6000 is not two independent full observation windows.",
+    "Machine transcription is not human listening; timing labels are machine, not hand-corrected.",
+    "2 unknown phonetic tokens remain in dev and 1 in new text; vocabulary expansion may still improve results.",
+    "The flow candidate was not a valid comparison: its 768-dimensional state update had a 192-dimensional output bottleneck, so at least 576 noise directions could not be cancelled regardless of training. It was stopped and excluded.",
+    "No formal release, no change to production entry points or old weights."
+  ],
+  "next_work": [
+    "Correct the flow candidate with a full-rank clean-target estimator and left-endpoint integration, or drop it if direct remains better after equal budget.",
+    "Rerun or explicitly migrate the direct arm with the schedule-aware checkpoint code; the existing 6000-step checkpoint predates the new schedule field and is not silently resumable.",
+    "Finish at least two full observation windows and verify the effect on a second seed and more unseen scenes."
+  ]
+}
