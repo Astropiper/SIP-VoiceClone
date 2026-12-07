@@ -47,6 +47,18 @@
     "train-fusion-200k-natural": {
       "exit_code": 0,
       "finished": 1796646504.8695621
+    },
+    "extend-300k-A": {
+      "exit_code": 0,
+      "finished": 1796652376.4128187
+    },
+    "score-300k-best": {
+      "exit_code": 0,
+      "finished": 1796652401.3294728
+    },
+    "score-300k-last": {
+      "exit_code": 0,
+      "finished": 1796652432.0356543
     }
   },
   "checkpoints": {
@@ -65,6 +77,14 @@
     "runs/fusion-200k-natural-seed30/last.pt": {
       "sha256": "96d820a2bdacc010b5132f93341d7b8f75a93fb05d2ad27e781b18a7c2b2e864",
       "bytes": 43113683
+    },
+    "runs/fusion-300k-extendA/best.pt": {
+      "sha256": "401fd3d80390f276c3595dba472a5ff3f19382fc1c067b1db87ac747d4682fe4",
+      "bytes": 43114195
+    },
+    "runs/fusion-300k-extendA/last.pt": {
+      "sha256": "4de59d69acb659d23909d5a05e1d30c8e3bd697f047036a8c887dfaa8b3e7104",
+      "bytes": 43114195
     }
   }
 }
