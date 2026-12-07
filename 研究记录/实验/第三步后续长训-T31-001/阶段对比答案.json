@@ -1,0 +1,69 @@
+{
+  "note": "阶段对比；A290k 是 300k 延伸最佳检查点（步数 290k）",
+  "tracks": {
+    "original": "原音",
+    "reference": "真实 Mel 重发声",
+    "old100k": "同数据 100k",
+    "A185k": "A185k（20万步）",
+    "B190k": "B190k（20万步种子30）",
+    "A290k": "A290k（300k延伸最佳）"
+  },
+  "clips": [
+    {
+      "index": 1,
+      "key": "0a51806fbce0cbcfc283b91ce722bc9cfe5359a63b712afb95f5e182d1443b85",
+      "duration_s": 2.217,
+      "text": "太狂野了,这个声音我就不放给你们听。",
+      "tracks": [
+        "original",
+        "reference",
+        "old100k",
+        "A185k",
+        "B190k",
+        "A290k"
+      ]
+    },
+    {
+      "index": 2,
+      "key": "cb76352a9f40564750595ea2ab805d32051b8e346e1f51dcd731efc4dd03face",
+      "duration_s": 9.963,
+      "text": "哪有人听《摇鸡王》助眠的呀?想象一下,一只剥了毛手的鸡在你旁边,我睡了吗?晚上好。",
+      "tracks": [
+        "original",
+        "reference",
+        "old100k",
+        "A185k",
+        "B190k",
+        "A290k"
+      ]
+    },
+    {
+      "index": 3,
+      "key": "fedb445395db8bd1cd3518cd8d30d17751c48ff9b1be6f3dbe66951adb68dea7",
+      "duration_s": 4.777,
+      "text": "啊,总体不亏是吧?那也还行吧,只是说现在工资。",
+      "tracks": [
+        "original",
+        "reference",
+        "old100k",
+        "A185k",
+        "B190k",
+        "A290k"
+      ]
+    },
+    {
+      "index": 4,
+      "key": "6c1d2cca0e74daab90423a177344ca79b4ae0beb2e24ba0c88954790c797a168",
+      "duration_s": 5.044,
+      "text": "想死我了,干嘛去干嘛了?最近去哪儿了?都没有看我。",
+      "tracks": [
+        "original",
+        "reference",
+        "old100k",
+        "A185k",
+        "B190k",
+        "A290k"
+      ]
+    }
+  ]
+}
