@@ -1,0 +1,46 @@
+{
+  "stage": "expanded_fullrank_direct_duration",
+  "data": "../第二步大数据探索-T28-001/prepared/data/rare-upweight.pt",
+  "data_sha256": "0f891a2e4a9a2dd4f7fc61e16724872416c149a825a238fab772b67c2a21d3c2",
+  "init": "../第二步大数据探索-T28-001/runs/expanded-12000/text-12000.pt",
+  "init_sha256": "356ad21261ae716548de19b2fa17ec83a2cd9df18007aac29e8664f2eb1d9b85",
+  "resume": null,
+  "resume_sha256": null,
+  "steps": 1500,
+  "until": 1500,
+  "lr": 1e-05,
+  "delta_weight": 2.0,
+  "var_weight": 0.3,
+  "duration_weight": 0.0,
+  "total_duration_weight": 0.0,
+  "seed": 32001,
+  "device": "cuda",
+  "batch": 6,
+  "rows": 9354,
+  "vocab": 1094,
+  "config": {
+    "vocab_size": 1094,
+    "width": 192,
+    "blocks": 6,
+    "acoustic_dim": 768,
+    "field_width": 768,
+    "delta_weight": 2.0,
+    "var_weight": 0.3
+  },
+  "parameters": 48401089,
+  "warm_start": {
+    "parent_sha256": "356ad21261ae716548de19b2fa17ec83a2cd9df18007aac29e8664f2eb1d9b85",
+    "loaded_count": 78,
+    "extended": [
+      {
+        "key": "embedding.weight",
+        "old_rows": 1094,
+        "new_rows": 0
+      }
+    ],
+    "parent_vocab": 1094,
+    "vocab": 1094
+  },
+  "seconds_budget": 1400.0,
+  "deadline_epoch": null
+}
