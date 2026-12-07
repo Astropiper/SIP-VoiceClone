@@ -1,0 +1,20 @@
+{
+  "arm": "fusion",
+  "steps": 100000,
+  "seed": 29,
+  "batch_size": 2,
+  "train_sha256": "562cb10521215fcaaa787d787777115869a8d75df18a0886d22c6cffa860b359",
+  "valid_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+  "model_config": {
+    "acoustic_dim": 1536,
+    "width": 256,
+    "layers": 6
+  },
+  "sources": {
+    "/data/wsl/语音信息合成/实验/第三步扩量长训-T29-001/experiment.py": "26071131ff772c0546d2dd94e2a53d77a59f8ad8aaed4ab217f212ed290acb1b",
+    "/data/wsl/语音信息合成/程序/SIP-VoiceClone/tts/hubert.py": "ceb93ff4f14528fef8adb06fcc3e05279a213ae206daccacb98046476597c23c",
+    "/data/wsl/语音信息合成/程序/SIP-VoiceClone/tts/mel.py": "03dd3d8df629f9058ba6c5879229259f29f3f9a3d36130721d5e8dece56d32e3",
+    "/data/wsl/语音信息合成/程序/SIP-VoiceClone/tts/data.py": "5d52d48f34e0619ad601a9f7b2a03ca0cbbce270680724277073f23266d3dced"
+  },
+  "deadline": 1796611500.5815744
+}

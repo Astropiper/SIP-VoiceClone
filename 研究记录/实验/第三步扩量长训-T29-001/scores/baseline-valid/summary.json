@@ -1,0 +1,9 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full/model/best.pt",
+  "checkpoint_sha256": "2c69c95ceac7e95dfa0f3227b70aa6747bf58e2ff89754f2936ec1d979488015",
+  "update": 26000,
+  "arm": "final",
+  "clips": 1376,
+  "frame_weighted_mel_l1": 0.5045332627230674,
+  "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034"
+}

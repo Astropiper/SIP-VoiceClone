@@ -1,0 +1,12 @@
+{
+  "checkpoint": "runs/final-expanded-v1/best.pt",
+  "checkpoint_sha256": "5ac422895110605ed4909337532b40bcc5de5827f74effa4d462387922319f5b",
+  "update": 100000,
+  "arm": "final",
+  "clips": 32,
+  "frame_weighted_mel_l1": 0.47149215827260926,
+  "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+  "variation_ratio_median": 0.8627095866589762,
+  "band_2_4k_delta_db_median": -0.4938872280319652,
+  "pause_delta_db_median": -0.8943080902099609
+}

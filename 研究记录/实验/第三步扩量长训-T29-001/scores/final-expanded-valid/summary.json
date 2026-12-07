@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/final-expanded-v1/best.pt",
+  "checkpoint_sha256": "5ac422895110605ed4909337532b40bcc5de5827f74effa4d462387922319f5b",
+  "update": 100000,
+  "arm": "final",
+  "clips": 1376,
+  "frame_weighted_mel_l1": 0.4395877486461816,
+  "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034"
+}

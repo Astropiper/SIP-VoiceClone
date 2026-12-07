@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/fusion-expanded-v1/best.pt",
+  "checkpoint_sha256": "e31ec57db9cc7440e2965ed03129bca8014bd740da8dfb010c73747fb38c7d96",
+  "update": 100000,
+  "arm": "fusion",
+  "clips": 569,
+  "frame_weighted_mel_l1": 0.3760361474464795,
+  "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"
+}

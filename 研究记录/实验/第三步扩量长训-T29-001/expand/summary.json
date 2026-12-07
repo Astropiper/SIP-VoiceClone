@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "candidates": 6000,
+  "passed_recheck": 4908,
+  "kept_unique": 4908,
+  "duplicate_or_protected_removed": 0,
+  "new_hours": 8.8961,
+  "base_clips": 18359,
+  "expanded_clips": 23267,
+  "base_hours": 36.3245,
+  "rules": {
+    "music_singing_reject": 0.5,
+    "speech_frame": 0.4,
+    "clean_frames": 140,
+    "edge_cut_ms": 100,
+    "min_s": 1.2,
+    "max_s": 12
+  },
+  "workers": 8,
+  "elapsed_s": 233.293,
+  "train_sha256": "562cb10521215fcaaa787d787777115869a8d75df18a0886d22c6cffa860b359",
+  "expanded_sha256": "9c3fcc27c42f36e7b76bde061d2e6fd8cd2cff7ae8c4fca82be622f9d54b0fac"
+}

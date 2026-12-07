@@ -1,0 +1,287 @@
+{
+  "scores": {
+    "baseline": {
+      "valid": {
+        "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full/model/best.pt",
+        "checkpoint_sha256": "2c69c95ceac7e95dfa0f3227b70aa6747bf58e2ff89754f2936ec1d979488015",
+        "update": 26000,
+        "arm": "final",
+        "clips": 1376,
+        "frame_weighted_mel_l1": 0.5045332627230674,
+        "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+        "relative_vs_baseline": 0.0
+      },
+      "test": {
+        "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full/model/best.pt",
+        "checkpoint_sha256": "2c69c95ceac7e95dfa0f3227b70aa6747bf58e2ff89754f2936ec1d979488015",
+        "update": 26000,
+        "arm": "final",
+        "clips": 569,
+        "frame_weighted_mel_l1": 0.4896727039978857,
+        "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"
+      },
+      "diagnostic": {
+        "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full/model/best.pt",
+        "checkpoint_sha256": "2c69c95ceac7e95dfa0f3227b70aa6747bf58e2ff89754f2936ec1d979488015",
+        "update": 26000,
+        "arm": "final",
+        "clips": 32,
+        "frame_weighted_mel_l1": 0.5415397405483073,
+        "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+        "variation_ratio_median": 0.8153265031660566,
+        "band_2_4k_delta_db_median": -0.7429406103746721,
+        "pause_delta_db_median": -0.6206779479980469
+      }
+    },
+    "final": {
+      "valid": {
+        "checkpoint": "runs/final-v1/best.pt",
+        "checkpoint_sha256": "33654623eef6742813dd1fdd935f963f619343a1d52e527efd3935c874a7a4d2",
+        "update": 95000,
+        "arm": "final",
+        "clips": 1376,
+        "frame_weighted_mel_l1": 0.44036312617295337,
+        "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+        "relative_vs_baseline": -0.12718712776988172
+      },
+      "test": {
+        "checkpoint": "runs/final-v1/best.pt",
+        "checkpoint_sha256": "33654623eef6742813dd1fdd935f963f619343a1d52e527efd3935c874a7a4d2",
+        "update": 95000,
+        "arm": "final",
+        "clips": 569,
+        "frame_weighted_mel_l1": 0.42359471827896183,
+        "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"
+      },
+      "diagnostic": {
+        "checkpoint": "runs/final-v1/best.pt",
+        "checkpoint_sha256": "33654623eef6742813dd1fdd935f963f619343a1d52e527efd3935c874a7a4d2",
+        "update": 95000,
+        "arm": "final",
+        "clips": 32,
+        "frame_weighted_mel_l1": 0.46873329203014247,
+        "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+        "variation_ratio_median": 0.8633515212617515,
+        "band_2_4k_delta_db_median": -0.5488287648726535,
+        "pause_delta_db_median": -0.7761936187744141
+      }
+    },
+    "fusion": {
+      "valid": {
+        "checkpoint": "runs/fusion-v1/best.pt",
+        "checkpoint_sha256": "f9fd7f2932cdc5eaff09fc3c2c83cb480fac72e14d371d10a7c3d51903d0ab2f",
+        "update": 95000,
+        "arm": "fusion",
+        "clips": 1376,
+        "frame_weighted_mel_l1": 0.3974272413293891,
+        "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+        "relative_vs_baseline": -0.2122873342693118
+      },
+      "test": {
+        "checkpoint": "runs/fusion-v1/best.pt",
+        "checkpoint_sha256": "f9fd7f2932cdc5eaff09fc3c2c83cb480fac72e14d371d10a7c3d51903d0ab2f",
+        "update": 95000,
+        "arm": "fusion",
+        "clips": 569,
+        "frame_weighted_mel_l1": 0.37666576901919413,
+        "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"
+      },
+      "diagnostic": {
+        "checkpoint": "runs/fusion-v1/best.pt",
+        "checkpoint_sha256": "f9fd7f2932cdc5eaff09fc3c2c83cb480fac72e14d371d10a7c3d51903d0ab2f",
+        "update": 95000,
+        "arm": "fusion",
+        "clips": 32,
+        "frame_weighted_mel_l1": 0.4312253501370721,
+        "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+        "variation_ratio_median": 0.8853524389213505,
+        "band_2_4k_delta_db_median": -0.43823708099440395,
+        "pause_delta_db_median": -1.1327152252197266
+      }
+    },
+    "final-expanded": {
+      "valid": {
+        "checkpoint": "runs/final-expanded-v1/best.pt",
+        "checkpoint_sha256": "5ac422895110605ed4909337532b40bcc5de5827f74effa4d462387922319f5b",
+        "update": 100000,
+        "arm": "final",
+        "clips": 1376,
+        "frame_weighted_mel_l1": 0.4395877486461816,
+        "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+        "relative_vs_baseline": -0.12872394919288732
+      },
+      "test": {
+        "checkpoint": "runs/final-expanded-v1/best.pt",
+        "checkpoint_sha256": "5ac422895110605ed4909337532b40bcc5de5827f74effa4d462387922319f5b",
+        "update": 100000,
+        "arm": "final",
+        "clips": 569,
+        "frame_weighted_mel_l1": 0.4226836538181366,
+        "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"
+      },
+      "diagnostic": {
+        "checkpoint": "runs/final-expanded-v1/best.pt",
+        "checkpoint_sha256": "5ac422895110605ed4909337532b40bcc5de5827f74effa4d462387922319f5b",
+        "update": 100000,
+        "arm": "final",
+        "clips": 32,
+        "frame_weighted_mel_l1": 0.47149215827260926,
+        "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+        "variation_ratio_median": 0.8627095866589762,
+        "band_2_4k_delta_db_median": -0.4938872280319652,
+        "pause_delta_db_median": -0.8943080902099609
+      }
+    },
+    "fusion-expanded": {
+      "valid": {
+        "checkpoint": "runs/fusion-expanded-v1/best.pt",
+        "checkpoint_sha256": "e31ec57db9cc7440e2965ed03129bca8014bd740da8dfb010c73747fb38c7d96",
+        "update": 100000,
+        "arm": "fusion",
+        "clips": 1376,
+        "frame_weighted_mel_l1": 0.39681053498013413,
+        "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+        "relative_vs_baseline": -0.2135096646780672
+      },
+      "test": {
+        "checkpoint": "runs/fusion-expanded-v1/best.pt",
+        "checkpoint_sha256": "e31ec57db9cc7440e2965ed03129bca8014bd740da8dfb010c73747fb38c7d96",
+        "update": 100000,
+        "arm": "fusion",
+        "clips": 569,
+        "frame_weighted_mel_l1": 0.3760361474464795,
+        "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592"
+      },
+      "diagnostic": {
+        "checkpoint": "runs/fusion-expanded-v1/best.pt",
+        "checkpoint_sha256": "e31ec57db9cc7440e2965ed03129bca8014bd740da8dfb010c73747fb38c7d96",
+        "update": 100000,
+        "arm": "fusion",
+        "clips": 32,
+        "frame_weighted_mel_l1": 0.43323546573575716,
+        "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+        "variation_ratio_median": 0.8839499906143098,
+        "band_2_4k_delta_db_median": -0.4241185592382196,
+        "pause_delta_db_median": -1.0441780090332031
+      }
+    }
+  },
+  "diagnostic_gates": {
+    "final": {
+      "variation_ratio": 0.8633515212617515,
+      "variation_pass_0.88": false,
+      "band_2_4k_delta_db": -0.5488287648726535,
+      "band_pass_minus_0.4db": false,
+      "mel_l1": 0.46873329203014247,
+      "mel_not_worse": true
+    },
+    "fusion": {
+      "variation_ratio": 0.8853524389213505,
+      "variation_pass_0.88": true,
+      "band_2_4k_delta_db": -0.43823708099440395,
+      "band_pass_minus_0.4db": false,
+      "mel_l1": 0.4312253501370721,
+      "mel_not_worse": true
+    },
+    "final-expanded": {
+      "variation_ratio": 0.8627095866589762,
+      "variation_pass_0.88": false,
+      "band_2_4k_delta_db": -0.4938872280319652,
+      "band_pass_minus_0.4db": false,
+      "mel_l1": 0.47149215827260926,
+      "mel_not_worse": true
+    },
+    "fusion-expanded": {
+      "variation_ratio": 0.8839499906143098,
+      "variation_pass_0.88": true,
+      "band_2_4k_delta_db": -0.4241185592382196,
+      "band_pass_minus_0.4db": false,
+      "mel_l1": 0.43323546573575716,
+      "mel_not_worse": true
+    }
+  },
+  "full_test": {
+    "baseline": {
+      "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full/model/best.pt",
+      "checkpoint_sha256": "2c69c95ceac7e95dfa0f3227b70aa6747bf58e2ff89754f2936ec1d979488015",
+      "update": 26000,
+      "arm": "final",
+      "clips": 569,
+      "frame_weighted_mel_l1": 0.4896727039978857,
+      "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592",
+      "variation_ratio_median": 0.8172835233170607,
+      "band_2_4k_delta_db_median": -0.6897603092788169,
+      "pause_delta_db_median": -0.567108154296875
+    },
+    "fusion": {
+      "checkpoint": "runs/fusion-v1/best.pt",
+      "checkpoint_sha256": "f9fd7f2932cdc5eaff09fc3c2c83cb480fac72e14d371d10a7c3d51903d0ab2f",
+      "update": 95000,
+      "arm": "fusion",
+      "clips": 569,
+      "frame_weighted_mel_l1": 0.37666576901919413,
+      "manifest_sha256": "9265a623cb1e8eb01ead0baee98b19508ee1511804887f391105cbac317fe592",
+      "variation_ratio_median": 0.886944895153976,
+      "band_2_4k_delta_db_median": -0.26421300672162007,
+      "pause_delta_db_median": -0.6607646942138672
+    }
+  },
+  "full_test_gates": {
+    "fusion": {
+      "variation_ratio": 0.886944895153976,
+      "variation_pass_0.88": true,
+      "band_2_4k_delta_db": -0.26421300672162007,
+      "band_pass_minus_0.4db": true,
+      "mel_l1": 0.37666576901919413,
+      "mel_not_worse": true,
+      "pause_delta_db": -0.6607646942138672,
+      "pause_not_worse": true
+    }
+  },
+  "per_segment": {
+    "source": "远端score/{baseline,final,fusion,full-baseline,full-fusion}-test/metrics.json",
+    "method": "同一569段逐条配对；频谱比为prediction/baseline；区间为按片段重采样4000次的95%置信区间，随机种子29；渲染门槛按逐段计算。",
+    "clips": 569,
+    "mel_l1": {
+      "baseline_weighted": 0.4896727039978857,
+      "final_weighted": 0.42359471827896183,
+      "fusion_weighted": 0.37666576901919413,
+      "final_vs_baseline": {
+        "median_clip_ratio": 0.8700662541468123,
+        "mean_clip_ratio": 0.8682731001579236,
+        "improved_clips": 561,
+        "improved_5pct_clips": 541,
+        "worse_5pct_clips": 2
+      },
+      "fusion_vs_baseline": {
+        "median_clip_ratio": 0.7781457565623549,
+        "mean_clip_ratio": 0.7746930550521991,
+        "improved_clips": 565,
+        "improved_5pct_clips": 559,
+        "worse_5pct_clips": 1
+      },
+      "fusion_vs_final": {
+        "median_clip_ratio": 0.8946146558633182,
+        "mean_clip_ratio": 0.8917212277026415,
+        "improved_clips": 559
+      },
+      "final_minus_baseline_bootstrap95": [
+        -0.06870282703306119,
+        -0.06346921222019264
+      ],
+      "fusion_minus_baseline_bootstrap95": [
+        -0.1169834081409532,
+        -0.10927902556494035
+      ]
+    },
+    "full_fusion_render_gate_by_clip": {
+      "clips": 569,
+      "pause_pairs": 568,
+      "variation_ge_0.88": 405,
+      "band_2_4k_ge_minus0.4db": 374,
+      "pause_not_worse_than_baseline": 306,
+      "all_four": 149,
+      "note": "汇总中位数四项均过；逐段同时过四项的是149/569。中位数与逐段比例回答不同问题，不能互替。"
+    }
+  }
+}

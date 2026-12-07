@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/第三步重划-001/runs/full/model/best.pt",
+  "checkpoint_sha256": "2c69c95ceac7e95dfa0f3227b70aa6747bf58e2ff89754f2936ec1d979488015",
+  "update": 26000,
+  "arm": "final",
+  "clips": 32,
+  "frame_weighted_mel_l1": 0.5415397405483073,
+  "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+  "variation_ratio_median": 0.8153265031660566,
+  "band_2_4k_delta_db_median": -0.7429406103746721,
+  "pause_delta_db_median": -0.6206779479980469
+}

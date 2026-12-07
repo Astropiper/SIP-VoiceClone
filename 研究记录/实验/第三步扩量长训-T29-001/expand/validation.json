@@ -1,0 +1,14 @@
+{
+  "extra_clips": 4908,
+  "expanded_clips": 23267,
+  "train_clips": 18359,
+  "extra_hours": 8.8961,
+  "expanded_hours": 45.2206,
+  "sources_in_extra": 630,
+  "source_intersection_valid_test": 0,
+  "protected_intersection": 0,
+  "pcm_intersection_existing": 0,
+  "errors": [],
+  "error_count": 0,
+  "validator": "independent decoded PCM and file digest recheck"
+}

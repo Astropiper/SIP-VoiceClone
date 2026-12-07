@@ -1,0 +1,40 @@
+{
+  "source": "远端score/{baseline,final,fusion,full-baseline,full-fusion}-test/metrics.json",
+  "method": "同一569段逐条配对；频谱比为prediction/baseline；区间为按片段重采样4000次的95%置信区间，随机种子29；渲染门槛按逐段计算。",
+  "clips": 569,
+  "mel_l1": {
+    "baseline_weighted": 0.4896727039978857,
+    "final_weighted": 0.42359471827896183,
+    "fusion_weighted": 0.37666576901919413,
+    "final_vs_baseline": {
+      "median_clip_ratio": 0.8700662541468123,
+      "mean_clip_ratio": 0.8682731001579236,
+      "improved_clips": 561,
+      "improved_5pct_clips": 541,
+      "worse_5pct_clips": 2
+    },
+    "fusion_vs_baseline": {
+      "median_clip_ratio": 0.7781457565623549,
+      "mean_clip_ratio": 0.7746930550521991,
+      "improved_clips": 565,
+      "improved_5pct_clips": 559,
+      "worse_5pct_clips": 1
+    },
+    "fusion_vs_final": {
+      "median_clip_ratio": 0.8946146558633182,
+      "mean_clip_ratio": 0.8917212277026415,
+      "improved_clips": 559
+    },
+    "final_minus_baseline_bootstrap95": [-0.06870282703306119, -0.06346921222019264],
+    "fusion_minus_baseline_bootstrap95": [-0.1169834081409532, -0.10927902556494035]
+  },
+  "full_fusion_render_gate_by_clip": {
+    "clips": 569,
+    "pause_pairs": 568,
+    "variation_ge_0.88": 405,
+    "band_2_4k_ge_minus0.4db": 374,
+    "pause_not_worse_than_baseline": 306,
+    "all_four": 149,
+    "note": "汇总中位数四项均过；逐段同时过四项的是149/569。中位数与逐段比例回答不同问题，不能互替。"
+  }
+}

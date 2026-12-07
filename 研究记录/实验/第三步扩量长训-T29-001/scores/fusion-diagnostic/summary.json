@@ -1,0 +1,12 @@
+{
+  "checkpoint": "runs/fusion-v1/best.pt",
+  "checkpoint_sha256": "f9fd7f2932cdc5eaff09fc3c2c83cb480fac72e14d371d10a7c3d51903d0ab2f",
+  "update": 95000,
+  "arm": "fusion",
+  "clips": 32,
+  "frame_weighted_mel_l1": 0.4312253501370721,
+  "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+  "variation_ratio_median": 0.8853524389213505,
+  "band_2_4k_delta_db_median": -0.43823708099440395,
+  "pause_delta_db_median": -1.1327152252197266
+}

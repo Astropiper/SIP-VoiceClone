@@ -1,0 +1,2176 @@
+{
+  "provenance": {
+    "labels": [
+      "diag-baseline-v2",
+      "diag-final",
+      "diag-fusion"
+    ],
+    "asr": {
+      "path": "/data/wsl/语音信息合成/模型/ASR-project-verified-001",
+      "pinned": "Qwen3-ASR-1.7B",
+      "manifest": null,
+      "allow_unpinned": false,
+      "file_count": 10,
+      "sha256": {
+        "chat_template.json": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+        "config.json": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f",
+        "generation_config.json": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model-00001-of-00002.safetensors": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+        "model-00002-of-00002.safetensors": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc",
+        "model.safetensors.index.json": "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60",
+        "preprocessor_config.json": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+        "tokenizer_config.json": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "reference": "same original audio machine transcript"
+  },
+  "aggregate": {
+    "original": {
+      "speaker_cosine_median": 0.8107876479625702,
+      "edit_count": 0,
+      "characters": 953,
+      "edit_rate": 0.0
+    },
+    "reference": {
+      "speaker_cosine_median": 0.8007144927978516,
+      "edit_count": 13,
+      "characters": 953,
+      "edit_rate": 0.013641133263378805
+    },
+    "baseline": {
+      "speaker_cosine_median": 0.7168199717998505,
+      "edit_count": 61,
+      "characters": 953,
+      "edit_rate": 0.06400839454354669
+    },
+    "final": {
+      "speaker_cosine_median": 0.7819787859916687,
+      "edit_count": 46,
+      "characters": 953,
+      "edit_rate": 0.048268625393494226
+    },
+    "fusion": {
+      "speaker_cosine_median": 0.7842157483100891,
+      "edit_count": 42,
+      "characters": 953,
+      "edit_rate": 0.04407135362014691
+    }
+  },
+  "cases": [
+    {
+      "key": "086d257ba256eb63085e295ce2b3f442bb0c48d4e8a2f3890b6a485340457eb5",
+      "source": "2024年08月05日23点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7118982076644897,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 10,
+          "avg_logprob": -0.05748894438147545,
+          "audio_sha256": "cfb7feed4003fcf9b62935a0455c69a0008ae8503247f0aed448d53d485a2b45"
+        },
+        "reference": {
+          "speaker_cosine": 0.7069327235221863,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 10,
+          "avg_logprob": -2.0666539669036865,
+          "audio_sha256": "b68d4d49e39257d76bfe2b30bac9e5602ec984652866b026d8ceba1c9f8520f9"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6585879921913147,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 10,
+          "avg_logprob": -0.07224808633327484,
+          "audio_sha256": "bd353eaf3af015d5375b597c9b201780734ee5868644eca8ee134c4fe454d9b1"
+        },
+        "final": {
+          "speaker_cosine": 0.6953855752944946,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 10,
+          "avg_logprob": -0.02109643444418907,
+          "audio_sha256": "cf175fa0d1414838859a5cffc188bb3b228cecaf4dea744df59a11441bd8aa1a"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7154661417007446,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 10,
+          "avg_logprob": -0.06087620556354523,
+          "audio_sha256": "096fa27abd7728cac6c89a8c69ff46df73b694274e6ba38b79dacaf5d9579e3e"
+        }
+      }
+    },
+    {
+      "key": "4790edef3a9c26220b9d6bd01b8e19c93cc0874011c7aa1556e3b168b5670d86",
+      "source": "2025年04月21日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.5865508913993835,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -1.9255667924880981,
+          "audio_sha256": "b79c299e7be86d9e0c17a944f787aa691fbd9dadab2f77828a6b0edbc3950fa4"
+        },
+        "reference": {
+          "speaker_cosine": 0.6020460724830627,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 1
+          },
+          "characters": 15,
+          "avg_logprob": -0.016511786729097366,
+          "audio_sha256": "c4eda2b914a6003875c2f90f2f39e5f1a3acbec2f90fd40f703e9beac73082e1"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6029098033905029,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 15,
+          "avg_logprob": -5.163538932800293,
+          "audio_sha256": "fe8f38812abbfb78d19dae681148e48f1be4d5d21e716d9b9d22d949ea596a8e"
+        },
+        "final": {
+          "speaker_cosine": 0.6103554964065552,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 15,
+          "avg_logprob": -5.198956489562988,
+          "audio_sha256": "0f9d64fd09ee58ae0f4d63bf5f0bbd8bfeceecfaf12e76067ae4734305648e01"
+        },
+        "fusion": {
+          "speaker_cosine": 0.5990195274353027,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 15,
+          "avg_logprob": -5.205065727233887,
+          "audio_sha256": "feeb515fc97a32c053ab025a891da50a7ab4e4a1f61bcd79f3d52e4223886730"
+        }
+      }
+    },
+    {
+      "key": "0a51806fbce0cbcfc283b91ce722bc9cfe5359a63b712afb95f5e182d1443b85",
+      "source": "2024年11月21日09点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.5806505680084229,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 16,
+          "avg_logprob": -0.01078393030911684,
+          "audio_sha256": "9bed6c01905b1a34a0c24fa92fc98bd9521745a9bb29dd079cdbcd0daad7ddce"
+        },
+        "reference": {
+          "speaker_cosine": 0.5971681475639343,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 16,
+          "avg_logprob": -0.006421210709959269,
+          "audio_sha256": "98c916f2cd57c5ca05164f7bb370e05751064763229c3b13598517480fad62d2"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6650454998016357,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 16,
+          "avg_logprob": -0.047043878585100174,
+          "audio_sha256": "18d04a2e7ae2e03d8b8cd70a42fb271f7fa687d7d77f8b4011a87cf73e5244eb"
+        },
+        "final": {
+          "speaker_cosine": 0.6998310089111328,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 16,
+          "avg_logprob": -0.057685188949108124,
+          "audio_sha256": "40dc8d5fba167d9a8e1362783165ec5d2c013d0b56008b7b2c8f48efefea3e3c"
+        },
+        "fusion": {
+          "speaker_cosine": 0.6549185514450073,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 16,
+          "avg_logprob": -0.03607570007443428,
+          "audio_sha256": "0726c8d9d4d51e1afd923e2cbe65d52ca22f3350a41d5fa2d206355dba33de10"
+        }
+      }
+    },
+    {
+      "key": "4dd287fce6346d6348692d3d1cfb31816ce0b21a7319cbf7b9370ba96762078e",
+      "source": "2025年04月08日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7158973217010498,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 21,
+          "avg_logprob": -0.012112345546483994,
+          "audio_sha256": "07c1d8d4e23719ab47517e592430e5842e26a8e062265354379245f534d5982b"
+        },
+        "reference": {
+          "speaker_cosine": 0.7116976380348206,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 21,
+          "avg_logprob": -0.03415553271770477,
+          "audio_sha256": "e35b8e7f54a534d61d1974b6e9d53e2e53b6bfb4ff525547b10e6401ff7834c5"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6974339485168457,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 21,
+          "avg_logprob": -0.0023467808496207,
+          "audio_sha256": "856a741dfa793bc167729cdb4c3509e5926bfd0bb0bd0e105a4f2bfa2964688f"
+        },
+        "final": {
+          "speaker_cosine": 0.7474738359451294,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 21,
+          "avg_logprob": -0.0026928617153316736,
+          "audio_sha256": "492268ed8428bcfb44bebab23a581a37a76f60fcb579665b3b33c1e92c54656b"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7505034804344177,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 21,
+          "avg_logprob": -0.0026481300592422485,
+          "audio_sha256": "56a5b0ba287322e14d1b88a1b46ebffaf352c938f63ab576898922ce7540feb3"
+        }
+      }
+    },
+    {
+      "key": "466e8aea614ec195b7555bc51dfb9acee3f7fdabb4077db115dc4f39938ad061",
+      "source": "2024年09月16日09点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7351952791213989,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 9,
+          "avg_logprob": -6.243415832519531,
+          "audio_sha256": "24af2ee8dfdf17378f2cc689e5ecb7e7d24b36f926b72ee355f4bb2ee67db8c9"
+        },
+        "reference": {
+          "speaker_cosine": 0.7185047268867493,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 9,
+          "avg_logprob": -6.220979690551758,
+          "audio_sha256": "84a78e5aa7072fde0d53c32a8abbe7f2a7a08ba861964617e29c1a1a2f82512d"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6882259845733643,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 2
+          },
+          "characters": 9,
+          "avg_logprob": -0.09771814197301865,
+          "audio_sha256": "05f01bb2b20ca76fea08cbc81f1fab6cc4f52a52bc9be8547044e39dfeae69bc"
+        },
+        "final": {
+          "speaker_cosine": 0.7052829265594482,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 9,
+          "avg_logprob": -4.737565517425537,
+          "audio_sha256": "77278c3d9c7fc3c4e88db034ad2131ccd3e72f90c593c2419eefd78f6db29e4a"
+        },
+        "fusion": {
+          "speaker_cosine": 0.70867919921875,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 9,
+          "avg_logprob": -6.303018569946289,
+          "audio_sha256": "21b68da36b36430939e0addb60ac5fc930ffd55d22b5898ef89c3200383a802d"
+        }
+      }
+    },
+    {
+      "key": "89f63febcfe4087d5ef359acd6c767d0f4904879a0a8bcc31f836d877afc0bb6",
+      "source": "2025年07月05日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7236537933349609,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 10,
+          "avg_logprob": -0.03753058612346649,
+          "audio_sha256": "8d7b131dad2a886ca7c21961751e92458493b8ad4ac36bdfba9bc19e11ea1fe9"
+        },
+        "reference": {
+          "speaker_cosine": 0.6747851967811584,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 10,
+          "avg_logprob": -0.03264312446117401,
+          "audio_sha256": "ede8674fa18c965660da11db0208913c9957b390054eec6648c90a5626c00e79"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6884185075759888,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 10,
+          "avg_logprob": -0.07338586449623108,
+          "audio_sha256": "0ed46b1456b25614a54e3bf724c12e1cb7db4d34f836f61020e85d2929a62eba"
+        },
+        "final": {
+          "speaker_cosine": 0.7276256680488586,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 10,
+          "avg_logprob": -0.025697676464915276,
+          "audio_sha256": "9736a0030a5a8412a5235d2cc1afb2ffb48c35a6b42eda69912510ad2b8969a7"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7725236415863037,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 10,
+          "avg_logprob": -0.1455032080411911,
+          "audio_sha256": "d1cd9078809f77027ddd50c33d3c821b173dde4a28ab40bdd9d886d0ae0fe3f3"
+        }
+      }
+    },
+    {
+      "key": "42727b831fa8293e2f1d5393364ff07c451431e20f76dad87951b2725eb8c9d6",
+      "source": "2024年08月05日23点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8248727917671204,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.0007578887743875384,
+          "audio_sha256": "da895564688783a85bdb6f65e3db4fd061005021ffc7e77f8255ca9c4213a3fd"
+        },
+        "reference": {
+          "speaker_cosine": 0.8160579204559326,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.0005112042417749763,
+          "audio_sha256": "fd30686d1d48346a6d59b00dcbc17b17221607402776e962671861f59ae867b7"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7515067458152771,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.003001319244503975,
+          "audio_sha256": "9a35e2e98e758e633d90374486b377b52915c6edd775a02bd5af43ca63de4858"
+        },
+        "final": {
+          "speaker_cosine": 0.8179433941841125,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.0010516763431951404,
+          "audio_sha256": "5b5e34b6586e2469edea5a573be77b7aa8d827c84d7fce3fbfd9ce1b05980e6d"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7981192469596863,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.00051009381422773,
+          "audio_sha256": "85549d20a21c45afc5ba170a840eeedfdd0c81b5594025646c0d6916c4398d43"
+        }
+      }
+    },
+    {
+      "key": "c8a30ecff01f87c2b019dd0db90edeea5a9c46d44a7390202c5465a5250508e3",
+      "source": "2024年12月05日14点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.6486392021179199,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.03404014930129051,
+          "audio_sha256": "b82a9fb7ad669e376f0231704893d5319ba0ff6a40dcbe8d1e30b4059eaf74dc"
+        },
+        "reference": {
+          "speaker_cosine": 0.6373609304428101,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -1.7966609001159668,
+          "audio_sha256": "ec0e7490b249b3cc66ae4b589bf8e745c9f3bde249f119aed4b56d1f892486c5"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6925591230392456,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.003831528825685382,
+          "audio_sha256": "54f0a0e32ee1fafb0687e90f1dd4bc9b7343e49c14393bdbfe0ab1200ef89d27"
+        },
+        "final": {
+          "speaker_cosine": 0.6891906261444092,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.0025160450022667646,
+          "audio_sha256": "427a4a6b9a30443a2364a12cb104f4cb3555a7f7b7b34797999c40e9ecd51aeb"
+        },
+        "fusion": {
+          "speaker_cosine": 0.6616307497024536,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.0027928343042731285,
+          "audio_sha256": "8065d4073508979647c4ecfa6e6c4cbc35dd4c2639f1e72179e4e8bf40eeae6d"
+        }
+      }
+    },
+    {
+      "key": "e1ad77bf75ae267556722475144f6ef7c512145653c397d82b723c74a5175689",
+      "source": "2024年12月05日14点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7298772931098938,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 28,
+          "avg_logprob": -0.020565850660204887,
+          "audio_sha256": "43210241bff1d883087b1dc93ab3dc65420cc4d90a3521ff734ed6c3aa9f291a"
+        },
+        "reference": {
+          "speaker_cosine": 0.7388114333152771,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 28,
+          "avg_logprob": -0.00904823374003172,
+          "audio_sha256": "0795401a930538979a1175df0e29fe309cb5dcd05e35c4346c4b8df627817904"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6766045093536377,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 2,
+            "insertions": 0,
+            "edit_distance": 5
+          },
+          "characters": 28,
+          "avg_logprob": -3.117100954055786,
+          "audio_sha256": "8309ffe85829e0705575ccb4a46f9ca1d34fa05b95098120f371d8df5c664b6a"
+        },
+        "final": {
+          "speaker_cosine": 0.6968399286270142,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 28,
+          "avg_logprob": -2.286914110183716,
+          "audio_sha256": "5df04a5dc5ea630191fbee8d441106217dbe34a4b63499e227d8a44d7e0d9a44"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7197901010513306,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 28,
+          "avg_logprob": -2.2940638065338135,
+          "audio_sha256": "36c5147bc89b7209c1add1eeedaa5851232d0b9e7b4261a12839f9c48532c1ba"
+        }
+      }
+    },
+    {
+      "key": "8eb29d3ae256988784507bf55eba406a1f872509293ef9bb482fdcc725fb1df2",
+      "source": "2025年07月05日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7952878475189209,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 22,
+          "avg_logprob": -1.4669997692108154,
+          "audio_sha256": "c29767d89c3b78428d9cacdf62bf5183a4a1835cd078e08cfbf5e9d4de3374ea"
+        },
+        "reference": {
+          "speaker_cosine": 0.782153844833374,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 22,
+          "avg_logprob": -1.4954339265823364,
+          "audio_sha256": "f07570ba727ceebfc32a98321ba83088cd3be03ef56bdccf16fee16c5e86f825"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6971836090087891,
+          "edit_counts": {
+            "substitutions": 6,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 6
+          },
+          "characters": 22,
+          "avg_logprob": -1.5610498189926147,
+          "audio_sha256": "13ccd76f389e9edcbea0823d214e28822ce94f5c64d2e9bb63f221a4bce5cdec"
+        },
+        "final": {
+          "speaker_cosine": 0.7797590494155884,
+          "edit_counts": {
+            "substitutions": 6,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 6
+          },
+          "characters": 22,
+          "avg_logprob": -1.5569475889205933,
+          "audio_sha256": "144b808a68e8d58311f59afbac2f9f713f85be6a169ac99dc7e63dea7de89547"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7844264507293701,
+          "edit_counts": {
+            "substitutions": 5,
+            "deletions": 1,
+            "insertions": 1,
+            "edit_distance": 7
+          },
+          "characters": 22,
+          "avg_logprob": -0.17597033083438873,
+          "audio_sha256": "7aef5ec4b8fedea66f06fab3b47713ae753edd140903adb5ccd3297ba75dcca5"
+        }
+      }
+    },
+    {
+      "key": "d5540728d9d5f361f92f11c3ff030f713e99eecc5e8db475c16f47e28befabee",
+      "source": "2026年08月02日22点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7701586484909058,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 30,
+          "avg_logprob": -1.1912128925323486,
+          "audio_sha256": "6d62749c189dfa978a17fbe96fabdde4e399667cd1939532b8547208b686f459"
+        },
+        "reference": {
+          "speaker_cosine": 0.7586941719055176,
+          "edit_counts": {
+            "substitutions": 5,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 6
+          },
+          "characters": 30,
+          "avg_logprob": -1.2633335590362549,
+          "audio_sha256": "430ba3839a4a93914dc841f938c58804a6662023223cb27ee52000fc22588182"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6705435514450073,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 2
+          },
+          "characters": 30,
+          "avg_logprob": -0.051758430898189545,
+          "audio_sha256": "3f6072964cb5364c33df9a3645b1d1c33550a8f7751b67beb102a1923193a72c"
+        },
+        "final": {
+          "speaker_cosine": 0.7231382131576538,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 30,
+          "avg_logprob": -1.2166160345077515,
+          "audio_sha256": "6966625bde11762c572bd4785a90b87a2246f356dbe30fead446bd7656b6f38b"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7577489614486694,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 1
+          },
+          "characters": 30,
+          "avg_logprob": -1.2129985094070435,
+          "audio_sha256": "f76937465fc9e9d0789a00cbd2fab12a3e3e0e1e46ec879e16d92f870288185b"
+        }
+      }
+    },
+    {
+      "key": "b41cc8be9449a8cefc8d93363c07fb8e23f8321ef90c580e676512aedd493d37",
+      "source": "2026年03月20日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8577045202255249,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.016314564272761345,
+          "audio_sha256": "3835bcd05652857132937817be4301eb467cc78321c19c49deda49ed4e196099"
+        },
+        "reference": {
+          "speaker_cosine": 0.8438042402267456,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.023775944486260414,
+          "audio_sha256": "0ff8baeb1efcdac312a73237700551fca167ea3bd625183c2a5101c2df42666c"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7687305212020874,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.021132757887244225,
+          "audio_sha256": "93c28083a79a2be397f7d4c2e7b1a54b238ccb3b76adbc2b84626d8a098c2897"
+        },
+        "final": {
+          "speaker_cosine": 0.8415831327438354,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.016351543366909027,
+          "audio_sha256": "dafe58b06314b68d5bc972d6d5292b4557d6534f452c35c93bcab77fcc1cb835"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8504913449287415,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.013608782552182674,
+          "audio_sha256": "e630c8e340548484b72ad8d4a9dbf0549beaceabce8ab9772fe846bf155852a1"
+        }
+      }
+    },
+    {
+      "key": "7451dd546d972809feed34ed7c6799ed08f166d7e3fcc20f57150f92e220fe40",
+      "source": "2026年05月28日20点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7979075312614441,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 22,
+          "avg_logprob": -0.015610583126544952,
+          "audio_sha256": "3d17270fce71bf915ecf6aee65601f8d5647911628bdb6054d3920e15fc926ef"
+        },
+        "reference": {
+          "speaker_cosine": 0.7941850423812866,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 22,
+          "avg_logprob": -0.028384558856487274,
+          "audio_sha256": "8d0782c0ecd4d6923acd35892ad150e73f05a65523c2ee1624dd09f3f0c77f1c"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7165135741233826,
+          "edit_counts": {
+            "substitutions": 4,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 4
+          },
+          "characters": 22,
+          "avg_logprob": -1.570429801940918,
+          "audio_sha256": "7c6d86074cf70a27778f73d151a2e4a176bfeb39b5a1441fc2b135726398f537"
+        },
+        "final": {
+          "speaker_cosine": 0.7747771739959717,
+          "edit_counts": {
+            "substitutions": 4,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 4
+          },
+          "characters": 22,
+          "avg_logprob": -1.6266748905181885,
+          "audio_sha256": "6c9239a8a4822a1e0ab99ad4110a2f4e75adf3bab0b868eaf38253c51b6922da"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7683186531066895,
+          "edit_counts": {
+            "substitutions": 4,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 4
+          },
+          "characters": 22,
+          "avg_logprob": -1.6235730648040771,
+          "audio_sha256": "822ea70d0739b21a9231ad7b2cf909fbf77d06f7ad0f8859f59fae94c3d52307"
+        }
+      }
+    },
+    {
+      "key": "fedb445395db8bd1cd3518cd8d30d17751c48ff9b1be6f3dbe66951adb68dea7",
+      "source": "2024年12月05日14点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.6448261737823486,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.04135926067829132,
+          "audio_sha256": "0c79a5fa63f3f183240dbf8a1ef966a691b57ceba473099b4f9cfbf2f2ee59bc"
+        },
+        "reference": {
+          "speaker_cosine": 0.6400205492973328,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.03581106290221214,
+          "audio_sha256": "1561fde0a770611a966fee97ddc416c3280354282a259a008046a7b9171429dd"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6335453987121582,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 19,
+          "avg_logprob": -0.050013430416584015,
+          "audio_sha256": "bf23ec4c4690373a328d988dc5f3df66c3274ebd6b97cfa1e34f10fa01b88709"
+        },
+        "final": {
+          "speaker_cosine": 0.6131173968315125,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 19,
+          "avg_logprob": -0.01380983181297779,
+          "audio_sha256": "9ef6ee7db22c7ebc57f3d4430b8b06d80b3410a32053a0a3342b3c7cdbed23dc"
+        },
+        "fusion": {
+          "speaker_cosine": 0.6049752235412598,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 19,
+          "avg_logprob": -0.02579510770738125,
+          "audio_sha256": "ca35bed11add0694e0732737abd55f42d3df758c17f01d06a29d94c1b89469d4"
+        }
+      }
+    },
+    {
+      "key": "2f5587e953a92416d73abe4508f60dffdd45471dd26feaea88e620048fa6e375",
+      "source": "2026年03月18日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7834746837615967,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 25,
+          "avg_logprob": -0.009179678745567799,
+          "audio_sha256": "ad9ab16f3719ddd762dbd5199e090e3d18635f117734f2535c933e6bb265dd0c"
+        },
+        "reference": {
+          "speaker_cosine": 0.7897421717643738,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 25,
+          "avg_logprob": -0.009988262318074703,
+          "audio_sha256": "4e8f1ea57882c4ce38fd757cc603c8ec03aa84d9d187bdb103a4772d84d8f389"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7275019288063049,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 25,
+          "avg_logprob": -0.07407821714878082,
+          "audio_sha256": "6a33b90a4bab9d7216be0b4372ae6f5b0a803c89fab211223b21cbc103e0ecfe"
+        },
+        "final": {
+          "speaker_cosine": 0.7826657295227051,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 25,
+          "avg_logprob": -0.022203441709280014,
+          "audio_sha256": "f4bb76e9bdfba14e5cc6b8ca3061d64b39f81cbbc2708d007f169fec5ee8ea0d"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7641419172286987,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 25,
+          "avg_logprob": -0.0325617752969265,
+          "audio_sha256": "de9058f7bbe6dd648c2ec67a3ac50e5cfd3f9b2f0b3ff0cf0675e6c5f5fbf58f"
+        }
+      }
+    },
+    {
+      "key": "c571e63cd83ea218d89982b9551850675ca1394e22687cd388ad62bbd833d229",
+      "source": "2025年03月03日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7179390788078308,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.00013613668852485716,
+          "audio_sha256": "bcca50d657b079acfe09c6635d164c47a5fa8493fdbaaf3472d2b9b8075dd022"
+        },
+        "reference": {
+          "speaker_cosine": 0.7054250240325928,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.0010888901306316257,
+          "audio_sha256": "387808136827d2b62667332d4f71106ad7865731d1472fcc67d62401a295d41f"
+        },
+        "baseline": {
+          "speaker_cosine": 0.6746628880500793,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.002923814347013831,
+          "audio_sha256": "80309d1526643b66ecfd45ea275335c337fe3b8f49d21fbdff56548f7a23aa21"
+        },
+        "final": {
+          "speaker_cosine": 0.6808309555053711,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.0010419251630082726,
+          "audio_sha256": "b2191d69eac5e32ade0dfd05e92bb8a2f80f021dbc0328a242c4842117c53f84"
+        },
+        "fusion": {
+          "speaker_cosine": 0.6559648513793945,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 15,
+          "avg_logprob": -0.0023760914336889982,
+          "audio_sha256": "62f4e0428e7d9327ae8fa5367781066356347f78bb12eab786763d367bf35aa1"
+        }
+      }
+    },
+    {
+      "key": "27d73edd876e00cfcf2cff97693a10fe0725a632c404c0f2c96751aa56d404f5",
+      "source": "2026年04月04日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8412654995918274,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 36,
+          "avg_logprob": -0.026498183608055115,
+          "audio_sha256": "eb6906d5876c61cfa0cdb8232c9ccff139d62b3cbc37926619b36e9022cc60bd"
+        },
+        "reference": {
+          "speaker_cosine": 0.8475896120071411,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 36,
+          "avg_logprob": -0.030370241031050682,
+          "audio_sha256": "c9d64fac53cb84e64da2752324e68c9f58fc87ffba04f6acc504d29f04dab7bc"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7298186421394348,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 36,
+          "avg_logprob": -0.9273558259010315,
+          "audio_sha256": "a37ae8f665c821284f28c9ae45865264566eb0523062aede67d9f1bfa4d81eb5"
+        },
+        "final": {
+          "speaker_cosine": 0.7969062328338623,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 36,
+          "avg_logprob": -0.9664204716682434,
+          "audio_sha256": "6b8f6890c0652d9791c192a0e9407ffd867d1bf59382b63855b9658183bf077f"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7925988435745239,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 36,
+          "avg_logprob": -0.028032785281538963,
+          "audio_sha256": "53be11da1e50577d5c40e697e4460f5a05e200d07c19a119ba0969000948e754"
+        }
+      }
+    },
+    {
+      "key": "5a359daafc4c52b75d7124dda512477c4953c1cb7ba1aaf0b9aed06f852c85c6",
+      "source": "2026年03月18日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8148798942565918,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -7.751966040814295e-05,
+          "audio_sha256": "067ddf6a98d30aa7606a4a2c0687e232f265b938a1d1bc03f8584c2a4653a6b1"
+        },
+        "reference": {
+          "speaker_cosine": 0.8098974227905273,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -9.257581405108795e-05,
+          "audio_sha256": "32cd2c475407e3cebce4c3609261e2a88b02b80d2ef07ef8a5a84589e687c434"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7675061225891113,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -0.0023676592390984297,
+          "audio_sha256": "2ee33442efc1524967448c0eb81e9b71dc1849a4797ba497f68b26e439aad2fd"
+        },
+        "final": {
+          "speaker_cosine": 0.8021058440208435,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -0.00026727444492280483,
+          "audio_sha256": "d054d4f1142e5f0cf645ecb7292c99475d7993001789e07b6839cdd03c5715b3"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7960220575332642,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -0.0007312706438824534,
+          "audio_sha256": "43e09d417f8b3d210b327557f2807c48a31e5561bd623076c09f367fcfadf26b"
+        }
+      }
+    },
+    {
+      "key": "561c203464fadbe58587e9ae06f5fb85be37e20dfa7fa364e4b617058b729bf8",
+      "source": "2025年04月25日20点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8472631573677063,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 41,
+          "avg_logprob": -0.03347605839371681,
+          "audio_sha256": "d0a6221bd2608f114f88275b71e15984f5ec0157ad1f89f8ac5600ca3161f8cd"
+        },
+        "reference": {
+          "speaker_cosine": 0.8373260498046875,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 41,
+          "avg_logprob": -0.894374430179596,
+          "audio_sha256": "fe8e8d8d442b5e4231add88e947002e2ff8f343561d22f5550fc482acfc76d98"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7590824365615845,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 41,
+          "avg_logprob": -0.9086970090866089,
+          "audio_sha256": "7055be07726f15d0b3093c70a1a0784b8bf54f36d848c9b3873ce57871b87eab"
+        },
+        "final": {
+          "speaker_cosine": 0.837405800819397,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 41,
+          "avg_logprob": -0.9067755341529846,
+          "audio_sha256": "005e24e9e6d918e54c52dc06c683904d64792c9820488f25fae5e90456689deb"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8352863788604736,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 41,
+          "avg_logprob": -0.9080981612205505,
+          "audio_sha256": "f7f7d0d047b9a4b7d51e44de458f4b4e997fc29dc51f0d9eda79cb02a68145b2"
+        }
+      }
+    },
+    {
+      "key": "315bccfdfdbac21d0993a7d8c051909be433947d03661fd4955a93db23a84263",
+      "source": "2026年01月19日10点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8311057686805725,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.004350217524915934,
+          "audio_sha256": "da74b827d878ecce2b86dd74dceacccda4ae4efa1cd946f43fa2903538de2151"
+        },
+        "reference": {
+          "speaker_cosine": 0.8296588659286499,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.006079833954572678,
+          "audio_sha256": "33b47321865ba4919801a5299e5e4a6fd83128e855d44528e7f76d2690569f25"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7143178582191467,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.011672680266201496,
+          "audio_sha256": "4c20f1aff7e3f2338b6f0786f44e25c3503c183aca040d875bbcfe17f4787a17"
+        },
+        "final": {
+          "speaker_cosine": 0.789900541305542,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.006184022407978773,
+          "audio_sha256": "626a823d43cab8be53c131d95a3e4aaf37c236d2c06042700bcc22fcebab956d"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7791609764099121,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.011189635843038559,
+          "audio_sha256": "903343583edaab1823813a54cfabbafbeb0f897f886363e712d46c1fa508ba55"
+        }
+      }
+    },
+    {
+      "key": "8aca681e6120ffa6b40eb89089508938260e1d00597f5eb1c998f4e98407e3e6",
+      "source": "2026年10月30日23点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8533505201339722,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -0.03649474307894707,
+          "audio_sha256": "0f49e8ad26ed1b4a0ebaa55c5ade954846cdff26ebdeb18f6816a69fe57cdbd8"
+        },
+        "reference": {
+          "speaker_cosine": 0.830955445766449,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 32,
+          "avg_logprob": -0.062433984130620956,
+          "audio_sha256": "0cb907c9e17b6403e892e897cf0ff91dce0df848ec8e465056daca0ed8c67498"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7657039165496826,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 32,
+          "avg_logprob": -0.07773710042238235,
+          "audio_sha256": "14e346888ed3a553bf23d2fbe1f3bcdca3a09e83b689ab1b53e72c417b9569fc"
+        },
+        "final": {
+          "speaker_cosine": 0.8016317486763,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -0.02679763175547123,
+          "audio_sha256": "7d2192253d171cbddc9503d30477100ef4d734de40624fd289cc09b5b83b3bba"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7958452701568604,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 32,
+          "avg_logprob": -0.033958934247493744,
+          "audio_sha256": "cb38215097b539cbff94fe4cfa451ad6b86a0f50edc79acc7928e26a7af232bc"
+        }
+      }
+    },
+    {
+      "key": "54c7bddee2747ecedfc94c86e7c0260a0ac9d77c26c9f98476dfb37cd4d345da",
+      "source": "2025年10月10日20点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8581758737564087,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.06335314363241196,
+          "audio_sha256": "5165e997a82200204960ac101d4560a279118b021d1f3da5064720407e90c497"
+        },
+        "reference": {
+          "speaker_cosine": 0.8519176244735718,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.06209481880068779,
+          "audio_sha256": "51c66c21c2d31657014de9b7c1edac2262d75c9d55ed5305e031ca83092b7bd2"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7523031234741211,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 34,
+          "avg_logprob": -1.0244556665420532,
+          "audio_sha256": "bb0a013d3f34b04d054d2f76d4dff89b4a3d111763f17f9e19d764a02c665872"
+        },
+        "final": {
+          "speaker_cosine": 0.8174596428871155,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 1,
+            "edit_distance": 3
+          },
+          "characters": 34,
+          "avg_logprob": -1.0352306365966797,
+          "audio_sha256": "a33c21923acef6f693fd13c35596057c2c6e0afb4d77c1b9f48d656f6bd98a29"
+        },
+        "fusion": {
+          "speaker_cosine": 0.818065881729126,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 1,
+            "insertions": 1,
+            "edit_distance": 4
+          },
+          "characters": 34,
+          "avg_logprob": -0.103847436606884,
+          "audio_sha256": "da3aee931a9ac88989af5637d1c36d3b097836e59cc0ea33aee14ff7eef54c97"
+        }
+      }
+    },
+    {
+      "key": "78851dcb4f29d81c31786215b31a33bdab1f6dd5911c0d6e0a5749ed8b3ace3f",
+      "source": "2026年01月16日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8066954016685486,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 30,
+          "avg_logprob": -0.007656455039978027,
+          "audio_sha256": "67dce012fa0ca42f4194f3f6f5b54d1dc55c1598140eb1de59a0a475b7292195"
+        },
+        "reference": {
+          "speaker_cosine": 0.7906221151351929,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 30,
+          "avg_logprob": -0.014148641377687454,
+          "audio_sha256": "43087833aa06d688bfa400fcbc5143e8690d36f1a03684cf3f9ca691638c5d94"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7350096702575684,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 30,
+          "avg_logprob": -2.2566657066345215,
+          "audio_sha256": "c2d0d2876fb132050f0aa9bbbde1ce8af5d119ed59c0299e916cacb6c038b019"
+        },
+        "final": {
+          "speaker_cosine": 0.7955194711685181,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 30,
+          "avg_logprob": -0.012744896113872528,
+          "audio_sha256": "3884917780ebf8907f8e937e9f31c02324765285ac339fc46c206a3d762c9751"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8046261072158813,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 30,
+          "avg_logprob": -0.01734020560979843,
+          "audio_sha256": "45ef4fd283289f97f2dd6b018c6e93418ec974b80d6a1792e8533079b4cceb45"
+        }
+      }
+    },
+    {
+      "key": "6c1d2cca0e74daab90423a177344ca79b4ae0beb2e24ba0c88954790c797a168",
+      "source": "2024年11月23日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.7761738300323486,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 20,
+          "avg_logprob": -0.08667069673538208,
+          "audio_sha256": "0edee00721f68d6d5bfec601c28970df35b85da5e9a38e1b645ae5303cfcce24"
+        },
+        "reference": {
+          "speaker_cosine": 0.7529854774475098,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 20,
+          "avg_logprob": -0.07454514503479004,
+          "audio_sha256": "d6236751cc268ec7c5c3c3cc76ba4d7b34095183b47018358123306ca8ca5b8f"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7069870233535767,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 20,
+          "avg_logprob": -0.03586720675230026,
+          "audio_sha256": "9ad2d6452ecc61907fed0ab873ced8baa65bf5484ab8c3026074e86f2fa21e37"
+        },
+        "final": {
+          "speaker_cosine": 0.7306362390518188,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 20,
+          "avg_logprob": -0.0385299026966095,
+          "audio_sha256": "966d983d699382518960b3c3d712528eb0d0aade18fff10270beaa9361ad39f9"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7460244297981262,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 20,
+          "avg_logprob": -0.0429048128426075,
+          "audio_sha256": "6d50dfc0757207a501be1a22667ae84191d15e92110283c5d46b8afd91096cf1"
+        }
+      }
+    },
+    {
+      "key": "601449931057aaded736a9c0428183da3da67487afd77d1de2fa300f149e2715",
+      "source": "2025年04月08日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8536738157272339,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 58,
+          "avg_logprob": -1.6915699243545532,
+          "audio_sha256": "7cb4159592e229550974b0f02d3c748e0bfab3577c999423b8c5a4141323632c"
+        },
+        "reference": {
+          "speaker_cosine": 0.8474608659744263,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 58,
+          "avg_logprob": -0.053464677184820175,
+          "audio_sha256": "75a2955511df6e05977d113a3602e895dcd23a9c7bca8bde5a46a4f0e42f3738"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7556586861610413,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 58,
+          "avg_logprob": -0.6142115592956543,
+          "audio_sha256": "1239b802406e27b6bc34f53bbc47885bf03b1ae0615fc3f5174aeac7d65c9716"
+        },
+        "final": {
+          "speaker_cosine": 0.8010976910591125,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 1
+          },
+          "characters": 58,
+          "avg_logprob": -0.04318973422050476,
+          "audio_sha256": "524e875257347f8edd52004a203f615d89249b72ec18222825bdfe5aae8231cd"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8069208264350891,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 1
+          },
+          "characters": 58,
+          "avg_logprob": -0.03915931656956673,
+          "audio_sha256": "d8ab6b038f884ac5a3d58651bcf0377bccd45f88fbb804fdef2a22c16ff50ce5"
+        }
+      }
+    },
+    {
+      "key": "86a640b3810a2a268526fdb7c58677c5ad0f11fcde1052c0805ca4c41f1350de",
+      "source": "2024年07月06日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8517300486564636,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 53,
+          "avg_logprob": -0.6579543948173523,
+          "audio_sha256": "94940182c881ee8c9378ee9fd096a76489a2512e81704dc6549214ee9f14480d"
+        },
+        "reference": {
+          "speaker_cosine": 0.857392430305481,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 53,
+          "avg_logprob": -0.6459871530532837,
+          "audio_sha256": "a9de82836faf1da2dd2275499fd1476c3a115fa8b1c95e233433641fd16c435b"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7410690784454346,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 53,
+          "avg_logprob": -0.6524316668510437,
+          "audio_sha256": "42132a868160f9ee4a98c7a64d7239459f5b9046b06952c65ccbf0d9b44dd926"
+        },
+        "final": {
+          "speaker_cosine": 0.8079851269721985,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 1,
+            "edit_distance": 1
+          },
+          "characters": 53,
+          "avg_logprob": -0.040866512805223465,
+          "audio_sha256": "a2b01120ab9c3ad8431c958273645b4f6625353e6ffa81b8921b4d4223f1cbf2"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8136154413223267,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 53,
+          "avg_logprob": -0.6388458609580994,
+          "audio_sha256": "264167b83e3b5d581737203444d16119a8d9835b0d4011fe0d737bb301fa2b37"
+        }
+      }
+    },
+    {
+      "key": "1b023ccb1224650f5e920ee0876c20767917c739ee7da6f38da0330127782ea2",
+      "source": "2024年07月06日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8291027545928955,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 53,
+          "avg_logprob": -0.045527487993240356,
+          "audio_sha256": "0e85c071d002e2c471778c2a344deacce33f01031db3be6b0c731257f8be174f"
+        },
+        "reference": {
+          "speaker_cosine": 0.8267379999160767,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 53,
+          "avg_logprob": -0.6904393434524536,
+          "audio_sha256": "2378b1a01bc7eb191b2d056c2d4f707a3c8ad4bfa010e7de5572682242844915"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7589037418365479,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 53,
+          "avg_logprob": -0.029836280271410942,
+          "audio_sha256": "08cd6d97bc4551d09482f28616f8f964c49ac6f149357c3711de223df2c457a8"
+        },
+        "final": {
+          "speaker_cosine": 0.8109637498855591,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 53,
+          "avg_logprob": -0.05150996893644333,
+          "audio_sha256": "95766a78fe53ce5c3ab9042bd2cb93f38ffbb191b600b60603e79c9bb33a0a05"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8055022358894348,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 53,
+          "avg_logprob": -0.03649631887674332,
+          "audio_sha256": "0cb23a011b6083027dd1434112049993f15f5bb2606124eca640f882112356dc"
+        }
+      }
+    },
+    {
+      "key": "cb76352a9f40564750595ea2ab805d32051b8e346e1f51dcd731efc4dd03face",
+      "source": "2024年08月28日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8304641842842102,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.09071161597967148,
+          "audio_sha256": "5eb061eaacec3613d111b6564e2f0a7285b285ccd542ac03a507567584bcc73d"
+        },
+        "reference": {
+          "speaker_cosine": 0.8072439432144165,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 34,
+          "avg_logprob": -0.10430894047021866,
+          "audio_sha256": "2966dfc174f4031f828cb6dd335d30fd6280f0c6c4f7b8bd259eb3fcee9ac5bc"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7171263694763184,
+          "edit_counts": {
+            "substitutions": 6,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 6
+          },
+          "characters": 34,
+          "avg_logprob": -1.6553301811218262,
+          "audio_sha256": "3081430aea1133261a43c76de150c5ef35db08f53cfe3f5c4140c21b898339f2"
+        },
+        "final": {
+          "speaker_cosine": 0.7738809585571289,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 34,
+          "avg_logprob": -1.5958561897277832,
+          "audio_sha256": "48a8641275ca5ac731810ac5ca95c64bf4b25eefb882932584cca4ca75c1ea6e"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7881726622581482,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 34,
+          "avg_logprob": -1.5959588289260864,
+          "audio_sha256": "ec90718171200c59d087b0a210af13f8c9297384de3c61d7b928f7d79bf2fc07"
+        }
+      }
+    },
+    {
+      "key": "c5129a55e4ba3c397e855f9a80a6c9b6e49e9005152fcea8e6be25a42cc54c51",
+      "source": "2025年01月23日21点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8454005718231201,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 54,
+          "avg_logprob": -2.4282948970794678,
+          "audio_sha256": "33bc1fb67f9499f749b6733fcb93ea3c3cfff8f173d5c18faa8064fb8885b72f"
+        },
+        "reference": {
+          "speaker_cosine": 0.8234566450119019,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 54,
+          "avg_logprob": -2.0630061626434326,
+          "audio_sha256": "a0fae4fba83d64b6ea2b04739ede3eb9ea84a91364c4b1f6895865b89912d2ca"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7057814598083496,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 3
+          },
+          "characters": 54,
+          "avg_logprob": -0.0714251846075058,
+          "audio_sha256": "6ed5aa598275f7a2336b5e4a3bd4656c3c418a6ecd63c58993ba606dc5e8f3b8"
+        },
+        "final": {
+          "speaker_cosine": 0.7812918424606323,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 2,
+            "insertions": 0,
+            "edit_distance": 5
+          },
+          "characters": 54,
+          "avg_logprob": -0.6790521740913391,
+          "audio_sha256": "1163db71985512c983e73db8afa446d91766893e96af5942ff353734162713c7"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7845150232315063,
+          "edit_counts": {
+            "substitutions": 3,
+            "deletions": 1,
+            "insertions": 5,
+            "edit_distance": 9
+          },
+          "characters": 54,
+          "avg_logprob": -0.6445549130439758,
+          "audio_sha256": "48afbf1108e36dd7768309617b41b72466f8d775578a31f47c398355b2c3b9a1"
+        }
+      }
+    },
+    {
+      "key": "7edaf8777cdf82b3f7d27d59bb6c39abfd0685c4a7ae7f4cf727b1a16834f351",
+      "source": "2025年04月21日19点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8430224657058716,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 43,
+          "avg_logprob": -0.9012199640274048,
+          "audio_sha256": "0aa187db06cafa235e07726b89a8eb2c9211f147773e05f0f2addfdf8bbd66a4"
+        },
+        "reference": {
+          "speaker_cosine": 0.8348311185836792,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 43,
+          "avg_logprob": -2.3557093143463135,
+          "audio_sha256": "f9cf50933bcd44daf987286e5e151fa3bff07d37b451798c3ec3b4e29884a741"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7482413053512573,
+          "edit_counts": {
+            "substitutions": 11,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 12
+          },
+          "characters": 43,
+          "avg_logprob": -2.4228878021240234,
+          "audio_sha256": "a752b908221b31f78f814e6c755eb3e01399a35c6a0d89d87e412ccf2f2e9dee"
+        },
+        "final": {
+          "speaker_cosine": 0.8144874572753906,
+          "edit_counts": {
+            "substitutions": 5,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 5
+          },
+          "characters": 43,
+          "avg_logprob": -0.93072909116745,
+          "audio_sha256": "8bc6ed4fcacf76eb99c7b3898af19e46915829b5dbae30d8e57cb2945bf68ea2"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8086879253387451,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 43,
+          "avg_logprob": -0.11587179452180862,
+          "audio_sha256": "e53910246fd3bac2634b2a11f0b2cd5306c84f5ef30e3c9f4f01aab6ff35c6fe"
+        }
+      }
+    },
+    {
+      "key": "b7f19a476e525c1039e6243bf728dc5255338870e51998baf9ab98d05be71467",
+      "source": "2026年10月10日20点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.820212721824646,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 47,
+          "avg_logprob": -0.7718539237976074,
+          "audio_sha256": "824ca4e1b1e748a7bedae6c625ad19ee73d9b7ab5425ca998761663d924e4f44"
+        },
+        "reference": {
+          "speaker_cosine": 0.8120072484016418,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 47,
+          "avg_logprob": -0.7788482904434204,
+          "audio_sha256": "457773eea895732ea46df7b937f0f62bfe6d1f8cc9461aa692d69c5c06a8de8d"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7416861057281494,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 47,
+          "avg_logprob": -0.8074825406074524,
+          "audio_sha256": "f3dab6a2b9e8d89270eedcf79623222b18f21bec333b3b01e7a25e75b540b15d"
+        },
+        "final": {
+          "speaker_cosine": 0.783760666847229,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 1,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 47,
+          "avg_logprob": -0.06692316383123398,
+          "audio_sha256": "314cf959d9e050babc5a242773dd3f6cb0b971492dc9fd590c835a876fce88be"
+        },
+        "fusion": {
+          "speaker_cosine": 0.7840050458908081,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 47,
+          "avg_logprob": -0.7816386222839355,
+          "audio_sha256": "a0b07cd2bd6694227f4c2c0e5f1c5e2d6056a7b97b691145c38d8f7cd25068d4"
+        }
+      }
+    },
+    {
+      "key": "f04e222533b213bd895093776f37bed3da8759c24658636deeb5cc6078ec4fe0",
+      "source": "2025年04月10日15点场",
+      "tracks": {
+        "original": {
+          "speaker_cosine": 0.8514031171798706,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.02335563860833645,
+          "audio_sha256": "5399e3425e9892d6bab06f89babcef93803db8bb260fe1cf4fd4fffa78868054"
+        },
+        "reference": {
+          "speaker_cosine": 0.8419290781021118,
+          "edit_counts": {
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 0
+          },
+          "characters": 38,
+          "avg_logprob": -0.036900486797094345,
+          "audio_sha256": "9c13cabf640c8a263aa1be181aa7d499a3adf351b2d90afd5693895ce8038030"
+        },
+        "baseline": {
+          "speaker_cosine": 0.7717592716217041,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 38,
+          "avg_logprob": -0.03304215893149376,
+          "audio_sha256": "28cca1a67a4fdfa2b10147686bcfaea0d8a11c8d0b7bda4669356264dd44fab6"
+        },
+        "final": {
+          "speaker_cosine": 0.8243969678878784,
+          "edit_counts": {
+            "substitutions": 2,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 2
+          },
+          "characters": 38,
+          "avg_logprob": -0.0531446598470211,
+          "audio_sha256": "4aa764fe3f2f59d5f55fab0116b25cbf5f9c42865700e0a0b834d895a0a180d4"
+        },
+        "fusion": {
+          "speaker_cosine": 0.8193626403808594,
+          "edit_counts": {
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0,
+            "edit_distance": 1
+          },
+          "characters": 38,
+          "avg_logprob": -0.029563892632722855,
+          "audio_sha256": "dd9ebc3ec091286735d9d182dd92f5107aca031ce89b8d1b51f724499f2cdb0a"
+        }
+      }
+    }
+  ],
+  "elapsed_s": 141.23591680871323
+}
