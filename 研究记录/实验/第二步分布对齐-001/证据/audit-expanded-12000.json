@@ -1,0 +1,126 @@
+{
+  "verified": true,
+  "score_dir": "/data/wsl/语音信息合成/实验/第二步大数据探索-T28-001/scores/expanded-12000-v3",
+  "identities": {
+    "checkpoint_sha256": "356ad21261ae716548de19b2fa17ec83a2cd9df18007aac29e8664f2eb1d9b85",
+    "data_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+    "evaluator_sha256": "ad0912db3b08c58f8f98f810a8f0363626d62030ebced98630b6c8dfc9747424"
+  },
+  "question_sha256": "2d77d4a04e6ed0919f086f84579479bdc31bc8d9ccf076a3ce1d5de860234344",
+  "recomputed": {
+    "short": {
+      "n": 24,
+      "edits": 5,
+      "chars": 359
+    },
+    "long": {
+      "n": 8,
+      "edits": 97,
+      "chars": 582
+    },
+    "dev9": {
+      "n": 9,
+      "edits": 9,
+      "chars": 148
+    },
+    "original_swap": {
+      "n": 8,
+      "edits": 10,
+      "chars": 130
+    },
+    "swap_pairs": {
+      "dev-swap-01": false,
+      "dev-swap-02": true,
+      "dev-swap-03": true,
+      "dev-swap-04": true,
+      "dev-swap-05": true,
+      "dev-swap-06": true,
+      "dev-swap-07": true,
+      "dev-swap-08": true,
+      "dev-swap-09": true,
+      "dev-swap-10": true,
+      "dev-swap-11": true,
+      "dev-swap-12": true
+    },
+    "original_swap_pairs": {
+      "0001": true,
+      "0003": true,
+      "0004": true,
+      "0009": true
+    }
+  },
+  "long_sensitivity": {
+    "edits": 99,
+    "official_edits": 97,
+    "rows": [
+      {
+        "id": "dev-long-01",
+        "official": 0,
+        "segment": 0,
+        "diff": 0,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-02",
+        "official": 0,
+        "segment": 0,
+        "diff": 0,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-03",
+        "official": 2,
+        "segment": 2,
+        "diff": 0,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-04",
+        "official": 5,
+        "segment": 3,
+        "diff": 2,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-05",
+        "official": 0,
+        "segment": 0,
+        "diff": 0,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-06",
+        "official": 2,
+        "segment": 5,
+        "diff": -3,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-07",
+        "official": 2,
+        "segment": 3,
+        "diff": -1,
+        "rejected": null
+      },
+      {
+        "id": "dev-long-08",
+        "official": 86,
+        "segment": 86,
+        "diff": 0,
+        "rejected": "unsupported_text"
+      }
+    ]
+  },
+  "checks": {
+    "short": true,
+    "long": true,
+    "dev9": true,
+    "original_swap": true,
+    "swap_pairs": true,
+    "original_swap_pairs": true,
+    "per_row_official": true,
+    "per_row_segment": true
+  },
+  "rows": 73,
+  "scope": "independent DP over saved private transcripts; official whole-file metric plus segment-level sensitivity; no ASR or model inference"
+}

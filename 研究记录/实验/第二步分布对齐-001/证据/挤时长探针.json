@@ -1,0 +1,44 @@
+[
+  {
+    "name": "long-ji3x1.0",
+    "seconds": 6.635,
+    "ji3_tokens": [
+      7
+    ]
+  },
+  {
+    "name": "long-ji3x1.5",
+    "seconds": 6.699,
+    "ji3_tokens": [
+      10
+    ]
+  },
+  {
+    "name": "long-ji3x2.0",
+    "seconds": 6.784,
+    "ji3_tokens": [
+      14
+    ]
+  },
+  {
+    "name": "word-ji3x1.0",
+    "seconds": 0.64,
+    "ji3_tokens": [
+      12
+    ]
+  },
+  {
+    "name": "word-ji3x1.5",
+    "seconds": 0.757,
+    "ji3_tokens": [
+      18
+    ]
+  },
+  {
+    "name": "word-ji3x2.0",
+    "seconds": 0.875,
+    "ji3_tokens": [
+      24
+    ]
+  }
+]

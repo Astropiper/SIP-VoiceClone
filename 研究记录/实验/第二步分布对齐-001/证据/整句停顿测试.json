@@ -1,0 +1,92 @@
+{
+  "text": "但是我梦到食堂人特别多,特别拥挤,那种感觉特别真实,特真实,啊,好明显的焦虑是吗?",
+  "cuts": [
+    11,
+    15,
+    23,
+    26,
+    27
+  ],
+  "results": [
+    {
+      "speed": 1.0,
+      "gap": 0.3,
+      "seconds": 8.102666666666666,
+      "pause_count": 5,
+      "pause_ratio": 0.20251572327044026,
+      "speech_span_s": 7.949999999999999
+    },
+    {
+      "speed": 1.0,
+      "gap": 0.45,
+      "seconds": 8.852666666666666,
+      "pause_count": 5,
+      "pause_ratio": 0.271264367816092,
+      "speech_span_s": 8.7
+    },
+    {
+      "speed": 1.2,
+      "gap": 0.3,
+      "seconds": 9.404,
+      "pause_count": 5,
+      "pause_ratio": 0.1827027027027027,
+      "speech_span_s": 9.25
+    },
+    {
+      "speed": 1.2,
+      "gap": 0.45,
+      "seconds": 10.154,
+      "pause_count": 5,
+      "pause_ratio": 0.24300000000000002,
+      "speech_span_s": 10.0
+    },
+    {
+      "speed": 1.3,
+      "gap": 0.3,
+      "seconds": 10.044,
+      "pause_count": 5,
+      "pause_ratio": 0.1789686552072801,
+      "speech_span_s": 9.89
+    },
+    {
+      "speed": 1.3,
+      "gap": 0.45,
+      "seconds": 10.794,
+      "pause_count": 5,
+      "pause_ratio": 0.23684210526315788,
+      "speech_span_s": 10.64
+    },
+    {
+      "speed": 1.35,
+      "gap": 0.3,
+      "seconds": 10.438666666666666,
+      "pause_count": 6,
+      "pause_ratio": 0.19922254616132168,
+      "speech_span_s": 10.29
+    },
+    {
+      "speed": 1.35,
+      "gap": 0.45,
+      "seconds": 11.188666666666666,
+      "pause_count": 6,
+      "pause_ratio": 0.2536231884057971,
+      "speech_span_s": 11.04
+    },
+    {
+      "speed": 1.4,
+      "gap": 0.3,
+      "seconds": 10.716,
+      "pause_count": 6,
+      "pause_ratio": 0.19318181818181818,
+      "speech_span_s": 10.56
+    },
+    {
+      "speed": 1.4,
+      "gap": 0.45,
+      "seconds": 11.466,
+      "pause_count": 6,
+      "pause_ratio": 0.246684350132626,
+      "speech_span_s": 11.31
+    }
+  ]
+}

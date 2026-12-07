@@ -1,0 +1,61 @@
+{
+  "text": "但是我梦到食堂人特别多,特别拥挤,那种感觉特别真实,特真实,啊,好明显的焦虑是吗?",
+  "clauses": [
+    "但是我梦到食堂人特别多,",
+    "特别拥挤,",
+    "那种感觉特别真实,",
+    "特真实,",
+    "啊,",
+    "好明显的焦虑是吗?"
+  ],
+  "results": [
+    {
+      "speed": 1.0,
+      "gap": 0.3,
+      "seconds": 8.881333333333334,
+      "pause_count": 5,
+      "pause_ratio": 0.27095292766934553,
+      "speech_span_s": 8.71
+    },
+    {
+      "speed": 1.0,
+      "gap": 0.45,
+      "seconds": 9.631333333333334,
+      "pause_count": 5,
+      "pause_ratio": 0.328752642706131,
+      "speech_span_s": 9.46
+    },
+    {
+      "speed": 1.2,
+      "gap": 0.3,
+      "seconds": 10.353333333333333,
+      "pause_count": 6,
+      "pause_ratio": 0.2512266928361139,
+      "speech_span_s": 10.19
+    },
+    {
+      "speed": 1.2,
+      "gap": 0.45,
+      "seconds": 11.103333333333333,
+      "pause_count": 6,
+      "pause_ratio": 0.3016453382084095,
+      "speech_span_s": 10.94
+    },
+    {
+      "speed": 1.3,
+      "gap": 0.3,
+      "seconds": 11.046666666666667,
+      "pause_count": 7,
+      "pause_ratio": 0.2628676470588235,
+      "speech_span_s": 10.88
+    },
+    {
+      "speed": 1.3,
+      "gap": 0.45,
+      "seconds": 11.796666666666667,
+      "pause_count": 7,
+      "pause_ratio": 0.3104041272570937,
+      "speech_span_s": 11.63
+    }
+  ]
+}

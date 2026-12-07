@@ -1,0 +1,220 @@
+{
+  "rows": [
+    {
+      "pair": "exp12-wide",
+      "case": "cac23e0bc0f39c87",
+      "edits": 2,
+      "chars": 16
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "ac027f5198b56c5f",
+      "edits": 1,
+      "chars": 35
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "a5fc851081f4003b",
+      "edits": 2,
+      "chars": 30
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "1972a9e69a1a7da4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "f78116cfb5026861",
+      "edits": 0,
+      "chars": 16
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "211bd3e4713d5ee4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "7769ff36c4b05fbc",
+      "edits": 1,
+      "chars": 12
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "888ab8ee4bc717f1",
+      "edits": 1,
+      "chars": 12
+    },
+    {
+      "pair": "exp12-wide",
+      "case": "955683476619be66",
+      "edits": 2,
+      "chars": 11
+    },
+    {
+      "pair": "exp12-final",
+      "case": "cac23e0bc0f39c87",
+      "edits": 0,
+      "chars": 16
+    },
+    {
+      "pair": "exp12-final",
+      "case": "ac027f5198b56c5f",
+      "edits": 1,
+      "chars": 35
+    },
+    {
+      "pair": "exp12-final",
+      "case": "a5fc851081f4003b",
+      "edits": 2,
+      "chars": 30
+    },
+    {
+      "pair": "exp12-final",
+      "case": "1972a9e69a1a7da4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp12-final",
+      "case": "f78116cfb5026861",
+      "edits": 0,
+      "chars": 16
+    },
+    {
+      "pair": "exp12-final",
+      "case": "211bd3e4713d5ee4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp12-final",
+      "case": "7769ff36c4b05fbc",
+      "edits": 1,
+      "chars": 12
+    },
+    {
+      "pair": "exp12-final",
+      "case": "888ab8ee4bc717f1",
+      "edits": 1,
+      "chars": 12
+    },
+    {
+      "pair": "exp12-final",
+      "case": "955683476619be66",
+      "edits": 2,
+      "chars": 11
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "cac23e0bc0f39c87",
+      "edits": 2,
+      "chars": 16
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "ac027f5198b56c5f",
+      "edits": 1,
+      "chars": 35
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "a5fc851081f4003b",
+      "edits": 2,
+      "chars": 30
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "1972a9e69a1a7da4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "f78116cfb5026861",
+      "edits": 0,
+      "chars": 16
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "211bd3e4713d5ee4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "7769ff36c4b05fbc",
+      "edits": 0,
+      "chars": 12
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "888ab8ee4bc717f1",
+      "edits": 1,
+      "chars": 12
+    },
+    {
+      "pair": "exp6-wide",
+      "case": "955683476619be66",
+      "edits": 2,
+      "chars": 11
+    },
+    {
+      "pair": "exp6-final",
+      "case": "cac23e0bc0f39c87",
+      "edits": 2,
+      "chars": 16
+    },
+    {
+      "pair": "exp6-final",
+      "case": "ac027f5198b56c5f",
+      "edits": 1,
+      "chars": 35
+    },
+    {
+      "pair": "exp6-final",
+      "case": "a5fc851081f4003b",
+      "edits": 2,
+      "chars": 30
+    },
+    {
+      "pair": "exp6-final",
+      "case": "1972a9e69a1a7da4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp6-final",
+      "case": "f78116cfb5026861",
+      "edits": 0,
+      "chars": 16
+    },
+    {
+      "pair": "exp6-final",
+      "case": "211bd3e4713d5ee4",
+      "edits": 0,
+      "chars": 8
+    },
+    {
+      "pair": "exp6-final",
+      "case": "7769ff36c4b05fbc",
+      "edits": 0,
+      "chars": 12
+    },
+    {
+      "pair": "exp6-final",
+      "case": "888ab8ee4bc717f1",
+      "edits": 1,
+      "chars": 12
+    },
+    {
+      "pair": "exp6-final",
+      "case": "955683476619be66",
+      "edits": 0,
+      "chars": 11
+    }
+  ]
+}

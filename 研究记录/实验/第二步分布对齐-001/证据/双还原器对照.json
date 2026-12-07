@@ -1,0 +1,2928 @@
+{
+  "status": "completed",
+  "cases": 9,
+  "models": [
+    "d",
+    "c3",
+    "c7",
+    "exp6",
+    "exp12"
+  ],
+  "decoders": [
+    "wide",
+    "base128",
+    "final"
+  ],
+  "summary": {
+    "d/wide": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7859304438702723,
+      "band_2_4k_delta_db_median": -1.2644502995658615,
+      "pause_delta_db_median": 22.3639643676579,
+      "speaker_template_median": 0.7214717864990234,
+      "speaker_minus_real_median": -0.01807403564453125,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "d/base128": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7681488070356653,
+      "band_2_4k_delta_db_median": -1.2235204745147765,
+      "pause_delta_db_median": 22.018020123243332,
+      "speaker_template_median": 0.6798229813575745,
+      "speaker_minus_real_median": -0.045343101024627686,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    "d/final": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.8100161264438763,
+      "band_2_4k_delta_db_median": -0.9741903184513551,
+      "pause_delta_db_median": 21.836290806531906,
+      "speaker_template_median": 0.7525455355644226,
+      "speaker_minus_real_median": -0.013026714324951172,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    "c3/wide": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7849602170203249,
+      "band_2_4k_delta_db_median": -1.4537259985459572,
+      "pause_delta_db_median": 25.7134872674942,
+      "speaker_template_median": 0.7533916234970093,
+      "speaker_minus_real_median": -0.004379630088806152,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "c3/base128": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7658618664811536,
+      "band_2_4k_delta_db_median": -1.3258255720282435,
+      "pause_delta_db_median": 24.898820638656616,
+      "speaker_template_median": 0.7180707454681396,
+      "speaker_minus_real_median": -0.03330790996551514,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    "c3/final": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.8143537406377855,
+      "band_2_4k_delta_db_median": -1.2577040019893195,
+      "pause_delta_db_median": 25.37007373571396,
+      "speaker_template_median": 0.7665431499481201,
+      "speaker_minus_real_median": 0.010859131813049316,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    "c7/wide": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7811777820162912,
+      "band_2_4k_delta_db_median": -0.44972637404797444,
+      "pause_delta_db_median": 25.228994011878967,
+      "speaker_template_median": 0.7353471517562866,
+      "speaker_minus_real_median": -0.03441190719604492,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "c7/base128": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7640483686405666,
+      "band_2_4k_delta_db_median": -0.7038282910184455,
+      "pause_delta_db_median": 25.2316173017025,
+      "speaker_template_median": 0.7218332886695862,
+      "speaker_minus_real_median": -0.07375961542129517,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    "c7/final": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7994656971010502,
+      "band_2_4k_delta_db_median": -0.6913184492316137,
+      "pause_delta_db_median": 25.606922268867493,
+      "speaker_template_median": 0.754623293876648,
+      "speaker_minus_real_median": -0.01846092939376831,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    "exp6/wide": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7846850191261967,
+      "band_2_4k_delta_db_median": -1.3693841234768434,
+      "pause_delta_db_median": 26.714736461639404,
+      "speaker_template_median": 0.7001500129699707,
+      "speaker_minus_real_median": -0.035484910011291504,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "exp6/base128": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7673319464523359,
+      "band_2_4k_delta_db_median": -1.5445229013576554,
+      "pause_delta_db_median": 26.56804609298706,
+      "speaker_template_median": 0.6898173093795776,
+      "speaker_minus_real_median": -0.04768037796020508,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    "exp6/final": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.797803634983931,
+      "band_2_4k_delta_db_median": -1.6562131231167465,
+      "pause_delta_db_median": 26.900578141212463,
+      "speaker_template_median": 0.7303218245506287,
+      "speaker_minus_real_median": -0.041961669921875,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    "exp12/wide": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7929887330988806,
+      "band_2_4k_delta_db_median": -1.7972405557618363,
+      "pause_delta_db_median": 26.257419019937515,
+      "speaker_template_median": 0.7131945490837097,
+      "speaker_minus_real_median": -0.03921782970428467,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "exp12/base128": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.7716709254627098,
+      "band_2_4k_delta_db_median": -1.774271751701313,
+      "pause_delta_db_median": 26.791093230247498,
+      "speaker_template_median": 0.7053779363632202,
+      "speaker_minus_real_median": -0.0651559829711914,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    "exp12/final": {
+      "cases": 9,
+      "rejected": 0,
+      "variation_ratio_median": 0.8133493494545454,
+      "band_2_4k_delta_db_median": -1.7200155181287484,
+      "pause_delta_db_median": 26.40580254793167,
+      "speaker_template_median": 0.7365351915359497,
+      "speaker_minus_real_median": -0.026547551155090332,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    }
+  },
+  "rows": [
+    {
+      "variation_ratio": 0.7256463546188067,
+      "band_2_4k_delta_db": -1.2644502995658615,
+      "seconds": 2.816,
+      "pause_delta_db": 32.22204661369324,
+      "case": "cac23e0bc0f39c87",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 3.999,
+      "frames": 141,
+      "speaker_template": 0.7214717864990234,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.08067870140075684,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7062023038554952,
+      "band_2_4k_delta_db": -0.7988413892371304,
+      "seconds": 2.816,
+      "pause_delta_db": 32.59168040752411,
+      "case": "cac23e0bc0f39c87",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 3.999,
+      "frames": 141,
+      "speaker_template": 0.6950254440307617,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.10712504386901855,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7408101700847682,
+      "band_2_4k_delta_db": -0.8290845273725088,
+      "seconds": 2.816,
+      "pause_delta_db": 32.427265763282776,
+      "case": "cac23e0bc0f39c87",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 3.999,
+      "frames": 141,
+      "speaker_template": 0.7269600629806519,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.07519042491912842,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7137478785150595,
+      "band_2_4k_delta_db": -1.4537259985459572,
+      "seconds": 2.7413333333333334,
+      "pause_delta_db": 34.82378572225571,
+      "case": "cac23e0bc0f39c87",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 3.999,
+      "frames": 137,
+      "speaker_template": 0.7597287893295288,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.042421698570251465,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.6948938796035194,
+      "band_2_4k_delta_db": -1.3258255720282435,
+      "seconds": 2.7413333333333334,
+      "pause_delta_db": 35.5382125377655,
+      "case": "cac23e0bc0f39c87",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 3.999,
+      "frames": 137,
+      "speaker_template": 0.7331874370574951,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.06896305084228516,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7285010256299623,
+      "band_2_4k_delta_db": -1.437206721154623,
+      "seconds": 2.7413333333333334,
+      "pause_delta_db": 35.0267613530159,
+      "case": "cac23e0bc0f39c87",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 3.999,
+      "frames": 137,
+      "speaker_template": 0.7833263874053955,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.018824100494384766,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.6872013029525068,
+      "band_2_4k_delta_db": 0.5777514453437476,
+      "seconds": 2.6986666666666665,
+      "pause_delta_db": 34.376457780599594,
+      "case": "cac23e0bc0f39c87",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 3.999,
+      "frames": 135,
+      "speaker_template": 0.7362828254699707,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.06586766242980957,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.6797442463169068,
+      "band_2_4k_delta_db": 0.6697811755080396,
+      "seconds": 2.6986666666666665,
+      "pause_delta_db": 33.781291127204895,
+      "case": "cac23e0bc0f39c87",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 3.999,
+      "frames": 135,
+      "speaker_template": 0.7218332886695862,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.08031719923019409,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7051037840631819,
+      "band_2_4k_delta_db": 0.6320826459227069,
+      "seconds": 2.6986666666666665,
+      "pause_delta_db": 34.69716814160347,
+      "case": "cac23e0bc0f39c87",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 3.999,
+      "frames": 135,
+      "speaker_template": 0.754623293876648,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.047527194023132324,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7059777138712912,
+      "band_2_4k_delta_db": -1.7431484500105672,
+      "seconds": 2.8586666666666667,
+      "pause_delta_db": 32.552176117897034,
+      "case": "cac23e0bc0f39c87",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 3.999,
+      "frames": 143,
+      "speaker_template": 0.7331450581550598,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.06900542974472046,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.6846370939008086,
+      "band_2_4k_delta_db": -1.6270742908117404,
+      "seconds": 2.8586666666666667,
+      "pause_delta_db": 32.49861240386963,
+      "case": "cac23e0bc0f39c87",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 3.999,
+      "frames": 143,
+      "speaker_template": 0.7220333814620972,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.0801171064376831,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7360517045166612,
+      "band_2_4k_delta_db": -1.8119697117710873,
+      "seconds": 2.8586666666666667,
+      "pause_delta_db": 32.793057918548584,
+      "case": "cac23e0bc0f39c87",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 3.999,
+      "frames": 143,
+      "speaker_template": 0.7395190000534058,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.06263148784637451,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7106579366618989,
+      "band_2_4k_delta_db": -1.74713877245826,
+      "seconds": 2.816,
+      "pause_delta_db": 32.62157213687897,
+      "case": "cac23e0bc0f39c87",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 3.999,
+      "frames": 141,
+      "speaker_template": 0.72865891456604,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.07349157333374023,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.6929963400498127,
+      "band_2_4k_delta_db": -1.6729834958716379,
+      "seconds": 2.816,
+      "pause_delta_db": 32.36164927482605,
+      "case": "cac23e0bc0f39c87",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 3.999,
+      "frames": 141,
+      "speaker_template": 0.7166860103607178,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.0854644775390625,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.735076050818706,
+      "band_2_4k_delta_db": -1.7200155181287484,
+      "seconds": 2.816,
+      "pause_delta_db": 32.54603469371796,
+      "case": "cac23e0bc0f39c87",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 3.999,
+      "frames": 141,
+      "speaker_template": 0.740694522857666,
+      "speaker_real_template": 0.8021504878997803,
+      "speaker_minus_real": -0.06145596504211426,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7859304438702723,
+      "band_2_4k_delta_db": -1.8697332695402156,
+      "seconds": 6.357333333333333,
+      "pause_delta_db": 35.94216728210449,
+      "case": "ac027f5198b56c5f",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 11.186,
+      "frames": 318,
+      "speaker_template": 0.7420895099639893,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.10373842716217041,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7681488070356653,
+      "band_2_4k_delta_db": -1.8365993576532467,
+      "seconds": 6.357333333333333,
+      "pause_delta_db": 35.107096433639526,
+      "case": "ac027f5198b56c5f",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 11.186,
+      "frames": 318,
+      "speaker_template": 0.7016040086746216,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.14422392845153809,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.804314661610862,
+      "band_2_4k_delta_db": -2.348240501970257,
+      "seconds": 6.357333333333333,
+      "pause_delta_db": 37.61855602264404,
+      "case": "ac027f5198b56c5f",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 11.186,
+      "frames": 318,
+      "speaker_template": 0.7544236183166504,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.09140431880950928,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7641936022575331,
+      "band_2_4k_delta_db": -2.3350771668096675,
+      "seconds": 6.602666666666667,
+      "pause_delta_db": 37.035319328308105,
+      "case": "ac027f5198b56c5f",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 11.186,
+      "frames": 330,
+      "speaker_template": 0.7459481954574585,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.09987974166870117,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7549787534168096,
+      "band_2_4k_delta_db": -2.073720737356766,
+      "seconds": 6.602666666666667,
+      "pause_delta_db": 37.32167100906372,
+      "case": "ac027f5198b56c5f",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 11.186,
+      "frames": 330,
+      "speaker_template": 0.7056077718734741,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.14022016525268555,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7826853261455737,
+      "band_2_4k_delta_db": -2.4305485101379083,
+      "seconds": 6.602666666666667,
+      "pause_delta_db": 37.326326847076416,
+      "case": "ac027f5198b56c5f",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 11.186,
+      "frames": 330,
+      "speaker_template": 0.7640172839164734,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.08181065320968628,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.780766311548143,
+      "band_2_4k_delta_db": -1.0401114842103625,
+      "seconds": 6.762666666666667,
+      "pause_delta_db": 36.703821659088135,
+      "case": "ac027f5198b56c5f",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 11.186,
+      "frames": 338,
+      "speaker_template": 0.7186330556869507,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.12719488143920898,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7655575392025525,
+      "band_2_4k_delta_db": -1.058444645603893,
+      "seconds": 6.762666666666667,
+      "pause_delta_db": 36.99470281600952,
+      "case": "ac027f5198b56c5f",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 11.186,
+      "frames": 338,
+      "speaker_template": 0.7022663354873657,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.14356160163879395,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7931442400688591,
+      "band_2_4k_delta_db": -1.1014579605388928,
+      "seconds": 6.762666666666667,
+      "pause_delta_db": 35.616361141204834,
+      "case": "ac027f5198b56c5f",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 11.186,
+      "frames": 338,
+      "speaker_template": 0.7473782300949097,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.09844970703125,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.770698846895684,
+      "band_2_4k_delta_db": -2.0920168451915973,
+      "seconds": 6.784,
+      "pause_delta_db": 36.07270669937134,
+      "case": "ac027f5198b56c5f",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 11.186,
+      "frames": 339,
+      "speaker_template": 0.739530622959137,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.1062973141670227,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.753925041281412,
+      "band_2_4k_delta_db": -2.152651755597255,
+      "seconds": 6.784,
+      "pause_delta_db": 36.83336353302002,
+      "case": "ac027f5198b56c5f",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 11.186,
+      "frames": 339,
+      "speaker_template": 0.7099484205245972,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.1358795166015625,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7799904717413124,
+      "band_2_4k_delta_db": -2.0412476222699425,
+      "seconds": 6.784,
+      "pause_delta_db": 35.848249673843384,
+      "case": "ac027f5198b56c5f",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 11.186,
+      "frames": 339,
+      "speaker_template": 0.7525311708450317,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.09329676628112793,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7740403699191426,
+      "band_2_4k_delta_db": -3.0950721703171817,
+      "seconds": 6.602666666666667,
+      "pause_delta_db": 35.260626792907715,
+      "case": "ac027f5198b56c5f",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 11.186,
+      "frames": 330,
+      "speaker_template": 0.7509021759033203,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.09492576122283936,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7694382830655204,
+      "band_2_4k_delta_db": -3.2366748966745025,
+      "seconds": 6.602666666666667,
+      "pause_delta_db": 35.936625957489014,
+      "case": "ac027f5198b56c5f",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 11.186,
+      "frames": 330,
+      "speaker_template": 0.7234659194946289,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.12236201763153076,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7899120234028375,
+      "band_2_4k_delta_db": -2.925906871062774,
+      "seconds": 6.602666666666667,
+      "pause_delta_db": 35.55357789993286,
+      "case": "ac027f5198b56c5f",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 11.186,
+      "frames": 330,
+      "speaker_template": 0.7535111904144287,
+      "speaker_real_template": 0.8458279371261597,
+      "speaker_minus_real": -0.09231674671173096,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8121490723998471,
+      "band_2_4k_delta_db": -0.8336947556111274,
+      "seconds": 5.322666666666667,
+      "pause_delta_db": 32.016613245010376,
+      "case": "a5fc851081f4003b",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 5.328,
+      "frames": 266,
+      "speaker_template": 0.7454870343208313,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.06428200006484985,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7935839117604914,
+      "band_2_4k_delta_db": -0.8061593545198924,
+      "seconds": 5.322666666666667,
+      "pause_delta_db": 31.507335424423218,
+      "case": "a5fc851081f4003b",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 5.328,
+      "frames": 266,
+      "speaker_template": 0.7075448632240295,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.10222417116165161,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8198656184793607,
+      "band_2_4k_delta_db": -0.7756801999383243,
+      "seconds": 5.322666666666667,
+      "pause_delta_db": 31.446316719055176,
+      "case": "a5fc851081f4003b",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 5.328,
+      "frames": 266,
+      "speaker_template": 0.7722190618515015,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.03754997253417969,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8180058791707664,
+      "band_2_4k_delta_db": -0.8096070283360263,
+      "seconds": 5.237333333333333,
+      "pause_delta_db": 30.949415624141693,
+      "case": "a5fc851081f4003b",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 5.328,
+      "frames": 262,
+      "speaker_template": 0.805389404296875,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.004379630088806152,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.804379142268033,
+      "band_2_4k_delta_db": -0.8355787532539445,
+      "seconds": 5.237333333333333,
+      "pause_delta_db": 31.415934681892395,
+      "case": "a5fc851081f4003b",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 5.328,
+      "frames": 262,
+      "speaker_template": 0.7720955014228821,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.03767353296279907,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8369336317166238,
+      "band_2_4k_delta_db": -0.6692585612277449,
+      "seconds": 5.237333333333333,
+      "pause_delta_db": 30.407500818371773,
+      "case": "a5fc851081f4003b",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 5.328,
+      "frames": 262,
+      "speaker_template": 0.8206281661987305,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": 0.010859131813049316,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8184909017511426,
+      "band_2_4k_delta_db": 0.22210132784046466,
+      "seconds": 5.322666666666667,
+      "pause_delta_db": 27.9220449924469,
+      "case": "a5fc851081f4003b",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 5.328,
+      "frames": 266,
+      "speaker_template": 0.7753571271896362,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.03441190719604492,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7964028297824256,
+      "band_2_4k_delta_db": 0.3515473042894219,
+      "seconds": 5.322666666666667,
+      "pause_delta_db": 29.186092615127563,
+      "case": "a5fc851081f4003b",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 5.328,
+      "frames": 266,
+      "speaker_template": 0.7321262955665588,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.07764273881912231,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8387800189456653,
+      "band_2_4k_delta_db": 0.3534508144445915,
+      "seconds": 5.322666666666667,
+      "pause_delta_db": 28.18744468688965,
+      "case": "a5fc851081f4003b",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 5.328,
+      "frames": 266,
+      "speaker_template": 0.7913081049919128,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.01846092939376831,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.808855165657407,
+      "band_2_4k_delta_db": -0.8793959585406723,
+      "seconds": 5.328,
+      "pause_delta_db": 25.27877426147461,
+      "case": "a5fc851081f4003b",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 5.328,
+      "frames": 274,
+      "speaker_template": 0.7356030941009521,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.074165940284729,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7983940732234491,
+      "band_2_4k_delta_db": -0.9104795323311378,
+      "seconds": 5.328,
+      "pause_delta_db": 25.897838592529297,
+      "case": "a5fc851081f4003b",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 5.328,
+      "frames": 274,
+      "speaker_template": 0.7150537371635437,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.09471529722213745,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8249864868497171,
+      "band_2_4k_delta_db": -0.6309140829393894,
+      "seconds": 5.328,
+      "pause_delta_db": 25.239718914031982,
+      "case": "a5fc851081f4003b",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 5.328,
+      "frames": 274,
+      "speaker_template": 0.7544312477111816,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.05533778667449951,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8301577926188344,
+      "band_2_4k_delta_db": -1.5528117282447313,
+      "seconds": 5.328,
+      "pause_delta_db": 23.406259536743164,
+      "case": "a5fc851081f4003b",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 5.328,
+      "frames": 275,
+      "speaker_template": 0.7463542819023132,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.06341475248336792,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8059306110462665,
+      "band_2_4k_delta_db": -1.5155217632656883,
+      "seconds": 5.328,
+      "pause_delta_db": 24.646419048309326,
+      "case": "a5fc851081f4003b",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 5.328,
+      "frames": 275,
+      "speaker_template": 0.7174776196479797,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.09229141473770142,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8483525986444307,
+      "band_2_4k_delta_db": -1.2086129211689314,
+      "seconds": 5.328,
+      "pause_delta_db": 24.036749839782715,
+      "case": "a5fc851081f4003b",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 5.328,
+      "frames": 275,
+      "speaker_template": 0.7620909214019775,
+      "speaker_real_template": 0.8097690343856812,
+      "speaker_minus_real": -0.04767811298370361,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8207651558058384,
+      "band_2_4k_delta_db": -1.097415960964622,
+      "seconds": 1.4613333333333334,
+      "case": "1972a9e69a1a7da4",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 1.473,
+      "frames": 73,
+      "speaker_template": 0.6113516092300415,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.0057572126388549805,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8094918902274199,
+      "band_2_4k_delta_db": -1.2235204745147765,
+      "seconds": 1.4613333333333334,
+      "case": "1972a9e69a1a7da4",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 1.473,
+      "frames": 73,
+      "speaker_template": 0.602139949798584,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": -0.003454446792602539,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.834995165771079,
+      "band_2_4k_delta_db": -0.9741903184513551,
+      "seconds": 1.4613333333333334,
+      "case": "1972a9e69a1a7da4",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 1.473,
+      "frames": 73,
+      "speaker_template": 0.6113393306732178,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.00574493408203125,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8094692378235304,
+      "band_2_4k_delta_db": -1.6401913028115511,
+      "seconds": 1.4613333333333334,
+      "case": "1972a9e69a1a7da4",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 1.473,
+      "frames": 73,
+      "speaker_template": 0.6500229835510254,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.04442858695983887,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7902876788669243,
+      "band_2_4k_delta_db": -1.9930111832585005,
+      "seconds": 1.4613333333333334,
+      "case": "1972a9e69a1a7da4",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 1.473,
+      "frames": 73,
+      "speaker_template": 0.6838886141777039,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.07829421758651733,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8244994712117322,
+      "band_2_4k_delta_db": -2.0348075535935513,
+      "seconds": 1.4613333333333334,
+      "case": "1972a9e69a1a7da4",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 1.473,
+      "frames": 73,
+      "speaker_template": 0.6623225808143616,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.05672818422317505,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8374480455911729,
+      "band_2_4k_delta_db": -1.793710752207029,
+      "seconds": 1.473,
+      "case": "1972a9e69a1a7da4",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 1.473,
+      "frames": 74,
+      "speaker_template": 0.6504173278808594,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.04482293128967285,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.813379503051079,
+      "band_2_4k_delta_db": -2.082377126100687,
+      "seconds": 1.473,
+      "case": "1972a9e69a1a7da4",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 1.473,
+      "frames": 74,
+      "speaker_template": 0.6688015460968018,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.06320714950561523,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8542761166923445,
+      "band_2_4k_delta_db": -1.6412827489512263,
+      "seconds": 1.473,
+      "case": "1972a9e69a1a7da4",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 1.473,
+      "frames": 74,
+      "speaker_template": 0.6823815107345581,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.07678711414337158,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8096940053926046,
+      "band_2_4k_delta_db": -1.3339606176742735,
+      "seconds": 1.4186666666666667,
+      "case": "1972a9e69a1a7da4",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 1.473,
+      "frames": 71,
+      "speaker_template": 0.6473706364631653,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.04177623987197876,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7843854557272999,
+      "band_2_4k_delta_db": -1.3385832512268778,
+      "seconds": 1.4186666666666667,
+      "case": "1972a9e69a1a7da4",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 1.473,
+      "frames": 71,
+      "speaker_template": 0.6558971405029297,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.050302743911743164,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8324398050221591,
+      "band_2_4k_delta_db": -1.1228809958863553,
+      "seconds": 1.4186666666666667,
+      "case": "1972a9e69a1a7da4",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 1.473,
+      "frames": 71,
+      "speaker_template": 0.6600775718688965,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.05448317527770996,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.822376323174457,
+      "band_2_4k_delta_db": -1.7972405557618363,
+      "seconds": 1.44,
+      "case": "1972a9e69a1a7da4",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 1.473,
+      "frames": 72,
+      "speaker_template": 0.6737462878227234,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.06815189123153687,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8085840376020214,
+      "band_2_4k_delta_db": -1.774271751701313,
+      "seconds": 1.44,
+      "case": "1972a9e69a1a7da4",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 1.473,
+      "frames": 72,
+      "speaker_template": 0.6362193822860718,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.030624985694885254,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8421315815151297,
+      "band_2_4k_delta_db": -1.6012000939000046,
+      "seconds": 1.44,
+      "case": "1972a9e69a1a7da4",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 1.473,
+      "frames": 72,
+      "speaker_template": 0.6703169941902161,
+      "speaker_real_template": 0.6055943965911865,
+      "speaker_minus_real": 0.06472259759902954,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8482205454881317,
+      "band_2_4k_delta_db": -0.3109121548869416,
+      "seconds": 2.496,
+      "pause_delta_db": 12.539777755737305,
+      "case": "f78116cfb5026861",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 3.641,
+      "frames": 125,
+      "speaker_template": 0.7296698093414307,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.03736996650695801,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.823251502771719,
+      "band_2_4k_delta_db": -0.34336369180877596,
+      "seconds": 2.496,
+      "pause_delta_db": 11.486635208129883,
+      "case": "f78116cfb5026861",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 3.641,
+      "frames": 125,
+      "speaker_template": 0.6794524788856506,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": -0.012847363948822021,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8565854019959709,
+      "band_2_4k_delta_db": -0.11770117049209593,
+      "seconds": 2.496,
+      "pause_delta_db": 12.560628890991211,
+      "case": "f78116cfb5026861",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 3.641,
+      "frames": 125,
+      "speaker_template": 0.7649564743041992,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.07265663146972656,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.828538712082337,
+      "band_2_4k_delta_db": -0.41363809937868445,
+      "seconds": 2.72,
+      "pause_delta_db": 20.01844596862793,
+      "case": "f78116cfb5026861",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 3.641,
+      "frames": 136,
+      "speaker_template": 0.7533916234970093,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.06109178066253662,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.819864298516253,
+      "band_2_4k_delta_db": -0.8130115904039172,
+      "seconds": 2.72,
+      "pause_delta_db": 20.513639450073242,
+      "case": "f78116cfb5026861",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 3.641,
+      "frames": 136,
+      "speaker_template": 0.7180707454681396,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.025770902633666992,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8496774516429907,
+      "band_2_4k_delta_db": -0.17887267219245942,
+      "seconds": 2.72,
+      "pause_delta_db": 20.583531379699707,
+      "case": "f78116cfb5026861",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 3.641,
+      "frames": 136,
+      "speaker_template": 0.7732051014900208,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.0809052586555481,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.832054409338942,
+      "band_2_4k_delta_db": -0.4190816779513668,
+      "seconds": 2.6346666666666665,
+      "pause_delta_db": 19.38645839691162,
+      "case": "f78116cfb5026861",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 3.641,
+      "frames": 132,
+      "speaker_template": 0.7568033933639526,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.06450355052947998,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8159007690710025,
+      "band_2_4k_delta_db": -0.6592837002497616,
+      "seconds": 2.6346666666666665,
+      "pause_delta_db": 18.822397232055664,
+      "case": "f78116cfb5026861",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 3.641,
+      "frames": 132,
+      "speaker_template": 0.7334142923355103,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.0411144495010376,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8546337094320111,
+      "band_2_4k_delta_db": 0.15042511286585478,
+      "seconds": 2.6346666666666665,
+      "pause_delta_db": 19.900453567504883,
+      "case": "f78116cfb5026861",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 3.641,
+      "frames": 132,
+      "speaker_template": 0.7870452404022217,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.09474539756774902,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8220578936702745,
+      "band_2_4k_delta_db": 0.8064493519768827,
+      "seconds": 2.6346666666666665,
+      "pause_delta_db": 28.1506986618042,
+      "case": "f78116cfb5026861",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 3.641,
+      "frames": 132,
+      "speaker_template": 0.7001500129699707,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.007850170135498047,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8068747668461046,
+      "band_2_4k_delta_db": 0.346591928649871,
+      "seconds": 2.6346666666666665,
+      "pause_delta_db": 27.238253593444824,
+      "case": "f78116cfb5026861",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 3.641,
+      "frames": 132,
+      "speaker_template": 0.6898173093795776,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": -0.0024825334548950195,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8466228397824177,
+      "band_2_4k_delta_db": 0.7719022536870713,
+      "seconds": 2.6346666666666665,
+      "pause_delta_db": 28.757026195526123,
+      "case": "f78116cfb5026861",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 3.641,
+      "frames": 132,
+      "speaker_template": 0.7303218245506287,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.038021981716156006,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8361615783080589,
+      "band_2_4k_delta_db": 0.555479497301047,
+      "seconds": 2.5813333333333333,
+      "pause_delta_db": 31.37645947933197,
+      "case": "f78116cfb5026861",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 3.641,
+      "frames": 129,
+      "speaker_template": 0.7131945490837097,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.02089470624923706,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8068081852566146,
+      "band_2_4k_delta_db": 0.14923618698062124,
+      "seconds": 2.5813333333333333,
+      "pause_delta_db": 29.909785985946655,
+      "case": "f78116cfb5026861",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 3.641,
+      "frames": 129,
+      "speaker_template": 0.7053779363632202,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.013078093528747559,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8368799021484143,
+      "band_2_4k_delta_db": 1.0110501132048817,
+      "seconds": 2.5813333333333333,
+      "pause_delta_db": 31.2068954706192,
+      "case": "f78116cfb5026861",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 3.641,
+      "frames": 129,
+      "speaker_template": 0.7365351915359497,
+      "speaker_real_template": 0.6922998428344727,
+      "speaker_minus_real": 0.04423534870147705,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.786980975070745,
+      "band_2_4k_delta_db": -1.0885228167811558,
+      "seconds": 1.5146666666666666,
+      "case": "211bd3e4713d5ee4",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 1.625,
+      "frames": 76,
+      "speaker_template": 0.658045768737793,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.009995818138122559,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7559780366103771,
+      "band_2_4k_delta_db": -1.1648004321079388,
+      "seconds": 1.5146666666666666,
+      "case": "211bd3e4713d5ee4",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 1.625,
+      "frames": 76,
+      "speaker_template": 0.6333416104316711,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.034699976444244385,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8109817068311541,
+      "band_2_4k_delta_db": -0.6792818422110064,
+      "seconds": 1.5146666666666666,
+      "case": "211bd3e4713d5ee4",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 1.625,
+      "frames": 76,
+      "speaker_template": 0.6550148725509644,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.013026714324951172,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7849602170203249,
+      "band_2_4k_delta_db": 0.940486588158077,
+      "seconds": 1.625,
+      "pause_delta_db": 19.89509630203247,
+      "case": "211bd3e4713d5ee4",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 1.625,
+      "frames": 87,
+      "speaker_template": 0.7683862447738647,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.10034465789794922,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7658618664811536,
+      "band_2_4k_delta_db": 0.9382766167526345,
+      "seconds": 1.625,
+      "pause_delta_db": 18.640660285949707,
+      "case": "211bd3e4713d5ee4",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 1.625,
+      "frames": 87,
+      "speaker_template": 0.7298188209533691,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.06177723407745361,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8158313606597241,
+      "band_2_4k_delta_db": 1.235982377703906,
+      "seconds": 1.625,
+      "pause_delta_db": 17.54729175567627,
+      "case": "211bd3e4713d5ee4",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 1.625,
+      "frames": 87,
+      "speaker_template": 0.7665431499481201,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.09850156307220459,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7865877368105206,
+      "band_2_4k_delta_db": -0.21554126521413,
+      "seconds": 1.625,
+      "pause_delta_db": 11.980255126953125,
+      "case": "211bd3e4713d5ee4",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.7538085579872131,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.08576697111129761,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7613871366908609,
+      "band_2_4k_delta_db": 0.26037717111762054,
+      "seconds": 1.625,
+      "pause_delta_db": 11.995492935180664,
+      "case": "211bd3e4713d5ee4",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.7338665127754211,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.06582492589950562,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8142720938389094,
+      "band_2_4k_delta_db": 0.5244023690710817,
+      "seconds": 1.625,
+      "pause_delta_db": 9.812856674194336,
+      "case": "211bd3e4713d5ee4",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.7791030406951904,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.1110614538192749,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.811544326535229,
+      "band_2_4k_delta_db": -0.12083458040406836,
+      "seconds": 1.625,
+      "pause_delta_db": 6.400171279907227,
+      "case": "211bd3e4713d5ee4",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.6572102308273315,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.010831356048583984,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7903303148276742,
+      "band_2_4k_delta_db": 0.35571353243266485,
+      "seconds": 1.625,
+      "pause_delta_db": 5.9921875,
+      "case": "211bd3e4713d5ee4",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.6606272459030151,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.007414340972900391,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8412336446862562,
+      "band_2_4k_delta_db": 0.14999148953144537,
+      "seconds": 1.625,
+      "pause_delta_db": 8.654495239257812,
+      "case": "211bd3e4713d5ee4",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.6599838733673096,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.008057713508605957,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.8169673023056058,
+      "band_2_4k_delta_db": -0.35656878838880324,
+      "seconds": 1.625,
+      "pause_delta_db": 8.71168327331543,
+      "case": "211bd3e4713d5ee4",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.6546138525009155,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.013427734375,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.780866787387599,
+      "band_2_4k_delta_db": 0.04282156826800845,
+      "seconds": 1.625,
+      "pause_delta_db": 8.244108200073242,
+      "case": "211bd3e4713d5ee4",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.6464976668357849,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": -0.021543920040130615,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8510304178522756,
+      "band_2_4k_delta_db": -0.3584972505184278,
+      "seconds": 1.625,
+      "pause_delta_db": 9.590496063232422,
+      "case": "211bd3e4713d5ee4",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 1.625,
+      "frames": 85,
+      "speaker_template": 0.6710021495819092,
+      "speaker_real_template": 0.6680415868759155,
+      "speaker_minus_real": 0.0029605627059936523,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7418919360974325,
+      "band_2_4k_delta_db": -5.405500204875326,
+      "seconds": 2.058666666666667,
+      "pause_delta_db": 22.3639643676579,
+      "case": "7769ff36c4b05fbc",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 2.207,
+      "frames": 103,
+      "speaker_template": 0.7085049152374268,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.0489504337310791,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7310215202850275,
+      "band_2_4k_delta_db": -5.582256922338783,
+      "seconds": 2.058666666666667,
+      "pause_delta_db": 22.018020123243332,
+      "case": "7769ff36c4b05fbc",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 2.207,
+      "frames": 103,
+      "speaker_template": 0.6798229813575745,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.020268499851226807,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7567526501713686,
+      "band_2_4k_delta_db": -5.339195922085941,
+      "seconds": 2.058666666666667,
+      "pause_delta_db": 21.836290806531906,
+      "case": "7769ff36c4b05fbc",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 2.207,
+      "frames": 103,
+      "speaker_template": 0.7525455355644226,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.09299105405807495,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7037149761531066,
+      "band_2_4k_delta_db": -1.7752440597986585,
+      "seconds": 2.037333333333333,
+      "pause_delta_db": 23.943303108215332,
+      "case": "7769ff36c4b05fbc",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 2.207,
+      "frames": 102,
+      "speaker_template": 0.7149828672409058,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.055428385734558105,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.6874624161926447,
+      "band_2_4k_delta_db": -1.7062717502528941,
+      "seconds": 2.037333333333333,
+      "pause_delta_db": 24.132838249206543,
+      "case": "7769ff36c4b05fbc",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 2.207,
+      "frames": 102,
+      "speaker_template": 0.6858317255973816,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.026277244091033936,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7206284813072352,
+      "band_2_4k_delta_db": -1.2577040019893195,
+      "seconds": 2.037333333333333,
+      "pause_delta_db": 24.190189242362976,
+      "case": "7769ff36c4b05fbc",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 2.207,
+      "frames": 102,
+      "speaker_template": 0.7287909388542175,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.06923645734786987,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.6983785010034842,
+      "band_2_4k_delta_db": -1.74078367342931,
+      "seconds": 2.1013333333333333,
+      "pause_delta_db": 23.295921325683594,
+      "case": "7769ff36c4b05fbc",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 2.207,
+      "frames": 105,
+      "speaker_template": 0.7295228242874146,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.0699683427810669,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.6847123236441772,
+      "band_2_4k_delta_db": -1.9610600055739105,
+      "seconds": 2.1013333333333333,
+      "pause_delta_db": 23.046564042568207,
+      "case": "7769ff36c4b05fbc",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 2.207,
+      "frames": 105,
+      "speaker_template": 0.7266929745674133,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.06713849306106567,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7029142892981579,
+      "band_2_4k_delta_db": -1.5872826201900647,
+      "seconds": 2.1013333333333333,
+      "pause_delta_db": 23.57474374771118,
+      "case": "7769ff36c4b05fbc",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 2.207,
+      "frames": 105,
+      "speaker_template": 0.7468975782394409,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.08734309673309326,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7146051057164058,
+      "band_2_4k_delta_db": -2.7334500637700705,
+      "seconds": 2.207,
+      "pause_delta_db": 20.71907091140747,
+      "case": "7769ff36c4b05fbc",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 2.207,
+      "frames": 114,
+      "speaker_template": 0.6966554522514343,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.03710097074508667,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7120796234439599,
+      "band_2_4k_delta_db": -2.7918032641681876,
+      "seconds": 2.207,
+      "pause_delta_db": 20.49522602558136,
+      "case": "7769ff36c4b05fbc",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 2.207,
+      "frames": 114,
+      "speaker_template": 0.661364734172821,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.0018102526664733887,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.723602513199402,
+      "band_2_4k_delta_db": -1.8492749326410851,
+      "seconds": 2.207,
+      "pause_delta_db": 22.326001033186913,
+      "case": "7769ff36c4b05fbc",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 2.207,
+      "frames": 114,
+      "speaker_template": 0.6945052146911621,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.03495073318481445,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7468854024583773,
+      "band_2_4k_delta_db": -2.865363184529346,
+      "seconds": 2.1973333333333334,
+      "pause_delta_db": 20.87854242324829,
+      "case": "7769ff36c4b05fbc",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 2.207,
+      "frames": 110,
+      "speaker_template": 0.6922309994697571,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.032676517963409424,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7375079168310334,
+      "band_2_4k_delta_db": -3.253619283712479,
+      "seconds": 2.1973333333333334,
+      "pause_delta_db": 20.664279341697693,
+      "case": "7769ff36c4b05fbc",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 2.207,
+      "frames": 110,
+      "speaker_template": 0.6590991616249084,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": -0.000455319881439209,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7586230960819048,
+      "band_2_4k_delta_db": -2.6419141186577892,
+      "seconds": 2.1973333333333334,
+      "pause_delta_db": 20.936933279037476,
+      "case": "7769ff36c4b05fbc",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 2.207,
+      "frames": 110,
+      "speaker_template": 0.6908904314041138,
+      "speaker_real_template": 0.6595544815063477,
+      "speaker_minus_real": 0.03133594989776611,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7524146469630394,
+      "band_2_4k_delta_db": -2.730355251200442,
+      "seconds": 2.136,
+      "pause_delta_db": 18.753597259521484,
+      "case": "888ab8ee4bc717f1",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 2.136,
+      "frames": 112,
+      "speaker_template": 0.7639259099960327,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.01807403564453125,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7422124523410467,
+      "band_2_4k_delta_db": -2.8354978679693184,
+      "seconds": 2.136,
+      "pause_delta_db": 17.877395629882812,
+      "case": "888ab8ee4bc717f1",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 2.136,
+      "frames": 112,
+      "speaker_template": 0.7366568446159363,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.045343101024627686,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.783781087602616,
+      "band_2_4k_delta_db": -2.4677210460906744,
+      "seconds": 2.136,
+      "pause_delta_db": 19.43455219268799,
+      "case": "888ab8ee4bc717f1",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 2.136,
+      "frames": 112,
+      "speaker_template": 0.7839341163635254,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": 0.0019341707229614258,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7565905590169709,
+      "band_2_4k_delta_db": -3.297348383379372,
+      "seconds": 2.136,
+      "pause_delta_db": 27.48367142677307,
+      "case": "888ab8ee4bc717f1",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 2.136,
+      "frames": 107,
+      "speaker_template": 0.7650139331817627,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.01698601245880127,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7518583025758473,
+      "band_2_4k_delta_db": -3.481314111784642,
+      "seconds": 2.136,
+      "pause_delta_db": 25.66480302810669,
+      "case": "888ab8ee4bc717f1",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 2.136,
+      "frames": 107,
+      "speaker_template": 0.7486920356750488,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.03330790996551514,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7793122682477369,
+      "band_2_4k_delta_db": -3.2022218530907693,
+      "seconds": 2.136,
+      "pause_delta_db": 26.54995822906494,
+      "case": "888ab8ee4bc717f1",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 2.136,
+      "frames": 107,
+      "speaker_template": 0.7889306545257568,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": 0.006930708885192871,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7437196598639298,
+      "band_2_4k_delta_db": -4.138878803280332,
+      "seconds": 2.1226666666666665,
+      "pause_delta_db": 27.16206669807434,
+      "case": "888ab8ee4bc717f1",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 2.136,
+      "frames": 106,
+      "speaker_template": 0.7353471517562866,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.046652793884277344,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7274204888975453,
+      "band_2_4k_delta_db": -4.407839334714926,
+      "seconds": 2.1226666666666665,
+      "pause_delta_db": 27.416670560836792,
+      "case": "888ab8ee4bc717f1",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 2.136,
+      "frames": 106,
+      "speaker_template": 0.7082403302192688,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.07375961542129517,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.767064701769533,
+      "band_2_4k_delta_db": -3.8736456029464668,
+      "seconds": 2.1226666666666665,
+      "pause_delta_db": 27.639100790023804,
+      "case": "888ab8ee4bc717f1",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 2.136,
+      "frames": 106,
+      "speaker_template": 0.7615667581558228,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.02043318748474121,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.729682801067587,
+      "band_2_4k_delta_db": -3.4768733103797516,
+      "seconds": 2.037333333333333,
+      "pause_delta_db": 29.55201256275177,
+      "case": "888ab8ee4bc717f1",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 2.136,
+      "frames": 102,
+      "speaker_template": 0.7465150356292725,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.035484910011291504,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7210703276766198,
+      "band_2_4k_delta_db": -3.5550840934554975,
+      "seconds": 2.037333333333333,
+      "pause_delta_db": 28.722302675247192,
+      "case": "888ab8ee4bc717f1",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 2.136,
+      "frames": 102,
+      "speaker_template": 0.7343195676803589,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.04768037796020508,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.734826092435249,
+      "band_2_4k_delta_db": -3.3618506626227584,
+      "seconds": 2.037333333333333,
+      "pause_delta_db": 28.561437368392944,
+      "case": "888ab8ee4bc717f1",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 2.136,
+      "frames": 102,
+      "speaker_template": 0.740038275718689,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.041961669921875,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7462037159380519,
+      "band_2_4k_delta_db": -3.7453354059988566,
+      "seconds": 1.9946666666666666,
+      "pause_delta_db": 29.108578503131866,
+      "case": "888ab8ee4bc717f1",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 2.136,
+      "frames": 100,
+      "speaker_template": 0.7427821159362793,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.03921782970428467,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7274792586126019,
+      "band_2_4k_delta_db": -4.034327321082404,
+      "seconds": 1.9946666666666666,
+      "pause_delta_db": 28.93576741218567,
+      "case": "888ab8ee4bc717f1",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 2.136,
+      "frames": 100,
+      "speaker_template": 0.7168439626693726,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.0651559829711914,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7547921129933202,
+      "band_2_4k_delta_db": -3.72385992568191,
+      "seconds": 1.9946666666666666,
+      "pause_delta_db": 28.774855256080627,
+      "case": "888ab8ee4bc717f1",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 2.136,
+      "frames": 100,
+      "speaker_template": 0.7554523944854736,
+      "speaker_real_template": 0.781999945640564,
+      "speaker_minus_real": -0.026547551155090332,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7857096550869951,
+      "band_2_4k_delta_db": -1.3711515020886442,
+      "seconds": 1.796,
+      "pause_delta_db": 15.57105827331543,
+      "case": "955683476619be66",
+      "model": "d",
+      "decoder": "wide",
+      "duration_s": 1.796,
+      "frames": 96,
+      "speaker_template": 0.6766097545623779,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.09229427576065063,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7706233150914239,
+      "band_2_4k_delta_db": -1.5090550623412842,
+      "seconds": 1.796,
+      "pause_delta_db": 16.34332847595215,
+      "case": "955683476619be66",
+      "model": "d",
+      "decoder": "base128",
+      "duration_s": 1.796,
+      "frames": 96,
+      "speaker_template": 0.6690760850906372,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.09982794523239136,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8100161264438763,
+      "band_2_4k_delta_db": -1.372658556985726,
+      "seconds": 1.796,
+      "pause_delta_db": 17.478534698486328,
+      "case": "955683476619be66",
+      "model": "d",
+      "decoder": "final",
+      "duration_s": 1.796,
+      "frames": 96,
+      "speaker_template": 0.6936299800872803,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.07527405023574829,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7987275588631124,
+      "band_2_4k_delta_db": -0.3115741807956158,
+      "seconds": 1.796,
+      "pause_delta_db": 17.795902252197266,
+      "case": "955683476619be66",
+      "model": "c3",
+      "decoder": "wide",
+      "duration_s": 1.796,
+      "frames": 104,
+      "speaker_template": 0.7342629432678223,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.0346410870552063,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7681093231636309,
+      "band_2_4k_delta_db": -0.5655724301176994,
+      "seconds": 1.796,
+      "pause_delta_db": 18.182300567626953,
+      "case": "955683476619be66",
+      "model": "c3",
+      "decoder": "base128",
+      "duration_s": 1.796,
+      "frames": 104,
+      "speaker_template": 0.7044234871864319,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.06448054313659668,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8143537406377855,
+      "band_2_4k_delta_db": -0.304514064380657,
+      "seconds": 1.796,
+      "pause_delta_db": 18.21424388885498,
+      "case": "955683476619be66",
+      "model": "c3",
+      "decoder": "final",
+      "duration_s": 1.796,
+      "frames": 104,
+      "speaker_template": 0.7505114674568176,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.018392562866210938,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7811777820162912,
+      "band_2_4k_delta_db": -0.44972637404797444,
+      "seconds": 1.796,
+      "pause_delta_db": 17.236555099487305,
+      "case": "955683476619be66",
+      "model": "c7",
+      "decoder": "wide",
+      "duration_s": 1.796,
+      "frames": 104,
+      "speaker_template": 0.7160786390304565,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.05282539129257202,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7640483686405666,
+      "band_2_4k_delta_db": -0.7038282910184455,
+      "seconds": 1.796,
+      "pause_delta_db": 17.234207153320312,
+      "case": "955683476619be66",
+      "model": "c7",
+      "decoder": "base128",
+      "duration_s": 1.796,
+      "frames": 104,
+      "speaker_template": 0.6783460378646851,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.0905579924583435,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7994656971010502,
+      "band_2_4k_delta_db": -0.6913184492316137,
+      "seconds": 1.796,
+      "pause_delta_db": 17.379690170288086,
+      "case": "955683476619be66",
+      "model": "c7",
+      "decoder": "final",
+      "duration_s": 1.796,
+      "frames": 104,
+      "speaker_template": 0.7182211875915527,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.05068284273147583,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7846850191261967,
+      "band_2_4k_delta_db": -1.3693841234768434,
+      "seconds": 1.796,
+      "pause_delta_db": 17.05634307861328,
+      "case": "955683476619be66",
+      "model": "exp6",
+      "decoder": "wide",
+      "duration_s": 1.796,
+      "frames": 106,
+      "speaker_template": 0.6952736377716064,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.07363039255142212,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7673319464523359,
+      "band_2_4k_delta_db": -1.5445229013576554,
+      "seconds": 1.796,
+      "pause_delta_db": 17.374300003051758,
+      "case": "955683476619be66",
+      "model": "exp6",
+      "decoder": "base128",
+      "duration_s": 1.796,
+      "frames": 106,
+      "speaker_template": 0.6701945066452026,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.09870952367782593,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.797803634983931,
+      "band_2_4k_delta_db": -1.6562131231167465,
+      "seconds": 1.796,
+      "pause_delta_db": 18.705016136169434,
+      "case": "955683476619be66",
+      "model": "exp6",
+      "decoder": "final",
+      "duration_s": 1.796,
+      "frames": 106,
+      "speaker_template": 0.7122741341590881,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.05662989616394043,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    },
+    {
+      "variation_ratio": 0.7929887330988806,
+      "band_2_4k_delta_db": -1.8074912432803267,
+      "seconds": 1.796,
+      "pause_delta_db": 17.521682739257812,
+      "case": "955683476619be66",
+      "model": "exp12",
+      "decoder": "wide",
+      "duration_s": 1.796,
+      "frames": 106,
+      "speaker_template": 0.6963497400283813,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.07255429029464722,
+      "decoder_update": 24000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.7716709254627098,
+      "band_2_4k_delta_db": -2.1464470569535443,
+      "seconds": 1.796,
+      "pause_delta_db": 18.272713661193848,
+      "case": "955683476619be66",
+      "model": "exp12",
+      "decoder": "base128",
+      "duration_s": 1.796,
+      "frames": 106,
+      "speaker_template": 0.6705020070075989,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.09840202331542969,
+      "decoder_update": 26000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 128,
+        "layers": 4
+      }
+    },
+    {
+      "variation_ratio": 0.8133493494545454,
+      "band_2_4k_delta_db": -1.980799397931377,
+      "seconds": 1.796,
+      "pause_delta_db": 18.563122749328613,
+      "case": "955683476619be66",
+      "model": "exp12",
+      "decoder": "final",
+      "duration_s": 1.796,
+      "frames": 106,
+      "speaker_template": 0.7291699051856995,
+      "speaker_real_template": 0.7689040303230286,
+      "speaker_minus_real": -0.0397341251373291,
+      "decoder_update": 95000,
+      "decoder_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 6
+      }
+    }
+  ],
+  "scope": "same stage-2 features through multiple stage-3 decoders; development cases only"
+}
