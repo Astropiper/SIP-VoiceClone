@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "baseline": "baselines/c7-v3/summary.json",
+  "nodes": [
+    {
+      "gates": {
+        "short_relative_improvement": true,
+        "short_better_than_parent": true,
+        "dev9_not_worse": true,
+        "swaps_not_worse": true,
+        "original_swaps_not_worse": true,
+        "long_no_new_flags": true,
+        "long_no_more_rejections": true,
+        "speaker_not_worse": false
+      },
+      "qualified": false,
+      "speaker_complete": true,
+      "short_relative_improvement": 0.8035714285714286,
+      "short_edits": 11,
+      "dev9_edits": 8,
+      "swap_pairs": 12,
+      "original_swap_pairs": 4,
+      "checkpoint_sha256": "779136b4a999e77929996d738d5ca2fb917ffcfaa4591263c3d03ea4364602b9",
+      "data_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+      "main_gain": true,
+      "step": 6000,
+      "control": "scores/control-06000-v3/summary.json",
+      "expanded": "scores/expanded-06000-v3/summary.json"
+    },
+    {
+      "gates": {
+        "short_relative_improvement": true,
+        "short_better_than_parent": true,
+        "dev9_not_worse": true,
+        "swaps_not_worse": true,
+        "original_swaps_not_worse": true,
+        "long_no_new_flags": true,
+        "long_no_more_rejections": true,
+        "speaker_not_worse": false
+      },
+      "qualified": false,
+      "speaker_complete": true,
+      "short_relative_improvement": 0.9152542372881356,
+      "short_edits": 5,
+      "dev9_edits": 9,
+      "swap_pairs": 11,
+      "original_swap_pairs": 4,
+      "checkpoint_sha256": "356ad21261ae716548de19b2fa17ec83a2cd9df18007aac29e8664f2eb1d9b85",
+      "data_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+      "main_gain": true,
+      "step": 12000,
+      "control": "scores/control-12000-v3/summary.json",
+      "expanded": "scores/expanded-12000-v3/summary.json"
+    }
+  ],
+  "retained": null,
+  "retained_sha256": "73e7e25132c6a69f6f7e1e7ee9db0de5ef54ce17aa5e8e3c9cd84f66d438c308",
+  "decision": "retain_parent",
+  "stop_same_recipe": false,
+  "scope": "development selection only; no sealed-test or human-listening pass",
+  "selector_sha256": "c1a426213a2bdf0216cee2f2f1f2478cbcc21a8ec446009ca0c2e6412265afb5"
+}

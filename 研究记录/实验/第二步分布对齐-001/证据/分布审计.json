@@ -1,0 +1,655 @@
+{
+  "questions": {
+    "path": "questions.jsonl",
+    "count": 65,
+    "chars": 1329
+  },
+  "pinyin_available": true,
+  "manifests": {
+    "507": {
+      "label": "507",
+      "path": "507.jsonl",
+      "sha256": "df44839ab72c3789246405899ed3ad8a21b6755ed02083ce37afd04eb8c7681d",
+      "rows": 507,
+      "rows_with_duration": 507,
+      "seconds_audio": 2012.56,
+      "duration_s": {
+        "mean": 3.97,
+        "median": 3.98,
+        "p10": 2.26,
+        "p90": 5.56,
+        "min": 1.3,
+        "max": 5.96,
+        "bins": {
+          "<1.3": {
+            "n": 0,
+            "pct": 0.0
+          },
+          "1.3-2": {
+            "n": 32,
+            "pct": 6.312
+          },
+          "2-3": {
+            "n": 89,
+            "pct": 17.554
+          },
+          "3-5": {
+            "n": 262,
+            "pct": 51.677
+          },
+          "5-8": {
+            "n": 124,
+            "pct": 24.458
+          },
+          "8-12": {
+            "n": 0,
+            "pct": 0.0
+          },
+          ">12": {
+            "n": 0,
+            "pct": 0.0
+          }
+        }
+      },
+      "chars": {
+        "mean": 20.183,
+        "median": 20,
+        "p10": 11,
+        "p90": 29,
+        "bins": {
+          "<8": {
+            "n": 9,
+            "pct": 1.775
+          },
+          "8-11": {
+            "n": 48,
+            "pct": 9.467
+          },
+          "12-15": {
+            "n": 83,
+            "pct": 16.371
+          },
+          "16-19": {
+            "n": 105,
+            "pct": 20.71
+          },
+          "20-29": {
+            "n": 213,
+            "pct": 42.012
+          },
+          "30-49": {
+            "n": 49,
+            "pct": 9.665
+          },
+          ">=50": {
+            "n": 0,
+            "pct": 0.0
+          }
+        }
+      },
+      "chars_per_second": {
+        "mean": 5.147,
+        "median": 5.208
+      },
+      "segments_per_row": {
+        "mean": 1,
+        "median": 1
+      },
+      "sources": {
+        "unique": 300,
+        "rows_per_source_mean": 1.69,
+        "rows_per_source_median": 1.0,
+        "rows_per_source_max": 8,
+        "top10_share": 0.1223,
+        "hhi": 0.005
+      },
+      "coverage": {
+        "char": {
+          "space": "char",
+          "train_unigram_types": 1089,
+          "train_bigram_types": 5706,
+          "question_unigram_types": 422,
+          "question_bigram_types": 991,
+          "unigram_token_coverage_pct": 90.369,
+          "bigram_token_coverage_pct": 35.839,
+          "questions": 65,
+          "unigram_known_pct_median": 90.909,
+          "bigram_known_pct_median": 33.333,
+          "unknown_tokens": [
+            "争",
+            "仔",
+            "伞",
+            "使",
+            "例",
+            "侣",
+            "典",
+            "冬",
+            "况",
+            "净",
+            "功",
+            "即",
+            "厅",
+            "厨",
+            "各",
+            "吓",
+            "否",
+            "味",
+            "园",
+            "坐",
+            "堂",
+            "夏",
+            "客",
+            "尾",
+            "山",
+            "彼",
+            "待",
+            "必",
+            "户",
+            "报",
+            "抱",
+            "担",
+            "拥",
+            "挤",
+            "擦",
+            "散",
+            "旁",
+            "晨",
+            "晴",
+            "期",
+            "末",
+            "杯",
+            "析",
+            "架",
+            "案",
+            "桌",
+            "检",
+            "椅",
+            "楚",
+            "此",
+            "汇",
+            "沿",
+            "泥",
+            "漂",
+            "焦",
+            "环",
+            "由",
+            "留",
+            "空",
+            "突",
+            "站",
+            "组",
+            "节",
+            "苹",
+            "荧",
+            "蓝",
+            "虑",
+            "讨",
+            "议",
+            "讲",
+            "词",
+            "请",
+            "趟",
+            "跳",
+            "遇",
+            "遍",
+            "部",
+            "附",
+            "际",
+            "雨",
+            "页",
+            "顺",
+            "馆",
+            "齐"
+          ]
+        },
+        "pinyin": {
+          "space": "pinyin",
+          "train_unigram_types": 708,
+          "train_bigram_types": 5611,
+          "question_unigram_types": 350,
+          "question_bigram_types": 1081,
+          "unigram_token_coverage_pct": 87.092,
+          "bigram_token_coverage_pct": 32.836,
+          "questions": 65,
+          "unigram_known_pct_median": 88.889,
+          "bigram_known_pct_median": 30.488,
+          "unknown_tokens": [
+            "!",
+            ",",
+            "?",
+            "bei1",
+            "ca1",
+            "ci2",
+            "ci3",
+            "di5",
+            "fou3",
+            "gan1",
+            "hu4",
+            "huan2",
+            "kong1",
+            "lan2",
+            "mo4",
+            "pang2",
+            "qing3",
+            "san3",
+            "san4",
+            "tang4",
+            "tao3",
+            "tiao4",
+            "yong1",
+            "yu3",
+            "zheng1",
+            "zhuo1",
+            "zi3",
+            "。",
+            "，"
+          ]
+        }
+      }
+    },
+    "1448": {
+      "label": "1448",
+      "path": "1448.jsonl",
+      "sha256": "04064d0e7bbc54437f5ebc40dd9bab31fd60d6cd0c7c1741b5c3d94f571512ea",
+      "rows": 1448,
+      "rows_with_duration": 1448,
+      "seconds_audio": 5848.38,
+      "duration_s": {
+        "mean": 4.039,
+        "median": 4.17,
+        "p10": 2.26,
+        "p90": 5.64,
+        "min": 1.3,
+        "max": 5.98,
+        "bins": {
+          "<1.3": {
+            "n": 0,
+            "pct": 0.0
+          },
+          "1.3-2": {
+            "n": 96,
+            "pct": 6.63
+          },
+          "2-3": {
+            "n": 230,
+            "pct": 15.884
+          },
+          "3-5": {
+            "n": 739,
+            "pct": 51.036
+          },
+          "5-8": {
+            "n": 383,
+            "pct": 26.45
+          },
+          "8-12": {
+            "n": 0,
+            "pct": 0.0
+          },
+          ">12": {
+            "n": 0,
+            "pct": 0.0
+          }
+        }
+      },
+      "chars": {
+        "mean": 20.714,
+        "median": 20.0,
+        "p10": 11,
+        "p90": 30,
+        "bins": {
+          "<8": {
+            "n": 24,
+            "pct": 1.657
+          },
+          "8-11": {
+            "n": 125,
+            "pct": 8.633
+          },
+          "12-15": {
+            "n": 219,
+            "pct": 15.124
+          },
+          "16-19": {
+            "n": 283,
+            "pct": 19.544
+          },
+          "20-29": {
+            "n": 624,
+            "pct": 43.094
+          },
+          "30-49": {
+            "n": 173,
+            "pct": 11.948
+          },
+          ">=50": {
+            "n": 0,
+            "pct": 0.0
+          }
+        }
+      },
+      "chars_per_second": {
+        "mean": 5.196,
+        "median": 5.263
+      },
+      "segments_per_row": {
+        "mean": 1,
+        "median": 1.0
+      },
+      "sources": {
+        "unique": 528,
+        "rows_per_source_mean": 2.742,
+        "rows_per_source_median": 2.0,
+        "rows_per_source_max": 8,
+        "top10_share": 0.0552,
+        "hhi": 0.00282
+      },
+      "coverage": {
+        "char": {
+          "space": "char",
+          "train_unigram_types": 1610,
+          "train_bigram_types": 13269,
+          "question_unigram_types": 422,
+          "question_bigram_types": 991,
+          "unigram_token_coverage_pct": 97.743,
+          "bigram_token_coverage_pct": 49.842,
+          "questions": 65,
+          "unigram_known_pct_median": 100.0,
+          "bigram_known_pct_median": 50.0,
+          "unknown_tokens": [
+            "争",
+            "仔",
+            "伞",
+            "侣",
+            "典",
+            "即",
+            "否",
+            "夏",
+            "客",
+            "彼",
+            "户",
+            "挤",
+            "旁",
+            "晴",
+            "末",
+            "案",
+            "楚",
+            "汇",
+            "沿",
+            "泥",
+            "漂",
+            "苹",
+            "荧",
+            "附",
+            "页"
+          ]
+        },
+        "pinyin": {
+          "space": "pinyin",
+          "train_unigram_types": 891,
+          "train_bigram_types": 12778,
+          "question_unigram_types": 350,
+          "question_bigram_types": 1081,
+          "unigram_token_coverage_pct": 89.946,
+          "bigram_token_coverage_pct": 45.913,
+          "questions": 65,
+          "unigram_known_pct_median": 90.141,
+          "bigram_known_pct_median": 45.455,
+          "unknown_tokens": [
+            "!",
+            ",",
+            "?",
+            "fou3",
+            "pang2",
+            "san3",
+            "。",
+            "，"
+          ]
+        }
+      }
+    },
+    "7941": {
+      "label": "7941",
+      "path": "7941.jsonl",
+      "sha256": "9aa09d3ff380aae5ee975e028b06d427d4b497437fc389b701e2d52da58455bc",
+      "rows": 7941,
+      "rows_with_duration": 7941,
+      "seconds_audio": 53245.92,
+      "duration_s": {
+        "mean": 6.705,
+        "median": 6.44,
+        "p10": 2.86,
+        "p90": 10.9,
+        "min": 1.3,
+        "max": 11.98,
+        "bins": {
+          "<1.3": {
+            "n": 0,
+            "pct": 0.0
+          },
+          "1.3-2": {
+            "n": 249,
+            "pct": 3.136
+          },
+          "2-3": {
+            "n": 632,
+            "pct": 7.959
+          },
+          "3-5": {
+            "n": 1842,
+            "pct": 23.196
+          },
+          "5-8": {
+            "n": 2310,
+            "pct": 29.09
+          },
+          "8-12": {
+            "n": 2908,
+            "pct": 36.62
+          },
+          ">12": {
+            "n": 0,
+            "pct": 0.0
+          }
+        }
+      },
+      "chars": {
+        "mean": 32.629,
+        "median": 31,
+        "p10": 14,
+        "p90": 53,
+        "bins": {
+          "<8": {
+            "n": 53,
+            "pct": 0.667
+          },
+          "8-11": {
+            "n": 344,
+            "pct": 4.332
+          },
+          "12-15": {
+            "n": 555,
+            "pct": 6.989
+          },
+          "16-19": {
+            "n": 780,
+            "pct": 9.822
+          },
+          "20-29": {
+            "n": 1944,
+            "pct": 24.481
+          },
+          "30-49": {
+            "n": 3051,
+            "pct": 38.421
+          },
+          ">=50": {
+            "n": 1214,
+            "pct": 15.288
+          }
+        }
+      },
+      "chars_per_second": {
+        "mean": 4.981,
+        "median": 4.973
+      },
+      "segments_per_row": {
+        "mean": 1,
+        "median": 1
+      },
+      "sources": {
+        "unique": 757,
+        "rows_per_source_mean": 10.49,
+        "rows_per_source_median": 9,
+        "rows_per_source_max": 28,
+        "top10_share": 0.0353,
+        "hhi": 0.00192
+      },
+      "coverage": {
+        "char": {
+          "space": "char",
+          "train_unigram_types": 2505,
+          "train_bigram_types": 59183,
+          "question_unigram_types": 422,
+          "question_bigram_types": 991,
+          "unigram_token_coverage_pct": 99.473,
+          "bigram_token_coverage_pct": 72.627,
+          "questions": 65,
+          "unigram_known_pct_median": 100.0,
+          "bigram_known_pct_median": 73.333,
+          "unknown_tokens": [
+            "伞",
+            "否",
+            "彼",
+            "沿",
+            "苹"
+          ]
+        },
+        "pinyin": {
+          "space": "pinyin",
+          "train_unigram_types": 1092,
+          "train_bigram_types": 52178,
+          "question_unigram_types": 350,
+          "question_bigram_types": 1081,
+          "unigram_token_coverage_pct": 90.217,
+          "bigram_token_coverage_pct": 66.738,
+          "questions": 65,
+          "unigram_known_pct_median": 90.141,
+          "bigram_known_pct_median": 66.667,
+          "unknown_tokens": [
+            "!",
+            ",",
+            "?",
+            "fou3",
+            "。",
+            "，"
+          ]
+        }
+      }
+    }
+  },
+  "comparison": {
+    "507 vs 1448": {
+      "rows": [
+        507,
+        1448
+      ],
+      "mean_duration_diff_s": -0.069,
+      "bins": {
+        "duration_s": {
+          "pct_diff": {
+            "1.3-2": -0.318,
+            "2-3": 1.67,
+            "3-5": 0.641,
+            "5-8": -1.992,
+            "8-12": 0,
+            "<1.3": 0,
+            ">12": 0
+          },
+          "max_abs_pct_diff": 1.992
+        },
+        "chars": {
+          "pct_diff": {
+            "12-15": 1.247,
+            "16-19": 1.166,
+            "20-29": -1.082,
+            "30-49": -2.283,
+            "8-11": 0.834,
+            "<8": 0.118,
+            ">=50": 0
+          },
+          "max_abs_pct_diff": 2.283
+        }
+      },
+      "source_hhi_diff": 0.00218
+    },
+    "507 vs 7941": {
+      "rows": [
+        507,
+        7941
+      ],
+      "mean_duration_diff_s": -2.735,
+      "bins": {
+        "duration_s": {
+          "pct_diff": {
+            "1.3-2": 3.176,
+            "2-3": 9.595,
+            "3-5": 28.481,
+            "5-8": -4.632,
+            "8-12": -36.62,
+            "<1.3": 0,
+            ">12": 0
+          },
+          "max_abs_pct_diff": 36.62
+        },
+        "chars": {
+          "pct_diff": {
+            "12-15": 9.382,
+            "16-19": 10.888,
+            "20-29": 17.531,
+            "30-49": -28.756,
+            "8-11": 5.135,
+            "<8": 1.108,
+            ">=50": -15.288
+          },
+          "max_abs_pct_diff": 28.756
+        }
+      },
+      "source_hhi_diff": 0.00308
+    },
+    "1448 vs 7941": {
+      "rows": [
+        1448,
+        7941
+      ],
+      "mean_duration_diff_s": -2.666,
+      "bins": {
+        "duration_s": {
+          "pct_diff": {
+            "1.3-2": 3.494,
+            "2-3": 7.925,
+            "3-5": 27.84,
+            "5-8": -2.64,
+            "8-12": -36.62,
+            "<1.3": 0,
+            ">12": 0
+          },
+          "max_abs_pct_diff": 36.62
+        },
+        "chars": {
+          "pct_diff": {
+            "12-15": 8.135,
+            "16-19": 9.722,
+            "20-29": 18.613,
+            "30-49": -26.473,
+            "8-11": 4.301,
+            "<8": 0.99,
+            ">=50": -15.288
+          },
+          "max_abs_pct_diff": 26.473
+        }
+      },
+      "source_hhi_diff": 0.0009
+    }
+  }
+}

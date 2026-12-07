@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Independent audit of a score_large.py development evaluation.
 
-Recomputes edit distances with a separate dynamic-programming implementation
-from the saved private transcripts, checks denominators and swap pairs, and
-verifies the audio/summary identities.  It never trains or re-runs ASR.
+The official long-utterance edit count in score_text.py is computed on the
+whole rendered file against the whole ASR transcript.  Segment-level edits are
+stored separately for flags.  This audit verifies both: the official metric
+against scores-private.json/summary.json, and the segment-level metric as a
+separate sensitivity check.  It also verifies denominators, swap pairs, and
+audio identities.  It never trains or re-runs ASR.
 """
 from __future__ import annotations
 
@@ -66,24 +69,38 @@ def main() -> int:
     for key, value in identities.items():
         if summary.get(key) != value:
             raise ValueError(f'identity mismatch: {key}')
+
     recomputed = []
+    official_mismatch = []
+    sentence_mismatch = []
     for row in saved:
         text = normalize(row['text'])
+        recognized = normalize(transcripts.get(row.get('audio'), ''))
+        official_edits = distance(text, recognized)
+
+        sentence = None
+        segment_sum = None
         if row['kind'] == 'long':
             expected = [normalize(part) for part in BREAKS.split(row['text']) if normalize(part)]
-            actual = [normalize(transcripts.get(name, '')) for name in row.get('segments', [])]
-            if len(expected) != len(actual):
-                raise ValueError(f'long segment count mismatch: {row["id"]}')
+            names = row.get('segments') or []
+            actual = [normalize(transcripts.get(name, '')) for name in names]
+            if len(actual) != len(expected):
+                if row.get('rejected'):
+                    actual = [''] * len(expected)
+                else:
+                    raise ValueError(f'long segment count mismatch: {row["id"]}')
             sentence = [distance(a, b) for a, b in zip(expected, actual, strict=True)]
-            recognized = normalize(transcripts.get(row.get('audio'), ''))
-            edits = distance(text, recognized)
-        else:
-            recognized = normalize(transcripts.get(row.get('audio'), ''))
-            edits = distance(text, recognized)
-            sentence = None
-        item = {'id': row['id'], 'kind': row['kind'], 'chars': len(text), 'edits': edits}
+            segment_sum = sum(sentence)
+            if sentence != row.get('sentence_edits'):
+                sentence_mismatch.append({'id': row['id'], 'recomputed': sentence,
+                                          'stored': row.get('sentence_edits')})
+
+        item = {'id': row['id'], 'kind': row['kind'], 'chars': len(text),
+                'official_edits': official_edits, 'rejected': row.get('rejected')}
         if sentence is not None:
             item['sentence_edits'] = sentence
+            item['segment_edits'] = segment_sum
+            item['official_vs_segment_diff'] = official_edits - segment_sum
         if row['kind'] in ('swap', 'original_swap'):
             wanted, other = map(normalize, row['words'])
             item['target_only'] = wanted in recognized and other not in recognized
@@ -95,13 +112,15 @@ def main() -> int:
                              'peak': float(abs(data).max()), 'sha256': sha256_file(path)}
             if rate != 24000 or info.frames <= 0 or item['audio']['peak'] <= 0:
                 raise ValueError(f'bad rendered audio: {path}')
-            if edits != row['score']['edit_distance'] or len(text) != row['chars']:
-                raise ValueError(f'score mismatch: {row["id"]}')
+        if official_edits != row['score']['edit_distance'] or len(text) != row['chars']:
+            official_mismatch.append({'id': row['id'], 'recomputed': official_edits,
+                                      'stored': row['score']['edit_distance'],
+                                      'recomputed_chars': len(text), 'stored_chars': row['chars']})
         recomputed.append(item)
 
     def aggregate(kind):
         rows = [row for row in recomputed if row['kind'] == kind]
-        return {'n': len(rows), 'edits': sum(row['edits'] for row in rows),
+        return {'n': len(rows), 'edits': sum(row['official_edits'] for row in rows),
                 'chars': sum(row['chars'] for row in rows)}
 
     swap_pairs = {}
@@ -114,6 +133,15 @@ def main() -> int:
         if row['kind'] == 'original_swap':
             pair = row['id'].split('-')[2]
             original_pairs[pair] = original_pairs.get(pair, True) and row['target_only']
+
+    long_rows = [row for row in recomputed if row['kind'] == 'long']
+    long_segment = {
+        'edits': sum(row['segment_edits'] for row in long_rows),
+        'official_edits': sum(row['official_edits'] for row in long_rows),
+        'rows': [{'id': row['id'], 'official': row['official_edits'],
+                  'segment': row['segment_edits'], 'diff': row['official_vs_segment_diff'],
+                  'rejected': row['rejected']} for row in long_rows],
+    }
     recomputed_summary = {'short': aggregate('short'), 'long': aggregate('long'), 'dev9': aggregate('dev9'),
                           'original_swap': aggregate('original_swap'), 'swap_pairs': swap_pairs,
                           'original_swap_pairs': original_pairs}
@@ -123,20 +151,32 @@ def main() -> int:
         'long': recomputed_summary['long']['edits'] == summary['aggregates']['long']['edits']
                 and recomputed_summary['long']['chars'] == summary['aggregates']['long']['chars'],
         'dev9': recomputed_summary['dev9']['edits'] == summary['aggregates']['dev9']['edits'],
+        'original_swap': recomputed_summary['original_swap']['edits'] == summary['aggregates']['original_swap']['edits'],
         'swap_pairs': recomputed_summary['swap_pairs'] == summary['aggregates']['swap_pairs'],
         'original_swap_pairs': recomputed_summary['original_swap_pairs'] == summary['aggregates']['original_swap_pairs'],
+        'per_row_official': not official_mismatch,
+        'per_row_segment': not sentence_mismatch,
     }
     if not all(checks.values()):
-        raise ValueError(f'audit mismatch: {checks}')
-    result = {'verified': True, 'score_dir': str(score), 'identities': identities,
-              'question_sha256': summary['question_sha256'], 'recomputed': recomputed_summary,
-              'checks': checks, 'rows': len(recomputed),
-              'scope': 'independent DP over saved private transcripts; no ASR or model inference'}
+        raise ValueError(f'audit mismatch: {checks}; official={official_mismatch}; segment={sentence_mismatch}')
+    result = {
+        'verified': True,
+        'score_dir': str(score),
+        'identities': identities,
+        'question_sha256': summary['question_sha256'],
+        'recomputed': recomputed_summary,
+        'long_sensitivity': long_segment,
+        'checks': checks,
+        'rows': len(recomputed),
+        'scope': 'independent DP over saved private transcripts; official whole-file metric plus segment-level sensitivity; no ASR or model inference',
+    }
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
     print(json.dumps({'verified': True, 'short': recomputed_summary['short'], 'dev9': recomputed_summary['dev9'],
                       'swap_pairs': sum(swap_pairs.values()), 'original_swap_pairs': sum(original_pairs.values()),
-                      'long': recomputed_summary['long']}, ensure_ascii=False))
+                      'long': recomputed_summary['long'], 'long_segment': long_segment['edits'],
+                      'long_official_vs_segment_max_abs': max((abs(row['diff']) for row in long_segment['rows']), default=0)},
+                     ensure_ascii=False))
     return 0
 
 
