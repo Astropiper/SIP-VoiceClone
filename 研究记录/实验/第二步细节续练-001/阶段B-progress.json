@@ -1,0 +1,147 @@
+{
+  "start": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-2k/text-02000.pt",
+  "chunks": [
+    {
+      "target": 4000,
+      "train_exit": 0,
+      "out": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-4k",
+      "eval_exit": 0,
+      "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-4k/text-02000.pt",
+      "median": {
+        "var_ratio": 0.8812379240989685,
+        "delta_ratio": 1.0810985565185547,
+        "pr_x": 25.339290618896484,
+        "rank95_x": 57,
+        "duration_ratio": 0.9629629629629629,
+        "cos_interp": 0.26744502782821655,
+        "mse_interp": 0.09351970255374908
+      },
+      "passed": {
+        "var_ratio": true,
+        "delta_ratio": true,
+        "cos_interp": false,
+        "mse_interp": false,
+        "duration_ratio": true,
+        "hit_limit": true,
+        "unknown_tokens": true
+      },
+      "done": false
+    },
+    {
+      "target": 6000,
+      "train_exit": 0,
+      "out": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-6k",
+      "eval_exit": 0,
+      "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-6k/text-02000.pt",
+      "median": {
+        "var_ratio": 0.9081851840019226,
+        "delta_ratio": 1.0809401273727417,
+        "pr_x": 25.68814468383789,
+        "rank95_x": 57,
+        "duration_ratio": 0.9636363636363636,
+        "cos_interp": 0.24669699370861053,
+        "mse_interp": 0.09506095945835114
+      },
+      "passed": {
+        "var_ratio": true,
+        "delta_ratio": true,
+        "cos_interp": false,
+        "mse_interp": false,
+        "duration_ratio": true,
+        "hit_limit": true,
+        "unknown_tokens": true
+      },
+      "done": false
+    },
+    {
+      "target": 8000,
+      "train_exit": 0,
+      "out": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-8k",
+      "eval_exit": 0,
+      "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-8k/text-02000.pt",
+      "median": {
+        "var_ratio": 0.9102510213851929,
+        "delta_ratio": 1.0840870141983032,
+        "pr_x": 24.80021095275879,
+        "rank95_x": 56,
+        "duration_ratio": 0.9586466165413534,
+        "cos_interp": 0.2568829357624054,
+        "mse_interp": 0.0939403623342514
+      },
+      "passed": {
+        "var_ratio": true,
+        "delta_ratio": true,
+        "cos_interp": false,
+        "mse_interp": false,
+        "duration_ratio": true,
+        "hit_limit": true,
+        "unknown_tokens": true
+      },
+      "done": false
+    },
+    {
+      "target": 10000,
+      "train_exit": 0,
+      "out": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-10k",
+      "eval_exit": 0,
+      "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-10k/text-02000.pt",
+      "median": {
+        "var_ratio": 0.9283943176269531,
+        "delta_ratio": 1.0673946142196655,
+        "pr_x": 24.78009033203125,
+        "rank95_x": 55,
+        "duration_ratio": 0.9398496240601504,
+        "cos_interp": 0.26067426800727844,
+        "mse_interp": 0.09317558258771896
+      },
+      "passed": {
+        "var_ratio": true,
+        "delta_ratio": true,
+        "cos_interp": false,
+        "mse_interp": false,
+        "duration_ratio": true,
+        "hit_limit": true,
+        "unknown_tokens": true
+      },
+      "done": false
+    },
+    {
+      "target": 12000,
+      "train_exit": 0,
+      "out": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-12k",
+      "eval_exit": 0,
+      "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-12k/text-02000.pt",
+      "median": {
+        "var_ratio": 0.9210946559906006,
+        "delta_ratio": 1.0537688732147217,
+        "pr_x": 23.847957611083984,
+        "rank95_x": 55,
+        "duration_ratio": 0.9548872180451128,
+        "cos_interp": 0.28903335332870483,
+        "mse_interp": 0.09075143188238144
+      },
+      "passed": {
+        "var_ratio": true,
+        "delta_ratio": true,
+        "cos_interp": false,
+        "mse_interp": false,
+        "duration_ratio": true,
+        "hit_limit": true,
+        "unknown_tokens": true
+      },
+      "done": false
+    }
+  ],
+  "gates": {
+    "var_ratio": 0.85,
+    "delta_ratio": 0.9,
+    "delta_ratio_max": 1.1,
+    "cos_interp": 0.3,
+    "mse_interp_max": 0.09,
+    "duration_ratio": 0.9
+  },
+  "status": "max_steps_reached",
+  "best": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-12k/text-02000.pt",
+  "audio": "/data/wsl/语音信息合成/实验/第二步细节续练-001/audio-b",
+  "audio_exit": 1
+}

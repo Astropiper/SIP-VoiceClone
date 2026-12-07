@@ -1,0 +1,29 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-10k/text-02000.pt",
+  "arm": "flow",
+  "cases": 9,
+  "median": {
+    "var_ratio": 0.9283943176269531,
+    "delta_ratio": 1.0673946142196655,
+    "pr_x": 24.78009033203125,
+    "rank95_x": 55,
+    "duration_ratio": 0.9398496240601504,
+    "cos_interp": 0.26067426800727844,
+    "mse_interp": 0.09317558258771896
+  },
+  "true_median": {
+    "pr_y": 24.485252380371094,
+    "rank95_y": 48
+  },
+  "min": {
+    "var_ratio": 0.8770939707756042,
+    "delta_ratio": 0.9637091755867004,
+    "pr_x": 19.6688232421875,
+    "rank95_x": 40,
+    "duration_ratio": 0.5885509838998211,
+    "cos_interp": 0.17726804316043854,
+    "mse_interp": 0.07680413126945496
+  },
+  "hit_limit": 0,
+  "unknown_tokens": 0
+}

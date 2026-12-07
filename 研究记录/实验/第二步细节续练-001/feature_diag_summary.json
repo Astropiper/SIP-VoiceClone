@@ -1,0 +1,33 @@
+{
+  "cases": 9,
+  "output_weight_shape": [
+    768,
+    192
+  ],
+  "output_weight_rank": 192,
+  "C": {
+    "var_ratio": 0.602941,
+    "delta_ratio": 0.762314,
+    "pr_x": 20.106213,
+    "rank95_x": 40,
+    "duration_ratio": 0.950617,
+    "cos_interp": 0.258096,
+    "mse_interp": 0.081059
+  },
+  "D": {
+    "var_ratio": 0.60047,
+    "delta_ratio": 0.745897,
+    "pr_x": 20.624346,
+    "rank95_x": 37,
+    "duration_ratio": 0.938272,
+    "cos_interp": 0.323713,
+    "mse_interp": 0.076202
+  },
+  "true": {
+    "pr_y": 24.485252,
+    "rank95_y": 48
+  },
+  "D_duration_ratio_min": 0.568873,
+  "D_var_ratio_min": 0.519699,
+  "D_delta_ratio_min": 0.712991
+}

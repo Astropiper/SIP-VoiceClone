@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "step": 4000,
+  "checkpoints": [
+    {
+      "step": 1000,
+      "path": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c7-bd/run/text-01000.pt",
+      "sha256": "1f97a1216188bf92a4e53e6655417d4481bf68228d8e23247062908243773be5"
+    },
+    {
+      "step": 2000,
+      "path": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c7-bd/run/text-02000.pt",
+      "sha256": "8e261394e2743a505e05caf43771efa0af6935d0024f73d1161569526af9d79e"
+    },
+    {
+      "step": 3000,
+      "path": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c7-bd/run/text-03000.pt",
+      "sha256": "8ba3ab9fdf47e10822095b70c079f194a6b5b9904d43fb3766b6114800e50ff8"
+    },
+    {
+      "step": 4000,
+      "path": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c7-bd/run/text-04000.pt",
+      "sha256": "73e7e25132c6a69f6f7e1e7ee9db0de5ef54ce17aa5e8e3c9cd84f66d438c308"
+    }
+  ],
+  "seconds": 412.2887511351146
+}

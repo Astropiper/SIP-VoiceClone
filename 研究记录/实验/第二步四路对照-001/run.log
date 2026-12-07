@@ -1,0 +1,11 @@
+{"phase": "load_models", "device": "cuda"}
+{"case": "0001", "source": "2024年11月05日10点场", "seconds": 6.2, "frames": {"B": 199, "C": 150, "D": 141}}
+{"case": "0002", "source": "2024年11月10日15点场", "seconds": 6.4, "frames": {"B": 559, "C": 309, "D": 318}}
+{"case": "0003", "source": "2024年11月10日15点场", "seconds": 6.6, "frames": {"B": 266, "C": 293, "D": 266}}
+{"case": "0004", "source": "2024年12月07日14点场", "seconds": 6.8, "frames": {"B": 73, "C": 111, "D": 73}}
+{"case": "0005", "source": "2024年12月07日14点场", "seconds": 7.0, "frames": {"B": 181, "C": 117, "D": 125}}
+{"case": "0006", "source": "2024年12月07日14点场", "seconds": 7.1, "frames": {"B": 81, "C": 77, "D": 76}}
+{"case": "0007", "source": "2025年02月04日19点场", "seconds": 7.3, "frames": {"B": 110, "C": 103, "D": 103}}
+{"case": "0008", "source": "2025年02月04日19点场", "seconds": 7.5, "frames": {"B": 106, "C": 113, "D": 112}}
+{"case": "0009", "source": "2025年02月04日19点场", "seconds": 7.7, "frames": {"B": 89, "C": 89, "D": 96}}
+{"RENDERED": true, "n_cases": 9, "seconds": 7.67}

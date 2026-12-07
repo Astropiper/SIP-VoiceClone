@@ -1,0 +1,106 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-06T13:49:49Z",
+  "host": "5090-1",
+  "docker_image": "sha256:647d7bb04632b49ff12a9716856f087cfb8171f4f42d9d11f8f06b5c1c3399b4",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "device": "cuda",
+  "limit": 0,
+  "seed": 20261206,
+  "cases": {
+    "path": "/data/wsl/语音信息合成/实验/整句续练对照-001/cases.jsonl",
+    "sha256": "02f0fa2a31a03ba6f6314282a45508f4053234ecbf4835b9cdf78a2e57a46cc6",
+    "expected_sha256": "02f0fa2a31a03ba6f6314282a45508f4053234ecbf4835b9cdf78a2e57a46cc6"
+  },
+  "models": {
+    "hubert": {
+      "path": "/data/wsl/语音信息合成/模型/chinese-hubert-base-fce03754"
+    },
+    "decoder": {
+      "path": "/data/wsl/语音信息合成/实验/层与还原对照-001/runs/wide/last.pt",
+      "sha256": "e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed",
+      "expected_sha256": "e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed"
+    },
+    "old_text": {
+      "path": "/data/wsl/语音信息合成/实验/按字生成-T22-001/direct/text-06000.pt",
+      "sha256": "524450f9498c281038e58fecd078ac3c6ac809dd32465594e70f400a9369975b",
+      "expected_sha256": "524450f9498c281038e58fecd078ac3c6ac809dd32465594e70f400a9369975b",
+      "cache": "/data/wsl/语音信息合成/实验/按字对齐-T22-7f3aC9-provenance/aligned-v2-provenance.pt",
+      "cache_sha256": "6abc5a86b12748016948f72930e262d745517dc557c33312bf2c3c54745faf22"
+    },
+    "new_text": {
+      "path": "/data/wsl/语音信息合成/实验/新二续练-T23-001/coverage-expanded/text-06000.pt",
+      "sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208",
+      "expected_sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208",
+      "cache": "/data/wsl/语音信息合成/实验/新二续练-T23-001/扩量覆盖数据-001/expanded.pt",
+      "cache_sha256": "38b4ec595cfe47410b06fc143e8d1b8505a4c8b14e5d7cc28c448d7b8e897b0b"
+    },
+    "speaker": {
+      "model": "/data/wsl/语音信息合成/模型/campplus",
+      "template": "/data/wsl/语音信息合成/程序/UCAS-Speech-Dataset/说话声纹.json",
+      "template_sha256": "09cdc610abbe0f93ac1b7161d88e0675310a1ecf41959c56303ca1f4e85f80c7"
+    }
+  },
+  "feature_contract": {
+    "encoder_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+    "feature_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8:layer-12:dim-768",
+    "layer": 12,
+    "dim": 768,
+    "sample_rate": 16000,
+    "receptive_field": 400,
+    "stride": 320,
+    "first_frame_seconds": 0.01246875,
+    "frame_step_seconds": 0.02,
+    "decoder_sha256": "e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed"
+  },
+  "generation": {
+    "arm": "direct",
+    "cap": 640,
+    "frame_step_seconds": 0.02,
+    "text_policy": "strip_punctuation_before_tokenize"
+  },
+  "pause_policy": {
+    "frame_ms": 20.0,
+    "hop_ms": 10.0,
+    "relative_db": 30.0,
+    "floor_dbfs": -45.0,
+    "min_pause_s": 0.1,
+    "sensitivity_min_pause_s": 0.2,
+    "trim_edges": true
+  },
+  "model_metadata": {
+    "old_text": {
+      "step": 6000,
+      "config": {
+        "vocab_size": 710,
+        "width": 192,
+        "blocks": 6,
+        "acoustic_dim": 768
+      },
+      "rows": 507,
+      "inactive_vocab": 0
+    },
+    "new_text": {
+      "step": 6000,
+      "config": {
+        "vocab_size": 893,
+        "width": 192,
+        "blocks": 6,
+        "acoustic_dim": 768
+      },
+      "rows": 1448,
+      "inactive_vocab": 0
+    },
+    "decoder": {
+      "update": 24000,
+      "model_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      },
+      "feature_layer": 12
+    }
+  },
+  "finalized_at": "2026-12-06T13:50:04Z",
+  "speaker_scored": true
+}

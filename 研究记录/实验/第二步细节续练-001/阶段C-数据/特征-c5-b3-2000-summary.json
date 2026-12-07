@@ -1,0 +1,29 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c5-b3/run/text-02000.pt",
+  "arm": "direct",
+  "cases": 9,
+  "median": {
+    "var_ratio": 0.7313353419303894,
+    "delta_ratio": 0.7119954228401184,
+    "pr_x": 18.38363265991211,
+    "rank95_x": 34,
+    "duration_ratio": 0.9962406015037594,
+    "cos_interp": 0.3217034339904785,
+    "mse_interp": 0.08110052347183228
+  },
+  "true_median": {
+    "pr_y": 24.485252380371094,
+    "rank95_y": 48
+  },
+  "min": {
+    "var_ratio": 0.6086507439613342,
+    "delta_ratio": 0.6240594387054443,
+    "pr_x": 15.227875709533691,
+    "rank95_x": 26,
+    "duration_ratio": 0.6082289803220036,
+    "cos_interp": 0.1960415542125702,
+    "mse_interp": 0.0663585364818573
+  },
+  "hit_limit": 0,
+  "unknown_tokens": 0
+}

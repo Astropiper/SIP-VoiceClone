@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "step": 2000,
+  "checkpoints": [
+    {
+      "step": 1000,
+      "path": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c7-bd-6k/run/text-01000.pt",
+      "sha256": "03512343e7ef77ec447bb2205186ab91c94e0e481ddfb349721e523f432b0154"
+    },
+    {
+      "step": 2000,
+      "path": "/data/wsl/语音信息合成/实验/第二步细节续练-001/c7-bd-6k/run/text-02000.pt",
+      "sha256": "d4f076637d0a544e087560ef5d3e853d1a6a49c1179a9db4341ff6a8c44cf8ac"
+    }
+  ],
+  "seconds": 220.01507914019749
+}

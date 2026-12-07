@@ -1,0 +1,59 @@
+{
+  "seed": 20261206,
+  "cases": {
+    "0001": {
+      "P01": "D_new_text",
+      "P02": "C_old_text",
+      "P03": "B_real_features",
+      "P04": "A_original"
+    },
+    "0002": {
+      "P01": "D_new_text",
+      "P02": "A_original",
+      "P03": "B_real_features",
+      "P04": "C_old_text"
+    },
+    "0003": {
+      "P01": "D_new_text",
+      "P02": "C_old_text",
+      "P03": "B_real_features",
+      "P04": "A_original"
+    },
+    "0004": {
+      "P01": "D_new_text",
+      "P02": "C_old_text",
+      "P03": "B_real_features",
+      "P04": "A_original"
+    },
+    "0005": {
+      "P01": "B_real_features",
+      "P02": "A_original",
+      "P03": "D_new_text",
+      "P04": "C_old_text"
+    },
+    "0006": {
+      "P01": "A_original",
+      "P02": "B_real_features",
+      "P03": "C_old_text",
+      "P04": "D_new_text"
+    },
+    "0007": {
+      "P01": "B_real_features",
+      "P02": "C_old_text",
+      "P03": "A_original",
+      "P04": "D_new_text"
+    },
+    "0008": {
+      "P01": "C_old_text",
+      "P02": "D_new_text",
+      "P03": "A_original",
+      "P04": "B_real_features"
+    },
+    "0009": {
+      "P01": "A_original",
+      "P02": "C_old_text",
+      "P03": "D_new_text",
+      "P04": "B_real_features"
+    }
+  }
+}

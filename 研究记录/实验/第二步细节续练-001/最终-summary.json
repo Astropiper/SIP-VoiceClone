@@ -1,0 +1,50 @@
+{
+  "cases": 9,
+  "tracks": {
+    "A_original": {
+      "label": "A 原音",
+      "speaker_cosine_median": 0.7610219717025757,
+      "duration_dev_ratio_median": 0.0,
+      "pause_count_median": 1.0,
+      "longest_pause_s_median": 0.19,
+      "pause_ratio_median": 0.03639846743295019,
+      "total_duration_s": 33.391
+    },
+    "B_real_features": {
+      "label": "B 真实特征→③",
+      "speaker_cosine_median": 0.7032015323638916,
+      "duration_dev_ratio_median": -0.001248439450686712,
+      "pause_count_median": 1.0,
+      "longest_pause_s_median": 0.2,
+      "pause_ratio_median": 0.03868471953578337,
+      "total_duration_s": 33.344
+    },
+    "D_baseline": {
+      "label": "D 基线新②→③",
+      "speaker_cosine_median": 0.7201676368713379,
+      "duration_dev_ratio_median": -0.06721039117957997,
+      "pause_count_median": 0.0,
+      "longest_pause_s_median": 0.0,
+      "pause_ratio_median": 0.0,
+      "total_duration_s": 26.186666666666667
+    },
+    "A_detail": {
+      "label": "A 细节损失续练",
+      "speaker_cosine_median": 0.7270317077636719,
+      "duration_dev_ratio_median": -0.028512820512820516,
+      "pause_count_median": 0.0,
+      "longest_pause_s_median": 0.0,
+      "pause_ratio_median": 0.0,
+      "total_duration_s": 26.453333333333333
+    },
+    "B_flow": {
+      "label": "B 全秩 flow",
+      "speaker_cosine_median": 0.6350762248039246,
+      "duration_dev_ratio_median": -0.04704704704704703,
+      "pause_count_median": 0.0,
+      "longest_pause_s_median": 0.0,
+      "pause_ratio_median": 0.0,
+      "total_duration_s": 26.560000000000002
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿case_id,P01,P02,P03,P04
+0001,D_new_text,C_old_text,B_real_features,A_original
+0002,D_new_text,A_original,B_real_features,C_old_text
+0003,D_new_text,C_old_text,B_real_features,A_original
+0004,D_new_text,C_old_text,B_real_features,A_original
+0005,B_real_features,A_original,D_new_text,C_old_text
+0006,A_original,B_real_features,C_old_text,D_new_text
+0007,B_real_features,C_old_text,A_original,D_new_text
+0008,C_old_text,D_new_text,A_original,B_real_features
+0009,A_original,C_old_text,D_new_text,B_real_features

@@ -1,0 +1,19 @@
+2026-12-06 21:50:01,494 - modelscope - INFO - initiate model from /data/wsl/语音信息合成/模型/campplus
+2026-12-06 21:50:01,494 - modelscope - INFO - initiate model from location /data/wsl/语音信息合成/模型/campplus.
+2026-12-06 21:50:01,495 - modelscope - INFO - initialize model from /data/wsl/语音信息合成/模型/campplus
+/data/wsl/语音信息合成/runtime/voicedata-cpu/venv/lib/python3.12/site-packages/modelscope/models/audio/sv/DTDNN.py:201: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(
+2026-12-06 21:50:01,840 - modelscope - WARNING - No preprocessor field found in cfg.
+2026-12-06 21:50:01,840 - modelscope - WARNING - No val key and type key found in preprocessor domain of configuration.json file.
+2026-12-06 21:50:01,840 - modelscope - WARNING - Cannot find available config to build preprocessor at mode inference, current config: {'model_dir': '/data/wsl/语音信息合成/模型/campplus'}. trying to build by task and model information.
+2026-12-06 21:50:01,841 - modelscope - INFO - No preprocessor key ('cam++-sv', 'speaker-verification') found in PREPROCESSOR_MAP, skip building preprocessor. If the pipeline runs normally, please ignore this log.
+{"scored": "0001", "source": "2024年11月05日10点场"}
+{"scored": "0002", "source": "2024年11月10日15点场"}
+{"scored": "0003", "source": "2024年11月10日15点场"}
+{"scored": "0004", "source": "2024年12月07日14点场"}
+{"scored": "0005", "source": "2024年12月07日14点场"}
+{"scored": "0006", "source": "2024年12月07日14点场"}
+{"scored": "0007", "source": "2025年02月04日19点场"}
+{"scored": "0008", "source": "2025年02月04日19点场"}
+{"scored": "0009", "source": "2025年02月04日19点场"}
+{"FINALIZED": true, "n_cases": 9, "pages": {"seed": 20261206, "showcase": "/data/wsl/语音信息合成/实验/第二步四路对照-001/showcase/index.html", "blind": "/data/wsl/语音信息合成/实验/第二步四路对照-001/blind/index.html", "private": "/data/wsl/语音信息合成/实验/第二步四路对照-001/private/answers.json"}}

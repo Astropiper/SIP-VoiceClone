@@ -1,0 +1,29 @@
+{
+  "checkpoint": "/data/wsl/语音信息合成/实验/第二步细节续练-001/flow-8k/text-02000.pt",
+  "arm": "flow",
+  "cases": 9,
+  "median": {
+    "var_ratio": 0.9102510213851929,
+    "delta_ratio": 1.0840870141983032,
+    "pr_x": 24.80021095275879,
+    "rank95_x": 56,
+    "duration_ratio": 0.9586466165413534,
+    "cos_interp": 0.2568829357624054,
+    "mse_interp": 0.0939403623342514
+  },
+  "true_median": {
+    "pr_y": 24.485252380371094,
+    "rank95_y": 48
+  },
+  "min": {
+    "var_ratio": 0.8606748580932617,
+    "delta_ratio": 0.9840041995048523,
+    "pr_x": 19.690189361572266,
+    "rank95_x": 41,
+    "duration_ratio": 0.6010733452593918,
+    "cos_interp": 0.1697879284620285,
+    "mse_interp": 0.07668492943048477
+  },
+  "hit_limit": 0,
+  "unknown_tokens": 0
+}
