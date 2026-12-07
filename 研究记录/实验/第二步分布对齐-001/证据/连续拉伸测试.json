@@ -1,0 +1,41 @@
+{
+  "note": "B waveform time-stretch only; no inserted pauses; no original-audio pause beds.",
+  "tracks": [
+    {
+      "name": "B",
+      "seconds": 6.603,
+      "pause_count": 1,
+      "asr": "正确"
+    },
+    {
+      "name": "1.4x",
+      "seconds": 9.24,
+      "pause_count": 1,
+      "asr": "正确"
+    },
+    {
+      "name": "1.5x",
+      "seconds": 9.9,
+      "pause_count": 1,
+      "asr": "正确"
+    },
+    {
+      "name": "1.6x",
+      "seconds": 10.56,
+      "pause_count": 1,
+      "asr": "正确"
+    },
+    {
+      "name": "1.7x",
+      "seconds": 11.22,
+      "pause_count": 1,
+      "asr": "正确"
+    }
+  ],
+  "asr_full": {
+    "1.4x": "但是我梦到食堂人特别多，特别拥挤那种感觉特别真实，特真实，好明显的焦虑是吗？",
+    "1.5x": "但是我梦到食堂人特别多，特别拥挤那种感觉，特别真实，特真实，好明显的焦虑是吗？",
+    "1.6x": "但是我梦到食堂人特别多，特别拥挤那种感觉特别真实，特真实，好明显的焦虑是吗？",
+    "1.7x": "但是我梦到食堂人特别多，特别拥挤那种感觉特别真实，特真实，好明显的焦虑是吗？"
+  }
+}
