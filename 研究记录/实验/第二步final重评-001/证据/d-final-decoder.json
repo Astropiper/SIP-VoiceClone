@@ -1,0 +1,12 @@
+{
+  "path": "/data/wsl/语音信息合成/实验/第三步扩量长训-T29-001/runs/final-v1/best.pt",
+  "sha256": "33654623eef6742813dd1fdd935f963f619343a1d52e527efd3935c874a7a4d2",
+  "update": 95000,
+  "model_config": {
+    "acoustic_dim": 768,
+    "width": 256,
+    "layers": 6
+  },
+  "loader": "/data/wsl/语音信息合成/实验/第二步final重评-001/score_final.py",
+  "scope": "same scorer and question bank; only stage-3 decoder changed"
+}

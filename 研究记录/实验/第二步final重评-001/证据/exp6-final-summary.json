@@ -1,0 +1,141 @@
+{
+  "checkpoint_sha256": "779136b4a999e77929996d738d5ca2fb917ffcfaa4591263c3d03ea4364602b9",
+  "cache_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+  "step": 6000,
+  "config": {
+    "vocab_size": 1094,
+    "width": 192,
+    "blocks": 6,
+    "acoustic_dim": 768,
+    "field_width": 768,
+    "delta_weight": 2.0,
+    "var_weight": 0.3
+  },
+  "data_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+  "status": "completed",
+  "split": "development",
+  "question_sha256": "2d77d4a04e6ed0919f086f84579479bdc31bc8d9ccf076a3ce1d5de860234344",
+  "evaluator_sha256": "ad0912db3b08c58f8f98f810a8f0363626d62030ebced98630b6c8dfc9747424",
+  "seconds": 243.54475066205487,
+  "speaker_cosine_median": 0.7303218245506287,
+  "pause_metrics": {
+    "n": 33,
+    "pause_count_median": 0.0,
+    "pause_ratio_median": 0.0,
+    "longest_pause_s_median": 0.0
+  },
+  "aggregates": {
+    "short": {
+      "n": 24,
+      "edits": 5,
+      "chars": 359,
+      "rejected": 0,
+      "unknown_cases": 0,
+      "frame_limit": 0
+    },
+    "swap": {
+      "n": 24,
+      "edits": 9,
+      "chars": 240,
+      "rejected": 0,
+      "unknown_cases": 0,
+      "frame_limit": 0
+    },
+    "long": {
+      "n": 8,
+      "edits": 98,
+      "chars": 582,
+      "rejected": 1,
+      "unknown_cases": 1,
+      "frame_limit": 0
+    },
+    "swap_pairs": {
+      "dev-swap-01": false,
+      "dev-swap-02": true,
+      "dev-swap-03": true,
+      "dev-swap-04": true,
+      "dev-swap-05": true,
+      "dev-swap-06": true,
+      "dev-swap-07": true,
+      "dev-swap-08": true,
+      "dev-swap-09": false,
+      "dev-swap-10": true,
+      "dev-swap-11": true,
+      "dev-swap-12": true
+    },
+    "long_flags": {
+      "dev-long-01": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-02": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-03": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-04": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-05": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-06": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-07": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-08": {
+        "missing": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": [],
+        "tail": true,
+        "rejected": "unsupported_text"
+      }
+    },
+    "dev9": {
+      "n": 9,
+      "edits": 6,
+      "chars": 148,
+      "rejected": 0
+    },
+    "original_swap": {
+      "n": 8,
+      "edits": 6,
+      "chars": 130,
+      "rejected": 0
+    },
+    "original_swap_pairs": {
+      "0001": true,
+      "0003": true,
+      "0004": true,
+      "0009": true
+    }
+  },
+  "scope": "text only development; sealed questions not read; machine flags are not human listening"
+}
