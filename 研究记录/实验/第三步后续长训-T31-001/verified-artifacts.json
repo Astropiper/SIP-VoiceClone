@@ -1,0 +1,70 @@
+{
+  "launches": {
+    "audit": {
+      "exit_code": 0,
+      "finished": 1796643708.86667
+    },
+    "identity": {
+      "exit_code": 0,
+      "finished": 1796643589.1025984
+    },
+    "score-200k-natural-diagnostic": {
+      "exit_code": 0,
+      "finished": 1796647455.2661972
+    },
+    "score-200k-natural-seed30-diagnostic": {
+      "exit_code": 0,
+      "finished": 1796647455.6882212
+    },
+    "score-200k-natural-seed30-test": {
+      "exit_code": 0,
+      "finished": 1796647723.2473273
+    },
+    "score-200k-natural-seed30-valid": {
+      "exit_code": 0,
+      "finished": 1796647412.245286
+    },
+    "score-200k-natural-test": {
+      "exit_code": 0,
+      "finished": 1796647723.7848196
+    },
+    "score-200k-natural-valid": {
+      "exit_code": 0,
+      "finished": 1796647402.3307707
+    },
+    "smoke-natural-seed30": {
+      "exit_code": 0,
+      "finished": 1796643989.5161414
+    },
+    "smoke-natural-v1": {
+      "exit_code": 0,
+      "finished": 1796643989.893761
+    },
+    "train-fusion-200k-natural-seed30": {
+      "exit_code": 0,
+      "finished": 1796646859.6197603
+    },
+    "train-fusion-200k-natural": {
+      "exit_code": 0,
+      "finished": 1796646504.8695621
+    }
+  },
+  "checkpoints": {
+    "runs/fusion-200k-natural/best.pt": {
+      "sha256": "4152a6e9e8755cf3a3f8507b3f26cdfaef4b4dc9f7429c80da5969a9cb72b879",
+      "bytes": 43113683
+    },
+    "runs/fusion-200k-natural/last.pt": {
+      "sha256": "75dd3f6bdb19539a3d85523ba55e84b2a19f462a92c1b5341133bba4fd02e839",
+      "bytes": 43113683
+    },
+    "runs/fusion-200k-natural-seed30/best.pt": {
+      "sha256": "6d39d16f383127efe1a17c5ed6a0bbafd34a7850ab4940811ea329ba5b810097",
+      "bytes": 43113683
+    },
+    "runs/fusion-200k-natural-seed30/last.pt": {
+      "sha256": "96d820a2bdacc010b5132f93341d7b8f75a93fb05d2ad27e781b18a7c2b2e864",
+      "bytes": 43113683
+    }
+  }
+}

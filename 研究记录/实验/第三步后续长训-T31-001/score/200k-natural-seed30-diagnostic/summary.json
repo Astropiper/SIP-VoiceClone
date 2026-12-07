@@ -1,0 +1,12 @@
+{
+  "checkpoint": "runs/fusion-200k-natural-seed30/best.pt",
+  "checkpoint_sha256": "6d39d16f383127efe1a17c5ed6a0bbafd34a7850ab4940811ea329ba5b810097",
+  "update": 190000,
+  "arm": "fusion",
+  "clips": 32,
+  "frame_weighted_mel_l1": 0.4163394829529,
+  "manifest_sha256": "2b2ca2feb5be440be9ae08102eed1fa94fde10b64226eab497f0feebf2744a1d",
+  "variation_ratio_median": 0.8902619127456854,
+  "band_2_4k_delta_db_median": -0.28007899998117164,
+  "pause_delta_db_median": -0.7943382263183594
+}

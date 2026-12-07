@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/fusion-200k-natural-seed30/best.pt",
+  "checkpoint_sha256": "6d39d16f383127efe1a17c5ed6a0bbafd34a7850ab4940811ea329ba5b810097",
+  "update": 190000,
+  "arm": "fusion",
+  "clips": 1376,
+  "frame_weighted_mel_l1": 0.3859493600500824,
+  "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034"
+}
