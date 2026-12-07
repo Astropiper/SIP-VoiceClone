@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "window": {"start": "2026-12-07T12:45:13+08:00", "deadline": "2026-12-07T16:45:13+08:00"},
+  "data": {
+    "source": "server: /data/wsl/语音信息合成/实验/第二步大数据探索-T28-001/prepared/data",
+    "old_rows": 1448,
+    "new_rows": 6493,
+    "total_rows": 7941,
+    "old_vocab": 893,
+    "vocab": 1094,
+    "new_tokens": 201,
+    "sessions": 757,
+    "seconds_audio": 53245.92,
+    "frames": 2662296,
+    "parse_rejections": {"missing": 48, "zero": 11},
+    "control_sha256": "0fad2d877b7f97839d5bf475e7f1db744a862c46bff5a55cfc06c6b8bf8f1edc",
+    "expanded_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+    "verified": true,
+    "verify_local": "verify.json"
+  },
+  "baselines": {
+    "C7": {
+      "checkpoint_sha256": "73e7e25132c6a69f6f7e1e7ee9db0de5ef54ce17aa5e8e3c9cd84f66d438c308",
+      "remote_summary": "server: /data/wsl/语音信息合成/实验/第二步大数据探索-T28-001/baselines/c7-v3/summary.json",
+      "short": {"n": 24, "edits": 70, "chars": 359, "rejected": 1},
+      "dev9": {"n": 9, "edits": 24, "chars": 148},
+      "long": {"n": 8, "edits": 219, "chars": 582, "rejected": 2},
+      "swap_pairs": 7,
+      "original_swap_pairs": 2,
+      "speaker_cosine_median": 0.7355405688285828,
+      "pause_count_median": 0.0
+    },
+    "D": {
+      "checkpoint_sha256": "a0cbaeada2c6d4687232c60309ad319e228291186948c262431e6ef1afc8f208",
+      "remote_summary": "server: /data/wsl/语音信息合成/实验/第二步大数据探索-T28-001/baselines/d-v4/summary.json",
+      "short": {"n": 24, "edits": 45, "chars": 359, "rejected": 1},
+      "dev9": {"n": 9, "edits": 23, "chars": 148},
+      "long": {"n": 8, "edits": 201, "chars": 582, "rejected": 2},
+      "swap_pairs": 5,
+      "original_swap_pairs": 4,
+      "speaker_cosine_median": 0.721315860748291,
+      "pause_count_median": 0.0
+    }
+  },
+  "training": [
+    {"arm": "control", "data_sha256": "0fad2d877b7f97839d5bf475e7f1db744a862c46bff5a55cfc06c6b8bf8f1edc",
+     "step": 6000, "status": "completed_observation", "seconds": 804.177, "checkpoint_sha256": "966204c677628d8a996abce6b1e1e553b2c8a3af9cbecb2ee16a92be8a730585"},
+    {"arm": "expanded", "data_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+     "step": 6000, "status": "completed_observation", "seconds": 920.331, "checkpoint_sha256": "779136b4a999e77929996d738d5ca2fb917ffcfaa4591263c3d03ea4364602b9"},
+    {"arm": "control", "step": 12000, "status": "completed_observation", "cumulative_seconds": 1773.522, "checkpoint_sha256": "e1a937ddee072f32e83581d8c69e98d4560fcb06d2667877ff64ba4e1ae0d249"},
+    {"arm": "expanded", "step": 12000, "status": "completed_observation", "cumulative_seconds": 2191.726, "checkpoint_sha256": "356ad21261ae716548de19b2fa17ec83a2cd9df18007aac29e8664f2eb1d9b85"}
+  ],
+  "blocked": {
+    "candidate_scoring": "server network unreachable during four parallel CPU scoring runs; 6k/12k summaries not retrieved",
+    "last_server_contact": "2026-12-07T14:50+08:00",
+    "human_listening": "not performed",
+    "sealed_questions": "not read"
+  }
+}
