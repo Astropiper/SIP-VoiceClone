@@ -107,6 +107,7 @@ def main() -> int:
                      'speech_span_s': m['speech_span_s'], 'pauses_s': m['pauses_s']})
         print(json.dumps(rows[-1], ensure_ascii=False), flush=True)
     (out / 'summary.json').write_text(json.dumps({'text': TEXT, 'cuts': cuts,
+                                                  'cut_samples': cut_samples,
                                                   'b_seconds': len(wave) / MEL_SAMPLE_RATE,
                                                   'results': rows}, ensure_ascii=False, indent=2) + '\n')
     return 0

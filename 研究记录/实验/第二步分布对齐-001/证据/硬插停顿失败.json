@@ -1,0 +1,50 @@
+{
+  "cut_diagnostics": [
+    {
+      "cut_s": 1.76,
+      "energy_db": -32.3,
+      "best_s": 1.78,
+      "best_energy_db": -40.5,
+      "offset_ms": 20.0
+    },
+    {
+      "cut_s": 2.54,
+      "energy_db": -27.3,
+      "best_s": 2.44,
+      "best_energy_db": -31.0,
+      "offset_ms": -100.0
+    },
+    {
+      "cut_s": 4.04,
+      "energy_db": -32.6,
+      "best_s": 4.06,
+      "best_energy_db": -41.4,
+      "offset_ms": 20.0
+    },
+    {
+      "cut_s": 4.68,
+      "energy_db": -22.5,
+      "best_s": 4.64,
+      "best_energy_db": -31.6,
+      "offset_ms": -40.0
+    },
+    {
+      "cut_s": 4.98,
+      "energy_db": -60.8,
+      "best_s": 4.97,
+      "best_energy_db": -61.3,
+      "offset_ms": -10.0
+    }
+  ],
+  "token_pause_asr": [
+    {
+      "name": "b-token-origpauses-speed1.25",
+      "asr": "但是我梦到食堂人特别多，特别脏兮，那种感觉特别真实，特真实，是啊，好明显的焦虑是吗？"
+    },
+    {
+      "name": "b-token-origpauses-speed1.3",
+      "asr": "但是我梦到食堂人特别多，特别脏兮兮，那种感觉特别真实，特真实，是啊，好明显的焦虑是吗？"
+    }
+  ],
+  "conclusion": "硬插停顿会把“特别拥挤”切坏；后插停顿停止。"
+}
