@@ -1,0 +1,82 @@
+[
+  {
+    "word": "拥挤",
+    "tokens": [
+      "yong1",
+      "ji3"
+    ],
+    "seconds": 0.64,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/拥挤.wav"
+  },
+  {
+    "word": "真实",
+    "tokens": [
+      "zhen1",
+      "shi2"
+    ],
+    "seconds": 0.523,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/真实.wav"
+  },
+  {
+    "word": "特别真实",
+    "tokens": [
+      "te4",
+      "bie2",
+      "zhen1",
+      "shi2"
+    ],
+    "seconds": 0.896,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/特别真实.wav"
+  },
+  {
+    "word": "特真实",
+    "tokens": [
+      "te4",
+      "zhen1",
+      "shi2"
+    ],
+    "seconds": 0.821,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/特真实.wav"
+  },
+  {
+    "word": "特别多",
+    "tokens": [
+      "te4",
+      "bie2",
+      "duo1"
+    ],
+    "seconds": 0.757,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/特别多.wav"
+  },
+  {
+    "word": "人特别多",
+    "tokens": [
+      "ren2",
+      "te4",
+      "bie2",
+      "duo1"
+    ],
+    "seconds": 0.917,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/人特别多.wav"
+  },
+  {
+    "word": "真实感",
+    "tokens": [
+      "zhen1",
+      "shi2",
+      "gan3"
+    ],
+    "seconds": 0.757,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/真实感.wav"
+  },
+  {
+    "word": "拥挤感",
+    "tokens": [
+      "yong1",
+      "ji3",
+      "gan3"
+    ],
+    "seconds": 0.939,
+    "path": "/data/wsl/语音信息合成/实验/第二步时长续训-T32-001/word-probe/拥挤感.wav"
+  }
+]
