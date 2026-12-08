@@ -1,0 +1,141 @@
+{
+  "checkpoint_sha256": "06d4f63fe9d8ffd564d4b41e7f5541bacc6c2e473cc9ddd72ec7449dbaf561ff",
+  "cache_sha256": "ac944301a089c03003c7b5ddb79a51c7cf471671d3e614e8e07a611cd4f4bdcf",
+  "step": 2000,
+  "config": {
+    "vocab_size": 1100,
+    "width": 192,
+    "blocks": 6,
+    "acoustic_dim": 768,
+    "field_width": 768,
+    "delta_weight": 2.0,
+    "var_weight": 0.3
+  },
+  "data_sha256": "ac944301a089c03003c7b5ddb79a51c7cf471671d3e614e8e07a611cd4f4bdcf",
+  "status": "completed",
+  "split": "development",
+  "question_sha256": "2d77d4a04e6ed0919f086f84579479bdc31bc8d9ccf076a3ce1d5de860234344",
+  "evaluator_sha256": "ad0912db3b08c58f8f98f810a8f0363626d62030ebced98630b6c8dfc9747424",
+  "seconds": 202.25568198319525,
+  "speaker_cosine_median": 0.7270611524581909,
+  "pause_metrics": {
+    "n": 33,
+    "pause_count_median": 1.0,
+    "pause_ratio_median": 0.1166077738515901,
+    "longest_pause_s_median": 0.32
+  },
+  "aggregates": {
+    "short": {
+      "n": 24,
+      "edits": 6,
+      "chars": 359,
+      "rejected": 0,
+      "unknown_cases": 0,
+      "frame_limit": 0
+    },
+    "swap": {
+      "n": 24,
+      "edits": 7,
+      "chars": 240,
+      "rejected": 0,
+      "unknown_cases": 0,
+      "frame_limit": 0
+    },
+    "long": {
+      "n": 8,
+      "edits": 96,
+      "chars": 582,
+      "rejected": 1,
+      "unknown_cases": 1,
+      "frame_limit": 0
+    },
+    "swap_pairs": {
+      "dev-swap-01": false,
+      "dev-swap-02": true,
+      "dev-swap-03": true,
+      "dev-swap-04": true,
+      "dev-swap-05": true,
+      "dev-swap-06": true,
+      "dev-swap-07": true,
+      "dev-swap-08": true,
+      "dev-swap-09": true,
+      "dev-swap-10": true,
+      "dev-swap-11": true,
+      "dev-swap-12": true
+    },
+    "long_flags": {
+      "dev-long-01": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-02": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-03": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-04": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-05": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-06": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-07": {
+        "missing": [],
+        "repeat": [],
+        "tail": false,
+        "rejected": null
+      },
+      "dev-long-08": {
+        "missing": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "repeat": [],
+        "tail": true,
+        "rejected": "unsupported_text"
+      }
+    },
+    "dev9": {
+      "n": 9,
+      "edits": 8,
+      "chars": 148,
+      "rejected": 0
+    },
+    "original_swap": {
+      "n": 8,
+      "edits": 5,
+      "chars": 130,
+      "rejected": 0
+    },
+    "original_swap_pairs": {
+      "0001": true,
+      "0003": true,
+      "0004": true,
+      "0009": true
+    }
+  },
+  "scope": "text only development; sealed questions not read; machine flags are not human listening"
+}

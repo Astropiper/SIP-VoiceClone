@@ -1,0 +1,35 @@
+{
+  "parent": {
+    "short": 8,
+    "swap": 5,
+    "long": 94,
+    "dev9": 7,
+    "speaker": 0.7365,
+    "pause_count_median": 0.0,
+    "pause_ratio_median": 0.0,
+    "long_sentence_seconds": 6.6027,
+    "long_sentence_pauses": 1
+  },
+  "punct-2000": {
+    "short": 6,
+    "swap": 7,
+    "long": 96,
+    "dev9": 8,
+    "speaker": 0.7271,
+    "pause_count_median": 1.0,
+    "pause_ratio_median": 0.1166,
+    "long_sentence_seconds": 7.16,
+    "long_sentence_pauses": 5
+  },
+  "punct-4000": {
+    "short": 7,
+    "swap": 5,
+    "long": 95,
+    "dev9": 10,
+    "speaker": 0.7269,
+    "pause_count_median": 1.0,
+    "pause_ratio_median": 0.1169,
+    "long_sentence_seconds": 7.16,
+    "long_sentence_pauses": 3
+  }
+}

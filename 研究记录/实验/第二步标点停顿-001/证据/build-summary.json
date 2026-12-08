@@ -1,0 +1,27 @@
+{
+  "source_expanded_sha256": "ba174791314430ba27a86f6156edc5345f02b0cc313e6d476973ff5fcb738d49",
+  "source_aligned_sha256": "e6e13432f0e5cff7f8096d37b29e389f7e9ac268a94b0aaf61428ebe520c5850",
+  "old_rows": 1448,
+  "new_rows": 6493,
+  "rebuilt_new_rows": 6268,
+  "kept_original_new_rows": 225,
+  "old_vocab": 1094,
+  "vocab": 1100,
+  "punctuation_types": 6,
+  "punctuation_counts": {
+    "!": 674,
+    ",": 8980,
+    ".": 6948,
+    ":": 9,
+    ";": 12,
+    "?": 2525
+  },
+  "rejections": {
+    "text_not_clean": 208,
+    "zero_span": 17
+  },
+  "rebuild_rule": "punctuation keeps its own token; the MFA gap around it is its duration; rows that cannot map cleanly keep original tokens",
+  "punct_sha256": "ac944301a089c03003c7b5ddb79a51c7cf471671d3e614e8e07a611cd4f4bdcf",
+  "rows": 7941,
+  "frames": 2662296
+}
