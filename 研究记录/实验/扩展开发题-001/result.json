@@ -1,0 +1,123 @@
+{
+ "task": "frozen dev3 replication check: 4k frame-difference-loss arm vs 4k Mel-only arm vs frozen parent",
+ "cases_file": "/data/wsl/语音信息合成/实验/蒸馏还原短试-001/dev.jsonl",
+ "cases_sha256": "c5d11128afbe662a33d0605b38d27a83a49685cec9aed3a4c460a6e1b9b5c08f",
+ "checkpoints": {
+  "frozen": {
+   "path": "实验/层与还原对照-001/runs/wide/last.pt",
+   "sha256": "e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed",
+   "encoder_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8"
+  },
+  "mel_4k": {
+   "path": "实验/损失对照-STFT-001/run-001/mel/last.pt",
+   "sha256": "44c7f82107e694f92409be3502e322f6f8915f5ad60f4f27984fdea4497cac82",
+   "encoder_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8"
+  },
+  "delta_4k": {
+   "path": "实验/损失对照-帧差-001/run-001/delta/last.pt",
+   "sha256": "7485670a544af93eb37e15c71cde4125e46ac6644e8e0b8bfd857bc3924cf676",
+   "encoder_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8"
+  }
+ },
+ "lag_frames": 2,
+ "cases": [
+  {
+   "label": "frozen",
+   "per_case": [
+    {
+     "case": "7d08714c8595",
+     "duration_s": 11.899,
+     "mel_l1": 0.431325736462426,
+     "mel_l1_active": 0.45179798439557256,
+     "quiet_log_energy_bias": -0.15218426240014424,
+     "band_delta_mag_ratio_high": 0.8017458306625868,
+     "band_delta_mag_ratio_mid": 0.7974335025725806,
+     "band_delta_mag_ratio_low": 0.8334665900564788,
+     "n": 718,
+     "cos_mean": 0.6892310986551172,
+     "cos_median": 0.7124431578990129,
+     "mag_ratio": 0.76605907860663,
+     "pearson": 0.7448066829022126,
+     "r2_centred": 0.5510986380049154
+    }
+   ]
+  },
+  {
+   "label": "mel_4k",
+   "per_case": [
+    {
+     "case": "7d08714c8595",
+     "duration_s": 11.899,
+     "mel_l1": 0.4312229680724674,
+     "mel_l1_active": 0.45131837239326966,
+     "quiet_log_energy_bias": -0.15873770653480998,
+     "band_delta_mag_ratio_high": 0.8033430542493321,
+     "band_delta_mag_ratio_mid": 0.8009344999279018,
+     "band_delta_mag_ratio_low": 0.8322417576267316,
+     "n": 718,
+     "cos_mean": 0.6878918240794054,
+     "cos_median": 0.7139786390572654,
+     "mag_ratio": 0.7660132571307937,
+     "pearson": 0.7438254046947049,
+     "r2_centred": 0.5495659781021403
+    }
+   ]
+  },
+  {
+   "label": "delta_4k",
+   "per_case": [
+    {
+     "case": "7d08714c8595",
+     "duration_s": 11.899,
+     "mel_l1": 0.43003632856929314,
+     "mel_l1_active": 0.44964467361158533,
+     "quiet_log_energy_bias": -0.16291833740870948,
+     "band_delta_mag_ratio_high": 0.7993392967722726,
+     "band_delta_mag_ratio_mid": 0.8019988733030524,
+     "band_delta_mag_ratio_low": 0.8264538529910349,
+     "n": 718,
+     "cos_mean": 0.6916762792796726,
+     "cos_median": 0.7181534025246459,
+     "mag_ratio": 0.7618578908359612,
+     "pearson": 0.7469332537287817,
+     "r2_centred": 0.5548757065830852
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "frozen": {
+   "mel_l1_mean": 0.431325736462426,
+   "mel_l1_active_mean": 0.45179798439557256,
+   "cos_mean": 0.6892310986551172,
+   "mag_ratio_mean": 0.76605907860663,
+   "r2_centred_mean": 0.5510986380049154,
+   "high_delta_mag_ratio_mean": 0.8017458306625868,
+   "mid_delta_mag_ratio_mean": 0.7974335025725806,
+   "low_delta_mag_ratio_mean": 0.8334665900564788,
+   "quiet_log_energy_bias_mean": -0.15218426240014424
+  },
+  "mel_4k": {
+   "mel_l1_mean": 0.4312229680724674,
+   "mel_l1_active_mean": 0.45131837239326966,
+   "cos_mean": 0.6878918240794054,
+   "mag_ratio_mean": 0.7660132571307937,
+   "r2_centred_mean": 0.5495659781021403,
+   "high_delta_mag_ratio_mean": 0.8033430542493321,
+   "mid_delta_mag_ratio_mean": 0.8009344999279018,
+   "low_delta_mag_ratio_mean": 0.8322417576267316,
+   "quiet_log_energy_bias_mean": -0.15873770653480998
+  },
+  "delta_4k": {
+   "mel_l1_mean": 0.43003632856929314,
+   "mel_l1_active_mean": 0.44964467361158533,
+   "cos_mean": 0.6916762792796726,
+   "mag_ratio_mean": 0.7618578908359612,
+   "r2_centred_mean": 0.5548757065830852,
+   "high_delta_mag_ratio_mean": 0.7993392967722726,
+   "mid_delta_mag_ratio_mean": 0.8019988733030524,
+   "low_delta_mag_ratio_mean": 0.8264538529910349,
+   "quiet_log_energy_bias_mean": -0.16291833740870948
+  }
+ }
+}

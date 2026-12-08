@@ -1,0 +1,119 @@
+{
+  "counts": {
+    "mfa": {
+      "train": {
+        "usable": 23,
+        "total": 24,
+        "zero_raw": 0,
+        "unmatched_by_identity": 0,
+        "unknown_characters": 1,
+        "frame_failures": 0,
+        "all_reasons": {
+          "mfa_out_of_dictionary": 1
+        }
+      },
+      "dev": {
+        "usable": 9,
+        "total": 9,
+        "zero_raw": 0,
+        "unmatched_by_identity": 0,
+        "unknown_characters": 0,
+        "frame_failures": 0,
+        "all_reasons": {}
+      }
+    },
+    "charsiu": {
+      "train": {
+        "usable": 8,
+        "total": 24,
+        "zero_raw": 0,
+        "unmatched_by_identity": 0,
+        "unknown_characters": 0,
+        "frame_failures": 15,
+        "all_reasons": {
+          "no_frame_for_character": 15,
+          "bad_duration": 1
+        }
+      },
+      "dev": {
+        "usable": 7,
+        "total": 9,
+        "zero_raw": 0,
+        "unmatched_by_identity": 0,
+        "unknown_characters": 0,
+        "frame_failures": 2,
+        "all_reasons": {
+          "no_frame_for_character": 2
+        }
+      }
+    }
+  },
+  "paired_clips": {
+    "train": 8,
+    "dev": 7
+  },
+  "paired_unsigned_gap_not_accuracy": {
+    "start": {
+      "n": 261,
+      "median_ms": 40.0,
+      "p90_ms": 100.0,
+      "max_ms": 1440.0
+    },
+    "end": {
+      "n": 261,
+      "median_ms": 40.0,
+      "p90_ms": 100.0,
+      "max_ms": 1440.0
+    }
+  },
+  "extremes": {
+    "start": {
+      "id": "dev-02",
+      "character_position_1based": 14,
+      "gap_ms": 1440.0,
+      "mfa_s": 3.53,
+      "charsiu_s": 4.97
+    },
+    "end": {
+      "id": "dev-02",
+      "character_position_1based": 13,
+      "gap_ms": 1440.0,
+      "mfa_s": 3.53,
+      "charsiu_s": 4.97
+    }
+  },
+  "shift": {
+    "mfa": {
+      "historical_policy": 8,
+      "n": 8,
+      "same_first_8": 7,
+      "same_first_8_measured": 7,
+      "first_8_usable_for_both": 8,
+      "all_measured": 23,
+      "all_within": 23,
+      "automatic_gate": true
+    },
+    "charsiu": {
+      "historical_policy": 8,
+      "n": 8,
+      "same_first_8": 7,
+      "same_first_8_measured": 7,
+      "first_8_usable_for_both": 8,
+      "all_measured": 23,
+      "all_within": 23,
+      "automatic_gate": false
+    }
+  },
+  "common_shift_ids": [
+    "train-03",
+    "train-05",
+    "train-07",
+    "train-10",
+    "train-18",
+    "train-19",
+    "train-20",
+    "train-23"
+  ],
+  "human_reference_used": false,
+  "fixed_cases_sha256": "44cef26cfdbc6298fff9f77e349bb2e12d7a0a21331174a3f31a9373adb4d53c"
+}

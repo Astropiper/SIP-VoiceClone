@@ -1,0 +1,82 @@
+{
+ "task": "Check for additional unsealed recordings isolated from training scenes and test whether the 4k frame-difference arm's small direction gain repeats.",
+ "mode": "read-only inventory plus CPU scoring; no training, no GPU, no sealed audio, no production-code change",
+ "generated_utc": "2026-12-05",
+ "candidate": {
+  "manifest": "/data/wsl/语音信息合成/实验/蒸馏还原短试-001/dev.jsonl",
+  "manifest_sha256": "c5d11128afbe662a33d0605b38d27a83a49685cec9aed3a4c460a6e1b9b5c08f",
+  "segment_id": "7d08714c8595d9c3",
+  "audio": "/data/wsl/语音信息合成/实验/蒸馏还原短试-001/dev-audio/7d08714c8595d9c3.flac",
+  "audio_sha256": "5f07215b1838800c174912d77c8af46568373c6d1bc617bf6759776e12752258",
+  "pcm_sha256": "0ed5a1861045917a82ffcd8a9f336eddaf1d82d290bcf3b56c1f7c3715de2e4d",
+  "duration_s": 11.899,
+  "source_scene": "2026年07月12日14点场",
+  "isolation": {
+   "train_rows_checked": 20304,
+   "nine_case_rows_checked": 9,
+   "scene_overlap": false,
+   "segment_id_overlap": false,
+   "pcm_overlap": false,
+   "audit_status": "frozen",
+   "sealed_audio_opened": false,
+   "gpu_used": false,
+   "machine_legal": true,
+   "aed_music_or_singing_frames_ge_0_5": 0,
+   "human_transcript": false
+  }
+ },
+ "inventory": {
+  "additional_frozen_multi_session_set_found": false,
+  "reason": "Only one new frozen segment exists; the other already-written FLACs are AED music/singing detections or old dev/training material, and the two registered untrained sessions have no audio on the server.",
+  "excluded_paths": [
+   "封存场 2026年07月31日21点场 / r003.mp3",
+   "AED detected music/singing clips in case-audio/",
+   "r001 old dev clips already used for encoder validation",
+   "training-manifest clips"
+  ]
+ },
+ "scores": {
+  "nine_cases": {
+   "frozen": {"cos": 0.7111, "mag_ratio": 0.7833, "r2": 0.5937, "high_delta_ratio": 0.8405, "mel_l1": 0.5964},
+   "mel_4k": {"cos": 0.7128, "mag_ratio": 0.7834, "r2": 0.5963, "high_delta_ratio": 0.8413, "mel_l1": 0.5961},
+   "delta_4k": {"cos": 0.7168, "mag_ratio": 0.7773, "r2": 0.6021, "high_delta_ratio": 0.8322, "mel_l1": 0.5960},
+   "delta_minus_frozen": {"cos": 0.0058, "mag_ratio": -0.0059, "r2": 0.0084, "high_delta_ratio": -0.0084, "mel_l1": -0.0004},
+   "delta_minus_mel": {"cos": 0.0040, "mag_ratio": -0.0061, "r2": 0.0058, "high_delta_ratio": -0.0091, "mel_l1": -0.0002}
+  },
+  "dev3": {
+   "frozen": {"cos": 0.6892, "mag_ratio": 0.7661, "r2": 0.5511, "high_delta_ratio": 0.8017, "mel_l1": 0.4313},
+   "mel_4k": {"cos": 0.6879, "mag_ratio": 0.7660, "r2": 0.5496, "high_delta_ratio": 0.8033, "mel_l1": 0.4312},
+   "delta_4k": {"cos": 0.6917, "mag_ratio": 0.7619, "r2": 0.5549, "high_delta_ratio": 0.7993, "mel_l1": 0.4300},
+   "delta_minus_frozen": {"cos": 0.0024, "mag_ratio": -0.0042, "r2": 0.0038, "high_delta_ratio": -0.0024, "mel_l1": -0.0013},
+   "delta_minus_mel": {"cos": 0.0038, "mag_ratio": -0.0042, "r2": 0.0053, "high_delta_ratio": -0.0040, "mel_l1": -0.0012}
+  }
+ },
+ "decision": {
+  "repeats": true,
+  "direction_gain_repeats": true,
+  "magnitude_loss_repeats": true,
+  "candidate_promoted": false,
+  "keep": "frozen 256-wide layer-12 update-24000 parent",
+  "reason": "The small cos/R2 gain repeats on the additional frozen dev3 segment, but the magnitude and high-frequency regressions repeat too; there is no ASR/speaker recheck and the sample is only one 11.899 s segment.",
+  "next_requires_new_authorization": "Amplitude-preserving frame-difference loss or another single-factor design; do not scale the current frame-difference L1 recipe."
+ },
+ "evidence": {
+  "server": [
+   "/data/wsl/语音信息合成/实验/扩展开发题-001/result.json",
+   "/data/wsl/语音信息合成/实验/扩展开发题-001/score_extra.py",
+   "/data/wsl/语音信息合成/实验/蒸馏还原短试-001/dev-audit.json",
+   "/data/wsl/语音信息合成/实验/损失对照-帧差-001/run-001/delta-score-last.json"
+  ],
+  "local": [
+   "研究记录/实验/扩展开发题-001/result.json",
+   "研究记录/实验/扩展开发题-001/score_extra.py",
+   "研究记录/实验/扩展开发题-001/结论.md"
+  ]
+ },
+ "limitations": [
+  "One additional frozen dev segment, 11.899 s; not a final acceptance set.",
+  "dev3 transcript is machine-only and has not been human-verified.",
+  "No ASR/speaker recheck in this round by user instruction.",
+  "Objective proxies do not replace blind listening."
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "task": "G1: second-stage text-to-HuBERT-feature interface check",
+ "mode": "static code and checkpoint inspection only; no training, no code change",
+ "status": "not_wired_for_production",
+ "checked_utc": "2026-12-05",
+ "server_root": "/data/wsl/语音信息合成",
+ "production_code": "程序/SIP-VoiceClone/tts",
+ "findings": [
+  {
+   "id": "cli_text_missing_hubert",
+   "file": "程序/SIP-VoiceClone/tts/__main__.py",
+   "lines": "92-98",
+   "fact": "Only the train-mel parser exposes --hubert-model-dir. train-text exposes --encoder-checkpoint, --generation-samples and --max-frames, but not --hubert-model-dir.",
+   "impact": "The production train-text entry cannot select the fixed HuBERT feature source from the CLI."
+  },
+  {
+   "id": "text_branch_requires_pretrain_encoder",
+   "file": "程序/SIP-VoiceClone/tts/train.py",
+   "lines": "261-262",
+   "fact": "The TEXT branch starts with load_frozen_encoder(args.encoder_checkpoint, device) unconditionally. The HuBERT branch (hubert_dir = getattr(args, 'hubert_model_dir', None)) is at lines 307-324, after the TEXT branch has already returned.",
+   "impact": "Even if --hubert-model-dir were accepted for TEXT, the branch would not use it; the text model still requires a pretrain encoder checkpoint."
+  },
+  {
+   "id": "synthesize_rejects_hubert_decoder",
+   "file": "程序/SIP-VoiceClone/tts/__main__.py",
+   "lines": "299-307",
+   "fact": "_synthesize loads the Mel decoder, and if is_hubert_content_id(encoder_id) is true it raises ValueError: 'This Mel checkpoint was trained on the fixed HuBERT encoder; text training with that encoder is out of scope.'",
+   "impact": "A direct-HuBERT Mel checkpoint cannot be used by the production synthesize path at all."
+  },
+  {
+   "id": "acoustic_dim_is_derived",
+   "file": "程序/SIP-VoiceClone/tts/train.py",
+   "lines": "315-316",
+   "fact": "In the HuBERT branch, acoustic_dim = encoder.dim (768) and the text/Mel configs derive from it. TextModelConfig itself defaults acoustic_dim to 256 but is overridden from the encoder.",
+   "impact": "The 768-d text-to-feature head is structurally supported; the blocker is branch selection, not tensor width."
+  },
+  {
+   "id": "checkpoint_metadata_partial",
+   "file": "实验/层与还原对照-001/runs/wide/last.pt",
+   "lines": "checkpoint keys",
+   "fact": "The wide/middle Mel checkpoints store feature_layer (12 or 6), feature_id, encoder_sha256 and model_config.acoustic_dim=768. They do not store first_frame_seconds or frame_step_seconds.",
+   "impact": "A production synthesize path can validate encoder/layer/dim, but the frame origin/step must be taken from the pinned HuBERT constants or added to the checkpoint contract."
+  },
+  {
+   "id": "trial_contract_is_not_production",
+   "file": "实验/第二步开发试跑-YxdwIB/trial.py",
+   "lines": "120-132, 221-300",
+   "fact": "The one-step smoke implements an explicit feature-pair contract (encoder_id, layer, dim, first_frame_seconds, frame_step_seconds, decoder_sha256) and reports 9 deliberate mismatch rejections. It uses a private trial.py and does not modify the production parser or synthesize path.",
+   "impact": "The contract design is proven as a test harness, not integrated into the normal CLI. It cannot be cited as evidence that production ② reads new text correctly."
+  }
+ ],
+ "minimum_changes_for_a_formal_2_smoke": [
+  "Add --hubert-model-dir to the train-text parser and route it into the TEXT branch before the unconditional load_frozen_encoder call.",
+  "In the TEXT branch, select HuBERT when hubert_model_dir is given: encoder_id=content_id, acoustic_dim=768, first_frame_seconds=199.5/16000, frame_step_seconds=320/16000; store these in the text checkpoint.",
+  "Replace the unconditional HuBERT rejection in _synthesize with a direct-path branch that validates encoder_id, feature_layer=12, acoustic_dim=768, frame origin/step and decoder SHA-256, then calls the 768-d Mel decoder.",
+  "Keep the existing mel-only and pretrain-encoder paths unchanged; do not mix a distilled-encoder text model with a direct-HuBERT Mel decoder.",
+  "Run a 1-step smoke that saves and reloads, then a known-original-feature check before any text-only generation claim."
+ ],
+ "boundaries": [
+  "This report does not start or authorize training.",
+  "It does not claim the 1-step smoke reads text correctly; the prior result was status=connected_only, hit_limit=true, 7/10 input units uncovered.",
+  "Formal ② still depends on ③ release and a separate training authorization."
+ ]
+}

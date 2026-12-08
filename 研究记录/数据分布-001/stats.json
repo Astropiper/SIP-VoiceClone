@@ -1,0 +1,465 @@
+{
+  "train": {
+    "label": "train",
+    "clips": 20304,
+    "total_seconds": 145310.061,
+    "total_hours": 40.364,
+    "duration_s": {
+      "mean": 7.157,
+      "min": 1.204,
+      "p1": 1.585,
+      "p5": 2.371,
+      "p10": 3.077,
+      "p25": 4.699,
+      "median": 7.252,
+      "p75": 9.748,
+      "p90": 11.085,
+      "p95": 11.549,
+      "p99": 11.912,
+      "max": 11.999
+    },
+    "chars": {
+      "total": 810568,
+      "mean": 39.92,
+      "median": 40.0,
+      "p90": 62.0,
+      "p99": 74.0,
+      "max": 498
+    },
+    "chars_nopunct": {
+      "total": 702629,
+      "mean": 34.61,
+      "median": 34.0,
+      "p90": 54.0,
+      "p99": 66.0,
+      "max": 495
+    },
+    "chars_per_second": 5.578,
+    "histogram": [
+      {
+        "bin": "<1s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "1–2s",
+        "clips": 573,
+        "clip_share": 0.0282,
+        "seconds": 952.1,
+        "duration_share": 0.0066
+      },
+      {
+        "bin": "2–3s",
+        "clips": 1346,
+        "clip_share": 0.0663,
+        "seconds": 3404.4,
+        "duration_share": 0.0234
+      },
+      {
+        "bin": "3–5s",
+        "clips": 3801,
+        "clip_share": 0.1872,
+        "seconds": 15434.7,
+        "duration_share": 0.1062
+      },
+      {
+        "bin": "5–8s",
+        "clips": 5912,
+        "clip_share": 0.2912,
+        "seconds": 38389.4,
+        "duration_share": 0.2642
+      },
+      {
+        "bin": "8–12s",
+        "clips": 8672,
+        "clip_share": 0.4271,
+        "seconds": 87129.4,
+        "duration_share": 0.5996
+      },
+      {
+        "bin": "12–20s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "≥20s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      }
+    ]
+  },
+  "dev": {
+    "label": "valid",
+    "clips": 2,
+    "total_seconds": 11.651,
+    "total_hours": 0.003,
+    "duration_s": {
+      "mean": 5.825,
+      "min": 0.772,
+      "p1": 0.873,
+      "p5": 1.277,
+      "p10": 1.783,
+      "p25": 3.299,
+      "median": 5.825,
+      "p75": 8.352,
+      "p90": 9.868,
+      "p95": 10.374,
+      "p99": 10.778,
+      "max": 10.879
+    },
+    "chars": null,
+    "chars_nopunct": null,
+    "chars_per_second": null,
+    "histogram": [
+      {
+        "bin": "<1s",
+        "clips": 1,
+        "clip_share": 0.5,
+        "seconds": 0.8,
+        "duration_share": 0.0663
+      },
+      {
+        "bin": "1–2s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "2–3s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "3–5s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "5–8s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "8–12s",
+        "clips": 1,
+        "clip_share": 0.5,
+        "seconds": 10.9,
+        "duration_share": 0.9337
+      },
+      {
+        "bin": "12–20s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "≥20s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      }
+    ]
+  },
+  "eval": {
+    "label": "eval",
+    "clips": 9,
+    "total_seconds": 33.391,
+    "total_hours": 0.009,
+    "duration_s": {
+      "mean": 3.71,
+      "min": 1.473,
+      "p1": 1.485,
+      "p5": 1.534,
+      "p10": 1.595,
+      "p25": 1.796,
+      "median": 2.207,
+      "p75": 3.999,
+      "p90": 6.5,
+      "p95": 8.843,
+      "p99": 10.717,
+      "max": 11.186
+    },
+    "chars": {
+      "total": 169,
+      "mean": 18.78,
+      "median": 14.0,
+      "p90": 34.6,
+      "p99": 40.36,
+      "max": 41
+    },
+    "chars_nopunct": {
+      "total": 148,
+      "mean": 16.44,
+      "median": 12.0,
+      "p90": 31.0,
+      "p99": 34.6,
+      "max": 35
+    },
+    "chars_per_second": 5.061,
+    "histogram": [
+      {
+        "bin": "<1s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "1–2s",
+        "clips": 3,
+        "clip_share": 0.3333,
+        "seconds": 4.9,
+        "duration_share": 0.1466
+      },
+      {
+        "bin": "2–3s",
+        "clips": 2,
+        "clip_share": 0.2222,
+        "seconds": 4.3,
+        "duration_share": 0.1301
+      },
+      {
+        "bin": "3–5s",
+        "clips": 2,
+        "clip_share": 0.2222,
+        "seconds": 7.6,
+        "duration_share": 0.2288
+      },
+      {
+        "bin": "5–8s",
+        "clips": 1,
+        "clip_share": 0.1111,
+        "seconds": 5.3,
+        "duration_share": 0.1596
+      },
+      {
+        "bin": "8–12s",
+        "clips": 1,
+        "clip_share": 0.1111,
+        "seconds": 11.2,
+        "duration_share": 0.335
+      },
+      {
+        "bin": "12–20s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      },
+      {
+        "bin": "≥20s",
+        "clips": 0,
+        "clip_share": 0.0,
+        "seconds": 0,
+        "duration_share": 0.0
+      }
+    ]
+  },
+  "train_sessions": {
+    "sessions": 773,
+    "clips_per_session": {
+      "min": 1,
+      "median": 22.0,
+      "p90": 55.0,
+      "max": 124,
+      "mean": 26.3
+    },
+    "seconds_per_session": {
+      "min": 2.0,
+      "median": 147.8,
+      "p90": 381.9,
+      "max": 1121.9,
+      "mean": 188.0
+    },
+    "top10_by_seconds": [
+      {
+        "source": "2024年07月10日18点场",
+        "clips": 118,
+        "seconds": 1121.9
+      },
+      {
+        "source": "2026年08月02日22点场",
+        "clips": 124,
+        "seconds": 1078.2
+      },
+      {
+        "source": "2025年07月06日20点场",
+        "clips": 99,
+        "seconds": 961.1
+      },
+      {
+        "source": "2025年02月05日18点场",
+        "clips": 85,
+        "seconds": 835.5
+      },
+      {
+        "source": "2026年08月03日23点场",
+        "clips": 85,
+        "seconds": 791.0
+      },
+      {
+        "source": "2026年01月26日11点场",
+        "clips": 99,
+        "seconds": 743.5
+      },
+      {
+        "source": "2025年02月17日21点场",
+        "clips": 81,
+        "seconds": 731.4
+      },
+      {
+        "source": "2025年03月02日19点场",
+        "clips": 90,
+        "seconds": 720.1
+      },
+      {
+        "source": "2024年06月28日18点场",
+        "clips": 91,
+        "seconds": 714.2
+      },
+      {
+        "source": "2025年03月22日19点场",
+        "clips": 92,
+        "seconds": 660.6
+      }
+    ]
+  },
+  "train_years": [
+    {
+      "year": "2024",
+      "clips": 7441,
+      "seconds": 53295.9,
+      "clip_share": 0.3665,
+      "duration_share": 0.3668
+    },
+    {
+      "year": "2025",
+      "clips": 7756,
+      "seconds": 54771.0,
+      "clip_share": 0.382,
+      "duration_share": 0.3769
+    },
+    {
+      "year": "2026",
+      "clips": 5107,
+      "seconds": 37243.2,
+      "clip_share": 0.2515,
+      "duration_share": 0.2563
+    }
+  ],
+  "music_evidence": {
+    "machine_not_detected": 20304
+  },
+  "unique_pcm_sha256": 20304,
+  "unique_audio_paths": 20304,
+  "dev_rows": [
+    {
+      "segment_id": "96cd4fa082e67c89",
+      "source": "2026年07月12日14点场",
+      "duration_s": 10.879,
+      "chars": 0,
+      "text": null,
+      "audio": "/data/wsl/语音信息合成/实验/首轮-001/无配乐还原-001/heldout/dev1.flac"
+    },
+    {
+      "segment_id": "84a6eba07f868c9d",
+      "source": "2026年07月12日14点场",
+      "duration_s": 0.772,
+      "chars": 0,
+      "text": null,
+      "audio": "/data/wsl/语音信息合成/实验/首轮-001/无配乐还原-001/heldout/dev2.flac"
+    }
+  ],
+  "eval_rows": [
+    {
+      "id": null,
+      "source": "2024年11月05日10点场",
+      "duration_s": 3.999,
+      "chars": 18,
+      "text": "然后呢?这班里面的一对情侣就纹身了。"
+    },
+    {
+      "id": null,
+      "source": "2024年11月10日15点场",
+      "duration_s": 11.186,
+      "chars": 41,
+      "text": "但是我梦到食堂人特别多,特别拥挤,那种感觉特别真实,特真实,啊,好明显的焦虑是吗?"
+    },
+    {
+      "id": null,
+      "source": "2024年11月10日15点场",
+      "duration_s": 5.328,
+      "chars": 33,
+      "text": "然后又作息乱七八糟的,谁能想到我白天居然能起得来床呢?我昨天可是。"
+    },
+    {
+      "id": null,
+      "source": "2024年12月07日14点场",
+      "duration_s": 1.473,
+      "chars": 10,
+      "text": "吓我一跳,什么声音?"
+    },
+    {
+      "id": null,
+      "source": "2024年12月07日14点场",
+      "duration_s": 3.641,
+      "chars": 17,
+      "text": "我一会儿差不多六点多我就下播了呢。"
+    },
+    {
+      "id": null,
+      "source": "2024年12月07日14点场",
+      "duration_s": 1.625,
+      "chars": 9,
+      "text": "送点那个人气票啊!"
+    },
+    {
+      "id": null,
+      "source": "2025年02月04日19点场",
+      "duration_s": 2.207,
+      "chars": 14,
+      "text": "很黑的地方,好像没有夜光啊。"
+    },
+    {
+      "id": null,
+      "source": "2025年02月04日19点场",
+      "duration_s": 2.136,
+      "chars": 14,
+      "text": "忘,好像忘记荧光是什么样的。"
+    },
+    {
+      "id": null,
+      "source": "2025年02月04日19点场",
+      "duration_s": 1.796,
+      "chars": 13,
+      "text": "那没事,校友是八月才去吗?"
+    }
+  ],
+  "overlap": {
+    "train_dev_pcm": 0,
+    "train_eval_pcm": 0,
+    "train_dev_sessions": 0,
+    "train_eval_sessions": 0
+  },
+  "ratios": {
+    "clips_train_vs_dev": "20304:2",
+    "clips_train_vs_eval": "20304:9",
+    "duration_train_vs_dev": "145310.1:11.7",
+    "duration_train_vs_eval": "145310.1:33.4"
+  }
+}

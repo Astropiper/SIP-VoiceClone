@@ -1,0 +1,25 @@
+{
+ "revealed_after_listening": true,
+ "amplitude": {
+  "0002": {
+   "A": "unchanged",
+   "B": "boosted"
+  },
+  "0009": {
+   "A": "boosted",
+   "B": "unchanged"
+  }
+ },
+ "timing": {
+  "0002": {
+   "A": "baseline",
+   "B": "shifted",
+   "C": "aligned"
+  },
+  "0009": {
+   "A": "aligned",
+   "B": "shifted",
+   "C": "baseline"
+  }
+ }
+}

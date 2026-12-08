@@ -1,0 +1,35 @@
+{
+ "status": "completed_and_revealed",
+ "checked_utc": "2026-12-05",
+ "policy": "Listening record was submitted before blind-key.json was read. Four judgments, one listener, confidence 3/5.",
+ "submitted_record": "20261205T000854963071Z",
+ "result_file": "听评结果.md",
+ "revealed_keys_file": "blind-keys-revealed.json",
+ "groups": {
+  "实验/短时起伏对照-qkYXiV": {
+   "purpose": "amplitude-only intervention: A/B, two segments (0002, 0009)",
+   "wavs": [
+    {"file": "实验/短时起伏对照-qkYXiV/0002-A.wav", "sha256": "65f32206ac7fdca280164bcb0f16918fd54f1cfaa2da66e3bd30d381a812a327", "seconds": 11.1787, "samplerate": 24000},
+    {"file": "实验/短时起伏对照-qkYXiV/0002-B.wav", "sha256": "836e7584e60e31093c85cfe0b697de56b3f1a1c59b905e15d133e075c0dcb119", "seconds": 11.1787, "samplerate": 24000},
+    {"file": "实验/短时起伏对照-qkYXiV/0009-A.wav", "sha256": "46c93d67f9c4b7546684fab17290ca9a4bffcfbe4b3fb68048f4d0df7e780f2d", "seconds": 1.7920, "samplerate": 24000},
+    {"file": "实验/短时起伏对照-qkYXiV/0009-B.wav", "sha256": "061898564bdd383d0aaa8af6d17c96c3ca088ac694fe797c28d66a1f488ba9e3", "seconds": 1.7920, "samplerate": 24000}
+   ],
+   "blind_key_present": true,
+   "listening_record_present": true
+  },
+  "实验/短时起伏时序对照-rrb6ro": {
+   "purpose": "timing intervention: A/B/C, two segments (0002, 0009)",
+   "wavs": [
+    {"file": "实验/短时起伏时序对照-rrb6ro/0002-A.wav", "sha256": "b84db5a49de83521704f8a598594a7d0f18026315485dbe11bf25f033a574e86", "seconds": 11.1787, "samplerate": 24000},
+    {"file": "实验/短时起伏时序对照-rrb6ro/0002-B.wav", "sha256": "78c7ed996710c60f1da90177f91fef8464424f1306ef6c8d83e931e40ae2eb49", "seconds": 11.1787, "samplerate": 24000},
+    {"file": "实验/短时起伏时序对照-rrb6ro/0002-C.wav", "sha256": "50d3949992738864d5744833a49d6f48c49a8239c8f2d9b1f79c2fd40a6ee1e1", "seconds": 11.1787, "samplerate": 24000},
+    {"file": "实验/短时起伏时序对照-rrb6ro/0009-A.wav", "sha256": "9512edc12b17c9a66c1af75a786646d890c8ebfaedc72bbc42023abd74618578", "seconds": 1.7920, "samplerate": 24000},
+    {"file": "实验/短时起伏时序对照-rrb6ro/0009-B.wav", "sha256": "0554d3db2799745b6e3b3284784fc9858391bdcd778df4412a4b5db93c7269e8", "seconds": 1.7920, "samplerate": 24000},
+    {"file": "实验/短时起伏时序对照-rrb6ro/0009-C.wav", "sha256": "d178ade4317a6599f3b08ba35d6407639fc7b1df5d605a52b777eca28177c8e2", "seconds": 1.7920, "samplerate": 24000}
+   ],
+   "blind_key_present": true,
+   "listening_record_present": true
+  }
+ },
+ "next": "Listening is complete and blind keys are revealed. Interpretation is in 听评结果.md; the page can stay up for re-listening, but further judgments are no longer blind."
+}

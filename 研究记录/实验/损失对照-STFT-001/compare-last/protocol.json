@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "experiment": "整句续练对照-001",
+  "created_at": "2026-12-05T00:46:07Z",
+  "root": "/data/wsl/语音信息合成",
+  "authorization_note": "parent authorized same-task evaluation; host CPU; no training",
+  "cases": {
+    "path": "/data/wsl/语音信息合成/实验/整句续练对照-001/cases.jsonl",
+    "sha256": "02f0fa2a31a03ba6f6314282a45508f4053234ecbf4835b9cdf78a2e57a46cc6",
+    "count": 9,
+    "ids": [
+      "0001-726e80be0c4b2ffa016891a058a6b240a403461fface6160bc6640d3ce094077",
+      "0002-97de8d08044ecfc68ae17c520382dee2a2f313df51aa7ee68019fbb1429d94fc",
+      "0003-13e5aaa38f64764cc04f893d98714052b5f89e47955724293830f48566460ab1",
+      "0004-6506494fb6a4fb197b49b647e54eaa07f2b34f33285defc9b9db4c112cb84b6b",
+      "0005-a657979fde1ff416f4bd4a794419c990bd66fa6e647d679b52cd008c06a66b28",
+      "0006-139aeb8ecaad1f025437a47675eb83cef224a28892e2b2c2a296abd30455deee",
+      "0007-873aeea8f42aa6e80fcfb89c92350d15fbcc5a8eab19e29ea33b6c3e96d46b55",
+      "0008-0f791374ce22e1b9511ba61e4e44399c2ce462fbbc7f7cd7557db6d95203dbec",
+      "0009-ff545317a103c22e0855d501d427afe2fedfa7fd95f06a38407978192134d443"
+    ],
+    "sources": [
+      "2024年11月05日10点场",
+      "2024年11月10日15点场",
+      "2024年12月07日14点场",
+      "2025年02月04日19点场"
+    ]
+  },
+  "decoders": {
+    "frozen_24000": {
+      "path": "/data/wsl/语音信息合成/实验/层与还原对照-001/runs/wide/last.pt",
+      "sha256": "e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed",
+      "stage": "train-mel",
+      "version": 1,
+      "update": 24000,
+      "split": null,
+      "loss": null,
+      "encoder_sha256": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+      "model_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "arms": [
+      {
+        "name": "mel-4k",
+        "path": "/data/wsl/语音信息合成/实验/损失对照-STFT-001/run-001/mel/last.pt",
+        "sha256": "44c7f82107e694f92409be3502e322f6f8915f5ad60f4f27984fdea4497cac82",
+        "stage": "train-mel",
+        "version": 1,
+        "update": 4000,
+        "split": null,
+        "loss": null,
+        "encoder_sha256": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+        "model_config": {
+          "acoustic_dim": 768,
+          "width": 256,
+          "layers": 4
+        }
+      },
+      {
+        "name": "stft-4k",
+        "path": "/data/wsl/语音信息合成/实验/损失对照-STFT-001/run-001/mel-stft/last.pt",
+        "sha256": "fd6b00ec5d6806d0dfa0905ea716f793c541397762a37f0ce49330930dd61dd9",
+        "stage": "train-mel",
+        "version": 1,
+        "update": 4000,
+        "split": null,
+        "loss": null,
+        "encoder_sha256": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+        "model_config": {
+          "acoustic_dim": 768,
+          "width": 256,
+          "layers": 4
+        }
+      }
+    ]
+  },
+  "models": {
+    "tts_src": "/data/wsl/语音信息合成/程序/SIP-VoiceClone",
+    "encoder": {
+      "path": "/data/wsl/语音信息合成/模型/chinese-hubert-base-fce03754",
+      "content_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8"
+    },
+    "vocoder": "charactr/vocos-mel-24khz (local cache/offline)",
+    "asr": {
+      "path": "/data/wsl/语音信息合成/模型/ASR-project-verified-001",
+      "pinned": "Qwen3-ASR-1.7B",
+      "manifest": null,
+      "allow_unpinned": false,
+      "file_count": 10,
+      "sha256": {
+        "chat_template.json": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff",
+        "config.json": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f",
+        "generation_config.json": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model-00001-of-00002.safetensors": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6",
+        "model-00002-of-00002.safetensors": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc",
+        "model.safetensors.index.json": "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60",
+        "preprocessor_config.json": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d",
+        "tokenizer_config.json": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "speaker": {
+      "path": "/data/wsl/语音信息合成/程序/UCAS-Speech-Dataset/models/campplus",
+      "configuration_sha256": "6f7acaf1e81ca121f4a3c71b6ddb66beec24350a3ef330e2c846f17829176a8f",
+      "template": "/data/wsl/语音信息合成/程序/UCAS-Speech-Dataset/说话声纹.json",
+      "template_sha256": "09cdc610abbe0f93ac1b7161d88e0675310a1ecf41959c56303ca1f4e85f80c7"
+    }
+  },
+  "policy": {
+    "tracks": [
+      "original",
+      "reference",
+      "frozen_24000",
+      "arm-mel-4k",
+      "arm-stft-4k"
+    ],
+    "frozen_step": 24000,
+    "selection": "none; every locked case and every arm is reported",
+    "quiet_frame_check": {
+      "absolute_dbfs": -45.0,
+      "percentile": 10.0,
+      "max_leak_db": 6.0,
+      "frame_ms": 20.0,
+      "hop_ms": 10.0
+    },
+    "asr": {
+      "device": "cpu",
+      "dtype": "float32",
+      "gpu_authorized": false,
+      "batch_size": 2,
+      "reference": "parent text when present, else ASR of the original"
+    },
+    "sealed_guard": {
+      "deny_sources": [
+        "2026年07月31日21点场",
+        "封存"
+      ],
+      "deny_path_substrings": [
+        "封存"
+      ],
+      "deny_basenames": [
+        "r003.mp3"
+      ]
+    },
+    "scene_requirement": {
+      "min_cases": 2,
+      "min_seconds": 1.0,
+      "min_reference_chars": 1
+    }
+  },
+  "code_sha256": {
+    "compare.py": "638df6efa911aa943899c787586be08428936db91f9caacf59b0db2f0f660f85",
+    "asr.py": "7c2db98ae23cf959aa9c850c55370c19046aa70ac410d88e0c65748b382869ba"
+  }
+}

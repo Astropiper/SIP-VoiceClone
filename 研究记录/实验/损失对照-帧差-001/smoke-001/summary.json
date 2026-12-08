@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "protocol": {
+    "command": "train_delta.py --parent-checkpoint /data/wsl/语音信息合成/实验/层与还原对照-001/runs/wide/last.pt --parent-update 24000 --expect-parent-sha256 e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed --encoder-dir /data/wsl/语音信息合成/模型/chinese-hubert-base-fce03754 --train-manifest /data/wsl/语音信息合成/实验/还原训练数据-机筛-002/full-train.jsonl --valid-manifest /data/wsl/语音信息合成/实验/首轮-001/无配乐还原-001/dev.jsonl --output-dir /data/wsl/语音信息合成/实验/损失对照-帧差-001/smoke-001 --device cuda --updates 1 --batch-size 2 --seed 24001 --lr 0.00005 --eval-every 500 --save-every 1000 --log-every 100",
+    "parent": {
+      "path": "/data/wsl/语音信息合成/实验/层与还原对照-001/runs/wide/last.pt",
+      "sha256": "e11ea519843d6339072b03046011fd57e8d7f77c7f62c9c081d0a01940beabed",
+      "update": 24000,
+      "stage": "train-mel",
+      "version": 1,
+      "encoder_sha256": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8",
+      "model_config": {
+        "acoustic_dim": 768,
+        "width": 256,
+        "layers": 4
+      }
+    },
+    "encoder": {
+      "directory": "/data/wsl/语音信息合成/模型/chinese-hubert-base-fce03754",
+      "content_id": "hubert:TencentGameMate/chinese-hubert-base@fce0375452b1dd6c080ac3248d423d4d037bc831:sha256:2fefccd26c2794a583b80f6f7210c721873cb7ebae2c1cde3baf9b27855e24d8"
+    },
+    "manifests": {
+      "train": {
+        "path": "/data/wsl/语音信息合成/实验/还原训练数据-机筛-002/full-train.jsonl",
+        "sha256": "015a95e6f143b517ff0aa2d3bb95c804b475690480dafb8a8c4c95e275d367bc",
+        "clips": 20304
+      },
+      "valid": {
+        "path": "/data/wsl/语音信息合成/实验/首轮-001/无配乐还原-001/dev.jsonl",
+        "sha256": "3d23812040f08d81a5a7f7c16729ab380487dfa9b60f767a769538d8e3ee8977",
+        "clips": 2
+      }
+    },
+    "recipe": {
+      "updates": 1,
+      "batch_size": 2,
+      "accumulate": 1,
+      "lr": 5e-05,
+      "weight_decay": 0.01,
+      "seed": 24001,
+      "manifest_sha256": [
+        "015a95e6f143b517ff0aa2d3bb95c804b475690480dafb8a8c4c95e275d367bc",
+        "3d23812040f08d81a5a7f7c16729ab380487dfa9b60f767a769538d8e3ee8977"
+      ]
+    },
+    "schedule": {
+      "warmup_fraction": 0.05,
+      "decay": "cosine",
+      "effective_batch_size": 2
+    },
+    "objective": {
+      "mel": "masked L1 over valid Mel frames; weight 1.0 in both arms",
+      "waveform": "multi-resolution STFT spectral convergence + log-magnitude L1",
+      "stft_weight": 0.1,
+      "delta": "masked L1 over adjacent Mel frame differences (lag 2); weight 1.0 in the delta arm",
+      "delta_weight": 1.0,
+      "delta_lag_frames": 2,
+      "stft_ffts": [
+        512,
+        1024,
+        2048
+      ],
+      "stft_hop": "n_fft // 4",
+      "waveform_target": "clean 24 kHz waveform; common real prefix only",
+      "vocoder": "frozen charactr/vocos-mel-24khz backbone+head; decode() not used",
+      "padding": "per-clip HuBERT encoding; padding masked in Mel; no padded/edge STFT frames",
+      "best_selection": "validation Mel L1 (same criterion in both arms)"
+    },
+    "batch_schedule": {
+      "sha256": "ffdb00f11add2f43a5a442573ca313152691431b5f35f6e3daca13990d2e75b6",
+      "updates": 1,
+      "batch_size": 2,
+      "seed": 24001
+    },
+    "device": "cuda:0",
+    "torch_version": "2.11.0+cu130"
+  },
+  "arms": {
+    "delta": {
+      "arm": "delta",
+      "directory": "/data/wsl/语音信息合成/实验/损失对照-帧差-001/smoke-001/delta",
+      "updates": 1,
+      "final_train_loss": 1.1130869388580322,
+      "final_validation": {
+        "loss": 0.912997305393219,
+        "mel_loss": 0.4645392894744873,
+        "stft_loss": null,
+        "delta_loss": 0.4484580159187317,
+        "mel_frames": 1093,
+        "stft_samples": 0,
+        "delta_pairs": 1089
+      },
+      "best_loss": 0.4645392894744873,
+      "best_update": 1,
+      "last_checkpoint": "/data/wsl/语音信息合成/实验/损失对照-帧差-001/smoke-001/delta/last.pt",
+      "last_sha256": "04d780069cfa4bf80c5788658a3ab8f2da2bcfe75c8aae20d12067a9bd5ec8d0",
+      "best_checkpoint": "/data/wsl/语音信息合成/实验/损失对照-帧差-001/smoke-001/delta/best.pt",
+      "best_sha256": "04d780069cfa4bf80c5788658a3ab8f2da2bcfe75c8aae20d12067a9bd5ec8d0"
+    }
+  },
+  "batch_digests": {
+    "schedule_sha256": "ffdb00f11add2f43a5a442573ca313152691431b5f35f6e3daca13990d2e75b6",
+    "count": 1,
+    "first": "15d5b70f4ece2fc1d902b4dcd769a8024779c36645907af0e2216042e2d20ff1",
+    "last": "15d5b70f4ece2fc1d902b4dcd769a8024779c36645907af0e2216042e2d20ff1",
+    "single_arm": true
+  },
+  "elapsed_seconds": 8.746670722961426
+}

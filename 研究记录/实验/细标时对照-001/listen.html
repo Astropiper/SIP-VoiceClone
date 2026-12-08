@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐字听标工作台</title>
+<style>
+:root{color-scheme:dark;--bg:#141916;--panel:#1c231e;--ink:#f3f2e8;--muted:#b9c6b7;--line:#687767;--accent:#c9f08e;--deep:#223519;--warn:#ffcf91;--s: .5rem;--mono:ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 'Noto Sans CJK SC','Microsoft YaHei',sans-serif}button,input,select{font:inherit;color:inherit}button,select,input:not([type=range]){border:1px solid var(--line);border-radius:.4rem;background:var(--panel);padding:.45rem .65rem}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button:not(:disabled):hover{border-color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}
+header,main,footer{max-width:1160px;margin:auto;padding:1.25rem clamp(.75rem,4vw,2rem)}header{display:flex;justify-content:space-between;gap:1rem;align-items:end;padding-bottom:.5rem}h1,h2,p{margin:0}h1{font-family:'Noto Serif CJK SC',Songti,serif;font-size:clamp(1.9rem,4vw,3rem);letter-spacing:.06em}h2{font-size:1rem}.eyebrow,.clock,.count,.char,.index{font-family:var(--mono)}.eyebrow{letter-spacing:.14em;color:var(--accent);font-size:.85rem}.muted,footer{color:var(--muted)}
+nav,.toolbar,.actions,.rowhead{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s)}nav{margin-bottom:1rem}nav button[aria-current=true]{background:var(--deep);border-color:var(--accent);color:var(--accent)}.workspace{border:1px solid var(--line);padding:clamp(.6rem,2vw,1.25rem);border-radius:.75rem;background:var(--panel)}.toolbar,.rowhead{justify-content:space-between}.clock{font-size:1.25rem;color:var(--accent)}canvas{display:block;width:100%;height:clamp(106px,17vh,185px);border:1px solid var(--line);border-radius:.35rem;cursor:crosshair;background:var(--bg);margin-top:.75rem}input[type=range]{width:100%;accent-color:var(--accent);margin:.5rem 0}.actions{margin-top:.75rem}.primary{background:var(--accent);color:#1c2717;font-weight:700;border-color:var(--accent)}
+.editor{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,310px);gap:1rem;margin-top:1rem}.words{display:flex;flex-wrap:wrap;gap:.35rem;align-content:start;padding-top:.65rem}.char{min-width:2.55rem;min-height:2.8rem;padding:.2rem .25rem;font-size:1.15rem;line-height:1.12}.char small{display:block;font: .65rem var(--mono);color:var(--muted)}.char[aria-current=true]{background:var(--deep);border-color:var(--accent);color:var(--accent)}.detail{border-left:1px solid var(--line);padding-left:1rem}.detail strong{font-family:'Noto Serif CJK SC',serif;font-size:2rem}.times{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.times label,#note{min-width:0}.times input,#note{width:100%;display:block}label{font-size:.9rem}[data-error=true]{color:var(--warn)}#status{margin-top:.6rem;overflow-wrap:anywhere}footer{font-size:.86rem;padding-top:0}kbd{font-family:var(--mono);border:1px solid var(--line);padding:0 .25rem;border-radius:.2rem}
+@media(max-width:650px){header{align-items:start;flex-direction:column;gap:.25rem}.editor{grid-template-columns:1fr}.detail{border-left:0;border-top:1px solid var(--line);padding:.65rem 0 0}}
+.review-only{display:none}body[data-review=true] .review-only{display:revert}body[data-review=true] .manual-only{display:none}.verdicts{display:grid;grid-template-columns:1fr 1fr;gap:var(--s);margin:.65rem 0}.verdicts button[aria-pressed=true]{background:var(--deep);border-color:var(--accent);color:var(--accent);font-weight:700}#machine-times{font-family:var(--mono);color:var(--accent);font-size:.9rem}#readback{min-height:1.55em}
+@media(max-width:370px){.verdicts{grid-template-columns:1fr}}
+</style>
+<script src="listen.js" defer></script>
+</head>
+<body>
+<header><div><p id="eyebrow" class="eyebrow">人工校准 / 01—06</p><h1>逐字听标工作台</h1><p class="muted" id="intro">只听原音，不对照机器时间。</p></div><p id="overall" class="count"></p></header>
+<main>
+<nav id="clips" aria-label="选择录音"></nav>
+<p id="loading" role="status">正在读取私有标注包…</p>
+<section class="workspace" id="workspace" hidden>
+<h2 id="clip-title"></h2>
+<div class="toolbar"><span id="clock" class="clock">0.000 s</span><div class="actions"><button id="play">播放</button><label>速度 <select id="speed"><option value="1">原速</option><option value="0.75">0.75 倍</option><option value="0.5">0.5 倍</option></select></label><label>放大 <select id="zoom"><option value="1">全段</option><option value="2">2 秒内</option><option value="4">1 秒内</option></select></label></div></div>
+<canvas id="wave" aria-hidden="true"></canvas>
+<label for="seek" class="muted">播放位置（秒）</label><input id="seek" type="range" min="0" max="0" step="0.001" value="0"><audio id="audio" preload="auto"></audio>
+<div class="actions"><button id="back10">−10 毫秒</button><button id="next10">+10 毫秒</button><button id="listen">重听当前位置附近</button><button id="loop" class="manual-only" aria-pressed="false">循环听所标区间</button></div>
+<div class="editor"><section><h2 id="word-heading">点一个字开始标</h2><p class="muted" id="word-help">有「✓」表示已填起止，「?」表示有备注。</p><div class="words" id="words"></div></section>
+<section class="detail" aria-label="所选字的标注"><div class="rowhead"><span>第 <span id="position" class="index"></span> 字 <strong id="selected"></strong></span><div class="actions"><button id="prev-word">上一个</button><button id="next-word">下一个</button></div></div>
+<div class="manual-only">
+<div class="times"><label>起点（秒）<input id="start" inputmode="decimal" autocomplete="off"></label><label>终点（秒）<input id="end" inputmode="decimal" autocomplete="off"></label></div>
+<div class="actions"><button id="mark-start">记当前起点</button><button id="mark-end">记当前终点</button></div>
+<label>备注<input id="note" list="notes" maxlength="180" autocomplete="off"></label><datalist id="notes"><option>不确定</option><option>听不清</option><option>没念</option></datalist>
+<button id="uncertain">标为不确定</button>
+</div>
+<div class="review-only">
+<p id="machine-times"></p>
+<div class="actions"><button id="listen-cut" class="primary">只听机器切出的字</button><button id="listen-context">连前后一起听</button><button id="stop-cut" disabled>停止</button></div>
+<p class="muted" id="readback" aria-live="polite"></p>
+<p>开头或结尾听起来被切掉，或带进别的字？选对应按钮。</p>
+<div class="verdicts" aria-label="起止判断">
+<button data-verdict="correct" aria-pressed="false">起止都对</button><button data-verdict="start" aria-pressed="false">起点不对</button><button data-verdict="end" aria-pressed="false">终点不对</button><button data-verdict="both" aria-pressed="false">起止都不对</button><button data-verdict="uncertain" aria-pressed="false">不确定</button>
+</div>
+</div>
+<div class="actions"><button class="primary" id="save">保存本段</button></div></section></div>
+<p id="status" role="status" aria-live="polite"></p>
+</section></main>
+<footer id="help">点击波形找位置。<kbd>空格</kbd> 播放或暂停，<kbd>I</kbd> 记起点，<kbd>O</kbd> 记终点。拿不准可留空并写备注；切换录音前先保存。</footer>
+</body></html>

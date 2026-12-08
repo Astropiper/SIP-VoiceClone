@@ -1,0 +1,100 @@
+{
+  "public_corpus": "ManDi Beijing Word List 1; partial author-reviewed sonorant edges, not a fully hand-segmented corpus",
+  "expected_clips": 30,
+  "expected_words": 120,
+  "author_changed_eligible_edges": 117,
+  "primary": {
+    "n": 105,
+    "speakers": 3,
+    "moved": 91,
+    "before": {
+      "median_ms": 76.685,
+      "p90_ms": 143.991,
+      "mean_ms": 141.777,
+      "within_25ms": 12
+    },
+    "after": {
+      "median_ms": 29.892,
+      "p90_ms": 83.555,
+      "mean_ms": 101.911,
+      "within_25ms": 45
+    },
+    "towards": 70,
+    "farther": 21,
+    "in25_to_out": 6,
+    "out25_to_in": 39
+  },
+  "by_side": {
+    "start": {
+      "n": 12,
+      "speakers": 3,
+      "moved": 1,
+      "before": {
+        "median_ms": 28.967,
+        "p90_ms": 65.349,
+        "mean_ms": 33.156,
+        "within_25ms": 3
+      },
+      "after": {
+        "median_ms": 28.967,
+        "p90_ms": 65.349,
+        "mean_ms": 31.988,
+        "within_25ms": 3
+      },
+      "towards": 1,
+      "farther": 0,
+      "in25_to_out": 0,
+      "out25_to_in": 0
+    },
+    "end": {
+      "n": 93,
+      "speakers": 3,
+      "moved": 90,
+      "before": {
+        "median_ms": 78.761,
+        "p90_ms": 146.691,
+        "mean_ms": 155.793,
+        "within_25ms": 9
+      },
+      "after": {
+        "median_ms": 30.788,
+        "p90_ms": 87.329,
+        "mean_ms": 110.933,
+        "within_25ms": 42
+      },
+      "towards": 69,
+      "farther": 21,
+      "in25_to_out": 6,
+      "out25_to_in": 39
+    }
+  },
+  "all_revised_tier_secondary": {
+    "n": 216,
+    "speakers": 3,
+    "moved": 124,
+    "before": {
+      "median_ms": 37.201,
+      "p90_ms": 135.322,
+      "mean_ms": 108.727,
+      "within_25ms": 50
+    },
+    "after": {
+      "median_ms": 27.827,
+      "p90_ms": 74.486,
+      "mean_ms": 84.555,
+      "within_25ms": 92
+    },
+    "towards": 93,
+    "farther": 31,
+    "in25_to_out": 8,
+    "out25_to_in": 50
+  },
+  "rejected_clip_reasons": {
+    "BEI_008-09": "oov",
+    "BEI_011-09": "oov",
+    "BEI_015-13": "oov"
+  },
+  "invalid_proposed_words": 1,
+  "gate": false,
+  "model_sha256": "31be61b1c0e08e7545ebf8a72d1272f1e1d9e94ae7e67cac1ec529378194e02f"
+}
