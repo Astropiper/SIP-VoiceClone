@@ -1,0 +1,36 @@
+{
+  "arm": "fusion",
+  "steps": 300000,
+  "seed": 29,
+  "batch_size": 2,
+  "sampler": "natural",
+  "weights_sha256": null,
+  "train_sha256": "9c3fcc27c42f36e7b76bde061d2e6fd8cd2cff7ae8c4fca82be622f9d54b0fac",
+  "valid_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034",
+  "model_config": {
+    "acoustic_dim": 1536,
+    "width": 256,
+    "layers": 6
+  },
+  "sources": {
+    "/data/wsl/语音信息合成/实验/第三步后续长训-T31-001/experiment.py": "2cb5ab68a32e2e1bda6491de2d2a842e7925c108ac0f8bb469a6218d7f4577e2",
+    "/data/wsl/语音信息合成/程序/SIP-VoiceClone/tts/hubert.py": "ceb93ff4f14528fef8adb06fcc3e05279a213ae206daccacb98046476597c23c",
+    "/data/wsl/语音信息合成/程序/SIP-VoiceClone/tts/mel.py": "03dd3d8df629f9058ba6c5879229259f29f3f9a3d36130721d5e8dece56d32e3",
+    "/data/wsl/语音信息合成/程序/SIP-VoiceClone/tts/data.py": "5d52d48f34e0619ad601a9f7b2a03ca0cbbce270680724277073f23266d3dced",
+    "/data/wsl/语音信息合成/实验/第三步后续长训-T31-001/experiment_extend.py": "fee4d610b89f0948fdf9c8ed0071c7b539105af9ca861121d6b89e42c947fc94"
+  },
+  "parent": {
+    "sha256": "4152a6e9e8755cf3a3f8507b3f26cdfaef4b4dc9f7429c80da5969a9cb72b879",
+    "update": 185000,
+    "best_loss": 0.38547734400858663,
+    "contract_steps": 200000
+  },
+  "lr_schedule": {
+    "kind": "cosine",
+    "start_step": 185000,
+    "target_step": 300000,
+    "peak": 2e-05,
+    "end": 0.0
+  },
+  "deadline": 1796652480.0
+}

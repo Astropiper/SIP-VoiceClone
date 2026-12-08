@@ -1,0 +1,9 @@
+{
+  "checkpoint": "runs/fusion-200k-natural/best.pt",
+  "checkpoint_sha256": "4152a6e9e8755cf3a3f8507b3f26cdfaef4b4dc9f7429c80da5969a9cb72b879",
+  "update": 185000,
+  "arm": "fusion",
+  "clips": 1376,
+  "frame_weighted_mel_l1": 0.3854773429000601,
+  "manifest_sha256": "17f2761a59e66e960b093ff25f4e1d10a002749b3adf19fc6dbff011e553c034"
+}

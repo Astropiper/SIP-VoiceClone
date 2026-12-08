@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "catalog_clips": 25212,
+  "band_samples": {
+    "train": 2500,
+    "extra": 1000,
+    "valid": 1376,
+    "test": 569
+  }
+}

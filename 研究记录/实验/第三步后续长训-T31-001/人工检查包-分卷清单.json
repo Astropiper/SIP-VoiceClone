@@ -1,0 +1,71 @@
+{
+  "pages": [
+    {
+      "file": "manual-train-valid.html",
+      "group": "训练8+验证12",
+      "clips": 20
+    },
+    {
+      "file": "manual-test-001-050.html",
+      "group": "测试 1–50",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-051-100.html",
+      "group": "测试 51–100",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-101-150.html",
+      "group": "测试 101–150",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-151-200.html",
+      "group": "测试 151–200",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-201-250.html",
+      "group": "测试 201–250",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-251-300.html",
+      "group": "测试 251–300",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-301-350.html",
+      "group": "测试 301–350",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-351-400.html",
+      "group": "测试 351–400",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-401-450.html",
+      "group": "测试 401–450",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-451-500.html",
+      "group": "测试 451–500",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-501-550.html",
+      "group": "测试 501–550",
+      "clips": 50
+    },
+    {
+      "file": "manual-test-551-569.html",
+      "group": "测试 551–569",
+      "clips": 19
+    }
+  ],
+  "test_clips": 569,
+  "chunk": 50
+}

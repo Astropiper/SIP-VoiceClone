@@ -1,0 +1,77 @@
+{
+  "exported": "2026-12-07T13:26:49.650Z",
+  "votes": [
+    {
+      "index": 1,
+      "key": "4dd287fce6346d6348692d3d1cfb31816ce0b21a7319cbf7b9370ba96762078e",
+      "duration_s": 2.937,
+      "noise_甲": "1",
+      "noise_乙": "1",
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 2,
+      "key": "0a51806fbce0cbcfc283b91ce722bc9cfe5359a63b712afb95f5e182d1443b85",
+      "duration_s": 2.217,
+      "noise_甲": "3",
+      "noise_乙": "2",
+      "vote": "乙",
+      "note": ""
+    },
+    {
+      "index": 3,
+      "key": "6c1d2cca0e74daab90423a177344ca79b4ae0beb2e24ba0c88954790c797a168",
+      "duration_s": 5.044,
+      "noise_甲": "0",
+      "noise_乙": "0",
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 4,
+      "key": "89f63febcfe4087d5ef359acd6c767d0f4904879a0a8bcc31f836d877afc0bb6",
+      "duration_s": 1.505,
+      "noise_甲": "0",
+      "noise_乙": "0",
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 5,
+      "key": "b41cc8be9449a8cefc8d93363c07fb8e23f8321ef90c580e676512aedd493d37",
+      "duration_s": 4.699,
+      "noise_甲": "1",
+      "noise_乙": "1",
+      "vote": "乙",
+      "note": ""
+    },
+    {
+      "index": 6,
+      "key": "cb76352a9f40564750595ea2ab805d32051b8e346e1f51dcd731efc4dd03face",
+      "duration_s": 9.963,
+      "noise_甲": "1",
+      "noise_乙": "1",
+      "vote": "乙",
+      "note": ""
+    },
+    {
+      "index": 7,
+      "key": "7451dd546d972809feed34ed7c6799ed08f166d7e3fcc20f57150f92e220fe40",
+      "duration_s": 3.808,
+      "noise_甲": "0",
+      "noise_乙": "0",
+      "vote": "乙",
+      "note": ""
+    },
+    {
+      "index": 8,
+      "key": "fedb445395db8bd1cd3518cd8d30d17751c48ff9b1be6f3dbe66951adb68dea7",
+      "duration_s": 4.777,
+      "noise_甲": "2",
+      "noise_乙": "2",
+      "vote": "tie",
+      "note": ""
+    }
+  ]
+}

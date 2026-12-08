@@ -1,0 +1,269 @@
+{
+  "note": "old100k = 同数据100k；A185k = 种子29；B190k = 种子30",
+  "clips": [
+    {
+      "index": 1,
+      "key": "4dd287fce6346d6348692d3d1cfb31816ce0b21a7319cbf7b9370ba96762078e",
+      "duration_s": 2.937,
+      "text": "哎呀,你们这么一说,我本来不想去看了,我更好奇的。",
+      "mapping": {
+        "A": "A185k",
+        "B": "old100k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 2,
+      "key": "c8a30ecff01f87c2b019dd0db90edeea5a9c46d44a7390202c5465a5250508e3",
+      "duration_s": 2.787,
+      "text": "那这样,我们岂不是可以去很多没去过地方了?",
+      "mapping": {
+        "A": "A185k",
+        "B": "old100k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 3,
+      "key": "4790edef3a9c26220b9d6bd01b8e19c93cc0874011c7aa1556e3b168b5670d86",
+      "duration_s": 2.547,
+      "text": "就是说,有些东西也不用有职业滤镜的。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 4,
+      "key": "89f63febcfe4087d5ef359acd6c767d0f4904879a0a8bcc31f836d877afc0bb6",
+      "duration_s": 1.505,
+      "text": "直接感谢这个月榜,好吧。",
+      "mapping": {
+        "A": "A185k",
+        "B": "old100k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 5,
+      "key": "466e8aea614ec195b7555bc51dfb9acee3f7fdabb4077db115dc4f39938ad061",
+      "duration_s": 2.086,
+      "text": "烤烤,我都变得更香了。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 6,
+      "key": "42727b831fa8293e2f1d5393364ff07c451431e20f76dad87951b2725eb8c9d6",
+      "duration_s": 2.516,
+      "text": "然后我睡到它不红了就可以了,是吧?",
+      "mapping": {
+        "A": "old100k",
+        "B": "A185k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 7,
+      "key": "d5540728d9d5f361f92f11c3ff030f713e99eecc5e8db475c16f47e28befabee",
+      "duration_s": 4.809,
+      "text": "果然是大猫带三只小猫。你觉得三个孩子以后谁成就最高?肯定是丫丫呀。",
+      "mapping": {
+        "A": "old100k",
+        "B": "A185k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 8,
+      "key": "fedb445395db8bd1cd3518cd8d30d17751c48ff9b1be6f3dbe66951adb68dea7",
+      "duration_s": 4.777,
+      "text": "啊,总体不亏是吧?那也还行吧,只是说现在工资。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 9,
+      "key": "7451dd546d972809feed34ed7c6799ed08f166d7e3fcc20f57150f92e220fe40",
+      "duration_s": 3.808,
+      "text": "好羡慕呀!哪一天我一登接到上海民航的广告就好了。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 10,
+      "key": "2f5587e953a92416d73abe4508f60dffdd45471dd26feaea88e620048fa6e375",
+      "duration_s": 4.308,
+      "text": "哦,大家都觉得音符乱,其实不是啊,音格音符的审核非常严格。",
+      "mapping": {
+        "A": "old100k",
+        "B": "B190k",
+        "C": "A185k"
+      }
+    },
+    {
+      "index": 11,
+      "key": "8eb29d3ae256988784507bf55eba406a1f872509293ef9bb482fdcc725fb1df2",
+      "duration_s": 3.966,
+      "text": "对对,喝口水,一会儿弹幕游戏的时候再吃一片金嗓子。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 12,
+      "key": "c571e63cd83ea218d89982b9551850675ca1394e22687cd388ad62bbd833d229",
+      "duration_s": 3.414,
+      "text": "着急吗?不着急的话,就明后天再抽了。",
+      "mapping": {
+        "A": "old100k",
+        "B": "B190k",
+        "C": "A185k"
+      }
+    },
+    {
+      "index": 13,
+      "key": "54c7bddee2747ecedfc94c86e7c0260a0ac9d77c26c9f98476dfb37cd4d345da",
+      "duration_s": 5.549,
+      "text": "哦,就是这么写啊,反正我不敢去对方,让他去就得了呗。两个人玩不就是这种作用吗?",
+      "mapping": {
+        "A": "B190k",
+        "B": "old100k",
+        "C": "A185k"
+      }
+    },
+    {
+      "index": 14,
+      "key": "315bccfdfdbac21d0993a7d8c051909be433947d03661fd4955a93db23a84263",
+      "duration_s": 5.829,
+      "text": "就是可能怎么的就跳闸了呗,我没有想到是漏电了,所以我合闸了之后,家里的电又断了一次。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 15,
+      "key": "78851dcb4f29d81c31786215b31a33bdab1f6dd5911c0d6e0a5749ed8b3ace3f",
+      "duration_s": 5.359,
+      "text": "嗯,主机和取暖器,但是这两个不,我不放在一个电源上,不放在一个插排上。",
+      "mapping": {
+        "A": "B190k",
+        "B": "old100k",
+        "C": "A185k"
+      }
+    },
+    {
+      "index": 16,
+      "key": "5a359daafc4c52b75d7124dda512477c4953c1cb7ba1aaf0b9aed06f852c85c6",
+      "duration_s": 5.599,
+      "text": "因为其实上中学的时候都没有什么机会喝奶茶,然后那个假期喝了好多奶茶。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 17,
+      "key": "6c1d2cca0e74daab90423a177344ca79b4ae0beb2e24ba0c88954790c797a168",
+      "duration_s": 5.044,
+      "text": "想死我了,干嘛去干嘛了?最近去哪儿了?都没有看我。",
+      "mapping": {
+        "A": "B190k",
+        "B": "old100k",
+        "C": "A185k"
+      }
+    },
+    {
+      "index": 18,
+      "key": "561c203464fadbe58587e9ae06f5fb85be37e20dfa7fa364e4b617058b729bf8",
+      "duration_s": 6.839,
+      "text": "然后昨天大概就是聊了这一些,聊了聊了,我就觉得小时候做的事还是挺有意义的吧,至少留下东西了。",
+      "mapping": {
+        "A": "A185k",
+        "B": "B190k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 19,
+      "key": "c5129a55e4ba3c397e855f9a80a6c9b6e49e9005152fcea8e6be25a42cc54c51",
+      "duration_s": 11.759,
+      "text": "对,我说对对对,我就梦到有个女生吐在我课本的第一页,我梦到的,我梦到的,我不知道呀,我我不知道为什么做这个怪梦,我都忘记了。",
+      "mapping": {
+        "A": "B190k",
+        "B": "old100k",
+        "C": "A185k"
+      }
+    },
+    {
+      "index": 20,
+      "key": "f04e222533b213bd895093776f37bed3da8759c24658636deeb5cc6078ec4fe0",
+      "duration_s": 8.045,
+      "text": "我前两天真的是感觉天塌了,就是虽然做饭很好吃的,但做饭真的太消耗精力了,要站在那里。",
+      "mapping": {
+        "A": "B190k",
+        "B": "A185k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 21,
+      "key": "7edaf8777cdf82b3f7d27d59bb6c39abfd0685c4a7ae7f4cf727b1a16834f351",
+      "duration_s": 10.309,
+      "text": "就是呃,我我们一起玩那个三角洲是吧?然后呢就不能压力杀杀,然后完了之后,我给大家打一个评分是吗?",
+      "mapping": {
+        "A": "A185k",
+        "B": "old100k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 22,
+      "key": "cb76352a9f40564750595ea2ab805d32051b8e346e1f51dcd731efc4dd03face",
+      "duration_s": 9.963,
+      "text": "哪有人听《摇鸡王》助眠的呀?想象一下,一只剥了毛手的鸡在你旁边,我睡了吗?晚上好。",
+      "mapping": {
+        "A": "B190k",
+        "B": "A185k",
+        "C": "old100k"
+      }
+    },
+    {
+      "index": 23,
+      "key": "1b023ccb1224650f5e920ee0876c20767917c739ee7da6f38da0330127782ea2",
+      "duration_s": 10.436,
+      "text": "啊,我是机缘巧合留到毕业后考了。我不是了,我是当时不是在忙直播的事吗?我就不想学那么多课,所以我就留到毕业后再那个了。",
+      "mapping": {
+        "A": "old100k",
+        "B": "A185k",
+        "C": "B190k"
+      }
+    },
+    {
+      "index": 24,
+      "key": "86a640b3810a2a268526fdb7c58677c5ad0f11fcde1052c0805ca4c41f1350de",
+      "duration_s": 11.748,
+      "text": "然后我有个学期都没用它嘛,后来拿回拿回去用的时候,就拿回学校用的时候,发现,哎,发现,这好像有点坏了,但好像没有说很坏吧。",
+      "mapping": {
+        "A": "B190k",
+        "B": "A185k",
+        "C": "old100k"
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "exported": "2026-12-07T13:18:17.618Z",
+  "votes": [
+    {
+      "index": 1,
+      "key": "4dd287fce6346d6348692d3d1cfb31816ce0b21a7319cbf7b9370ba96762078e",
+      "duration_s": 2.937,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 2,
+      "key": "c8a30ecff01f87c2b019dd0db90edeea5a9c46d44a7390202c5465a5250508e3",
+      "duration_s": 2.787,
+      "vote": "B",
+      "note": ""
+    },
+    {
+      "index": 3,
+      "key": "4790edef3a9c26220b9d6bd01b8e19c93cc0874011c7aa1556e3b168b5670d86",
+      "duration_s": 2.547,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 4,
+      "key": "89f63febcfe4087d5ef359acd6c767d0f4904879a0a8bcc31f836d877afc0bb6",
+      "duration_s": 1.505,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 5,
+      "key": "466e8aea614ec195b7555bc51dfb9acee3f7fdabb4077db115dc4f39938ad061",
+      "duration_s": 2.086,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 6,
+      "key": "42727b831fa8293e2f1d5393364ff07c451431e20f76dad87951b2725eb8c9d6",
+      "duration_s": 2.516,
+      "vote": "C",
+      "note": ""
+    },
+    {
+      "index": 7,
+      "key": "d5540728d9d5f361f92f11c3ff030f713e99eecc5e8db475c16f47e28befabee",
+      "duration_s": 4.809,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 8,
+      "key": "fedb445395db8bd1cd3518cd8d30d17751c48ff9b1be6f3dbe66951adb68dea7",
+      "duration_s": 4.777,
+      "vote": "tie",
+      "note": "背景有电音"
+    },
+    {
+      "index": 9,
+      "key": "7451dd546d972809feed34ed7c6799ed08f166d7e3fcc20f57150f92e220fe40",
+      "duration_s": 3.808,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 10,
+      "key": "2f5587e953a92416d73abe4508f60dffdd45471dd26feaea88e620048fa6e375",
+      "duration_s": 4.308,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 11,
+      "key": "8eb29d3ae256988784507bf55eba406a1f872509293ef9bb482fdcc725fb1df2",
+      "duration_s": 3.966,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 12,
+      "key": "c571e63cd83ea218d89982b9551850675ca1394e22687cd388ad62bbd833d229",
+      "duration_s": 3.414,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 13,
+      "key": "54c7bddee2747ecedfc94c86e7c0260a0ac9d77c26c9f98476dfb37cd4d345da",
+      "duration_s": 5.549,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 14,
+      "key": "315bccfdfdbac21d0993a7d8c051909be433947d03661fd4955a93db23a84263",
+      "duration_s": 5.829,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 15,
+      "key": "78851dcb4f29d81c31786215b31a33bdab1f6dd5911c0d6e0a5749ed8b3ace3f",
+      "duration_s": 5.359,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 16,
+      "key": "5a359daafc4c52b75d7124dda512477c4953c1cb7ba1aaf0b9aed06f852c85c6",
+      "duration_s": 5.599,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 17,
+      "key": "6c1d2cca0e74daab90423a177344ca79b4ae0beb2e24ba0c88954790c797a168",
+      "duration_s": 5.044,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 18,
+      "key": "561c203464fadbe58587e9ae06f5fb85be37e20dfa7fa364e4b617058b729bf8",
+      "duration_s": 6.839,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 19,
+      "key": "c5129a55e4ba3c397e855f9a80a6c9b6e49e9005152fcea8e6be25a42cc54c51",
+      "duration_s": 11.759,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 20,
+      "key": "f04e222533b213bd895093776f37bed3da8759c24658636deeb5cc6078ec4fe0",
+      "duration_s": 8.045,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 21,
+      "key": "7edaf8777cdf82b3f7d27d59bb6c39abfd0685c4a7ae7f4cf727b1a16834f351",
+      "duration_s": 10.309,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 22,
+      "key": "cb76352a9f40564750595ea2ab805d32051b8e346e1f51dcd731efc4dd03face",
+      "duration_s": 9.963,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 23,
+      "key": "1b023ccb1224650f5e920ee0876c20767917c739ee7da6f38da0330127782ea2",
+      "duration_s": 10.436,
+      "vote": "tie",
+      "note": ""
+    },
+    {
+      "index": 24,
+      "key": "86a640b3810a2a268526fdb7c58677c5ad0f11fcde1052c0805ca4c41f1350de",
+      "duration_s": 11.748,
+      "vote": "tie",
+      "note": ""
+    }
+  ]
+}

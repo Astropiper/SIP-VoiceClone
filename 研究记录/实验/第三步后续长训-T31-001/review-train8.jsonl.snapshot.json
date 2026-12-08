@@ -1,0 +1,111 @@
+{
+  "clips": [
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/35c5bd851789e02ed4d0cb5a7b11c5d3aa6d8acf148ba86c0e26efb5cad1b2df.flac",
+      "text": "我没有九百米啊,呃,坏了,坏了。",
+      "source": "2025年06月17日14点场",
+      "segment_id": "b4a81e12f0ecd070",
+      "sha256": "07bdc62bd989acca8aa07561c6f41d60791e46b09407ada024c7281d7b2b81f3",
+      "pcm_sha256": "35c5bd851789e02ed4d0cb5a7b11c5d3aa6d8acf148ba86c0e26efb5cad1b2df",
+      "duration_s": 4.526,
+      "start_s": 20920.961,
+      "end_s": 20925.487,
+      "zip_member": "oldAudios/合集·砂纸大魔王录播合集②（剩下录播移至主账号）/【砂纸大魔王】20250617_14点场录播_和声音可爱的弟弟聊天吗.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/673bb5757c4d83c07001d790e88d69312e6a6cdcfeef32e48034989ec56388de.flac",
+      "text": "这个鸭老是跟着我,什么意思啊?我卡卡我一跳。",
+      "source": "2026年03月31日10点场",
+      "segment_id": "f6029529a19a6cd4",
+      "sha256": "254ef4590c81b7bce969cc9390f1a589f7dc9d2a203457ce9e94841e138ebb3f",
+      "pcm_sha256": "673bb5757c4d83c07001d790e88d69312e6a6cdcfeef32e48034989ec56388de",
+      "duration_s": 3.663,
+      "start_s": 2400.671,
+      "end_s": 2404.334,
+      "zip_member": "oldAudios/合集·砂纸大魔王录播合集①（剩下录播移至主账号）/【砂纸大魔王】20260331_10点场录播_是软软糯糯的弟弟.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/88b141553211c38155f31c9e056e430836a64d3e192e30fa64ede2a2b3f95731.flac",
+      "text": "哦,断了一盒《飞人》在明信片,你们都跟我一样走向不归路了。我现在都不抽了,我服了。",
+      "source": "2024年12月26日14点场",
+      "segment_id": "53d7d052ff4a3d39",
+      "sha256": "58a28811960c43f053879f4430d5a37036c96003bae81d6c9842d929aab3f9ac",
+      "pcm_sha256": "88b141553211c38155f31c9e056e430836a64d3e192e30fa64ede2a2b3f95731",
+      "duration_s": 10.299,
+      "start_s": 2718.03,
+      "end_s": 2728.329,
+      "zip_member": "oldAudios/合集·砂纸大魔王2024.12录播合集/【砂纸大魔王】20241226_14点场录播_【加班启动】可爱的弟弟.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/99eb980a8bd1264b1bfc54e242f752dc8ecca4096d0199259380eeb57482d36c.flac",
+      "text": "哎,没事的,没事的。我吃一顿,也不是每天每天吃。",
+      "source": "2024年05月11日19点场",
+      "segment_id": "e2f766c5f610a2f6",
+      "sha256": "7f34a495460a6a0021a2d0b1f7c6a351feee4457bb5bdf5b74f8d62ff0edbe70",
+      "pcm_sha256": "99eb980a8bd1264b1bfc54e242f752dc8ecca4096d0199259380eeb57482d36c",
+      "duration_s": 2.777,
+      "start_s": 7509.131,
+      "end_s": 7511.908,
+      "zip_member": "oldAudios/合集·砂纸大魔王2024.5录播合集/【砂纸大魔王】20240511_19点场录播_MBTI讨论回~陪伴型猫咪.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/bcae7e1102e177c0bbe4386e2967226af050c2634de369d1fab3f51765352689.flac",
+      "text": "你们都吃早餐了吗?没有吃的话,赶紧吃早餐喽。",
+      "source": "2024年11月24日10点场",
+      "segment_id": "872726dc3be5b2ac",
+      "sha256": "4b152c6f4990b59386dbf5f3e8c83dab3eb406189cbc5bd08cd82c1b4689b8ea",
+      "pcm_sha256": "bcae7e1102e177c0bbe4386e2967226af050c2634de369d1fab3f51765352689",
+      "duration_s": 3.345,
+      "start_s": 3811.553,
+      "end_s": 3814.898,
+      "zip_member": "oldAudios/合集·砂纸大魔王2024.11录播合集/【砂纸大魔王】20241124_10点场录播_你的可爱弟弟正在直播.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/bfcd7c5dafac901a47a6abe4000ee32a03f764842370c4d616da2bf2a5ffc540.flac",
+      "text": "呃,钢笔的,我们是直接画的钢笔,结果画的超烂。",
+      "source": "2024年12月18日22点场",
+      "segment_id": "044ae6f280260e71",
+      "sha256": "08ffeaf869756d6a068ea79b4fc21899b1e3f9d7469c75c6b5a7faac592391df",
+      "pcm_sha256": "bfcd7c5dafac901a47a6abe4000ee32a03f764842370c4d616da2bf2a5ffc540",
+      "duration_s": 4.163,
+      "start_s": 3282.841,
+      "end_s": 3287.004,
+      "zip_member": "oldAudios/合集·砂纸大魔王2024.12录播合集/【砂纸大魔王】20241218_22点场录播_靠谱的弟弟.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/全库训练数据-001/train-A-all/f25d0f1c7cfd7578fe2427397a13a83e82cd5fc5e8196197032f2c332524666a.flac",
+      "text": "但我不知道那个梗,让让我再找找,感觉也是一百多万点击了,但是我没找到。",
+      "source": "2024年09月30日20点场",
+      "segment_id": "7adffccffbba21b2",
+      "sha256": "fe87b1e4787d96e63f9d52ad419566b6e7cac2a64bd6ed3f8f96a7a67e10eee6",
+      "pcm_sha256": "f25d0f1c7cfd7578fe2427397a13a83e82cd5fc5e8196197032f2c332524666a",
+      "duration_s": 6.448,
+      "start_s": 5281.431,
+      "end_s": 5287.879,
+      "zip_member": "oldAudios/合集·砂纸大魔王2024.9录播合集/【砂纸大魔王】20240930_20点场录播_最后一天冲业绩猫.mp3",
+      "music_evidence": "machine_not_detected"
+    },
+    {
+      "audio": "/data/wsl/语音信息合成/实验/第三步扩量长训-T29-001/expand-6000/extra-audio/b1279a7b52c5cbf14c35bb49fec3f41fce56beb93216dd36845c6adf94beb9bb.flac",
+      "text": null,
+      "source": "2024年08月15日15点场",
+      "segment_id": "d0e3669cd5b8998e",
+      "sha256": "0b7949e3b9f8d56165bec3fe9c27ee1f4dceb865c350e21c7e55fef06936ee25",
+      "pcm_sha256": "b1279a7b52c5cbf14c35bb49fec3f41fce56beb93216dd36845c6adf94beb9bb",
+      "duration_s": 4.96,
+      "parent_start_s": 3387.061,
+      "parent_duration_s": 11.557,
+      "parent_frames": 1154,
+      "clean_start_frame": 638,
+      "clean_stop_frame": 1154,
+      "speech_frames": 432,
+      "music_evidence": "machine_re_verified_subbsegment"
+    }
+  ]
+}
