@@ -1,0 +1,350 @@
+{
+  "cases": [
+    {
+      "oid": "0004",
+      "index": 4,
+      "source": "2024年12月07日14点场",
+      "text": "吓我一跳,什么声音?",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0004-original.wav",
+          "duration": 1.472,
+          "active_rms": 0.09999998956918663,
+          "peak": 0.48297739028930664
+        },
+        "reference": {
+          "wav": "audio/processed/0004-reference.wav",
+          "duration": 1.472,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.49849027395248413
+        },
+        "final": {
+          "wav": "audio/processed/0004-final.wav",
+          "duration": 1.44,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.510185956954956
+        }
+      }
+    },
+    {
+      "oid": "0006",
+      "index": 6,
+      "source": "2024年12月07日14点场",
+      "text": "送点那个人气票啊!",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0006-original.wav",
+          "duration": 1.6213333333333333,
+          "active_rms": 0.10000000819563833,
+          "peak": 0.47197285294532776
+        },
+        "reference": {
+          "wav": "audio/processed/0006-reference.wav",
+          "duration": 1.6213333333333333,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.4976922869682312
+        },
+        "final": {
+          "wav": "audio/processed/0006-final.wav",
+          "duration": 1.696,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.4513895511627197
+        }
+      }
+    },
+    {
+      "oid": "0009",
+      "index": 9,
+      "source": "2025年02月04日19点场",
+      "text": "那没事,校友是八月才去吗?",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0009-original.wav",
+          "duration": 1.792,
+          "active_rms": 0.10000000819563833,
+          "peak": 0.480461061000824
+        },
+        "reference": {
+          "wav": "audio/processed/0009-reference.wav",
+          "duration": 1.792,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.5710272789001465
+        },
+        "final": {
+          "wav": "audio/processed/0009-final.wav",
+          "duration": 2.1226666666666665,
+          "active_rms": 0.09999999422579987,
+          "peak": 0.5099032521247864
+        }
+      }
+    },
+    {
+      "oid": "0008",
+      "index": 8,
+      "source": "2025年02月04日19点场",
+      "text": "忘,好像忘记荧光是什么样的。",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0008-original.wav",
+          "duration": 2.1333333333333333,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.45255613327026367
+        },
+        "reference": {
+          "wav": "audio/processed/0008-reference.wav",
+          "duration": 2.1333333333333333,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.42567178606987
+        },
+        "final": {
+          "wav": "audio/processed/0008-final.wav",
+          "duration": 1.9946666666666666,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.5173006057739258
+        }
+      }
+    },
+    {
+      "oid": "0007",
+      "index": 7,
+      "source": "2025年02月04日19点场",
+      "text": "很黑的地方,好像没有夜光啊。",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0007-original.wav",
+          "duration": 2.1973333333333334,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.5563955307006836
+        },
+        "reference": {
+          "wav": "audio/processed/0007-reference.wav",
+          "duration": 2.1973333333333334,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.6458424925804138
+        },
+        "final": {
+          "wav": "audio/processed/0007-final.wav",
+          "duration": 2.1973333333333334,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.5126726031303406
+        }
+      }
+    },
+    {
+      "oid": "0005",
+      "index": 5,
+      "source": "2024年12月07日14点场",
+      "text": "我一会儿差不多六点多我就下播了呢。",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0005-original.wav",
+          "duration": 3.6373333333333333,
+          "active_rms": 0.10000000819563833,
+          "peak": 0.7093651294708252
+        },
+        "reference": {
+          "wav": "audio/processed/0005-reference.wav",
+          "duration": 3.6373333333333333,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.7932075262069702
+        },
+        "final": {
+          "wav": "audio/processed/0005-final.wav",
+          "duration": 2.5813333333333333,
+          "active_rms": 0.09999999422579987,
+          "peak": 0.5656805038452148
+        }
+      }
+    },
+    {
+      "oid": "0001",
+      "index": 1,
+      "source": "2024年11月05日10点场",
+      "text": "然后呢?这班里面的一对情侣就纹身了。",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0001-original.wav",
+          "duration": 3.989333333333333,
+          "active_rms": 0.09999999422579987,
+          "peak": 0.5866323709487915
+        },
+        "reference": {
+          "wav": "audio/processed/0001-reference.wav",
+          "duration": 3.989333333333333,
+          "active_rms": 0.09999998491257316,
+          "peak": 0.561150848865509
+        },
+        "final": {
+          "wav": "audio/processed/0001-final.wav",
+          "duration": 2.816,
+          "active_rms": 0.09999999422579987,
+          "peak": 0.6821810007095337
+        }
+      }
+    },
+    {
+      "oid": "0003",
+      "index": 3,
+      "source": "2024年11月10日15点场",
+      "text": "然后又作息乱七八糟的,谁能想到我白天居然能起得来床呢?我昨天可是。",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0003-original.wav",
+          "duration": 5.322666666666667,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.7822616100311279
+        },
+        "reference": {
+          "wav": "audio/processed/0003-reference.wav",
+          "duration": 5.322666666666667,
+          "active_rms": 0.0999999988824129,
+          "peak": 0.7956129312515259
+        },
+        "final": {
+          "wav": "audio/processed/0003-final.wav",
+          "duration": 5.504,
+          "active_rms": 0.10000000353902572,
+          "peak": 0.5861206650733948
+        }
+      }
+    },
+    {
+      "oid": "0002",
+      "index": 2,
+      "source": "2024年11月10日15点场",
+      "text": "但是我梦到食堂人特别多,特别拥挤,那种感觉特别真实,特真实,啊,好明显的焦虑是吗?",
+      "order": [
+        "original",
+        "reference",
+        "final"
+      ],
+      "tracks": {
+        "original": {
+          "wav": "audio/processed/0002-original.wav",
+          "duration": 11.178666666666667,
+          "active_rms": 0.10000000819563833,
+          "peak": 0.6634937524795532
+        },
+        "reference": {
+          "wav": "audio/processed/0002-reference.wav",
+          "duration": 11.178666666666667,
+          "active_rms": 0.09999999422579987,
+          "peak": 0.7553300857543945
+        },
+        "final": {
+          "wav": "audio/processed/0002-final.wav",
+          "duration": 6.602666666666667,
+          "active_rms": 0.10000000819563833,
+          "peak": 0.6642416715621948
+        }
+      }
+    }
+  ],
+  "long": [
+    {
+      "id": "dev-long-01",
+      "chars": 80,
+      "text": "今天我们继续谈上次留下的问题。先把要讲的内容整理清楚，再决定录音应该怎么做。文字看起来很简单，真正读出来才会发现哪里不顺。等每一段都改好以后，大家再从头听一遍。",
+      "wav": "audio/processed/dev-long-01-final.wav",
+      "duration": 13.007333333333333,
+      "active_rms": 0.0999999988824129,
+      "peak": 0.7178968787193298
+    },
+    {
+      "id": "dev-long-02",
+      "chars": 78,
+      "text": "下午的会议开了很久，大家讨论了不少细节。有人担心时间太紧，有人觉得材料还没有准备好。我把这些问题记在本子上。回家以后再逐条检查，争取明天给出一个合适的方案。",
+      "wav": "audio/processed/dev-long-02-final.wav",
+      "duration": 13.444666666666667,
+      "active_rms": 0.0999999988824129,
+      "peak": 0.7479571104049683
+    },
+    {
+      "id": "dev-long-03",
+      "chars": 80,
+      "text": "昨天我去了一趟书店，本来只想随便看看。店里人不多，我坐在角落读了很久。直到外面天色渐暗，才发现自己已经在那里待了一个下午。我买下那本书，心里想着回去还要继续读。",
+      "wav": "audio/processed/dev-long-03-final.wav",
+      "duration": 13.05,
+      "active_rms": 0.09999999422579987,
+      "peak": 0.6524871587753296
+    },
+    {
+      "id": "dev-long-04",
+      "chars": 71,
+      "text": "周末我们把房间重新整理了一遍。旧书放回书架，衣服叠整齐放进柜子里。窗户擦干净以后，屋里一下子亮了很多。下午朋友来做客，我们坐在客厅里喝茶聊天。",
+      "wav": "audio/processed/dev-long-04-final.wav",
+      "duration": 12.378,
+      "active_rms": 0.1000000128522507,
+      "peak": 0.5726208686828613
+    },
+    {
+      "id": "dev-long-05",
+      "chars": 77,
+      "text": "早晨的公园很安静，只有一些人在散步。我沿着湖边慢慢走，看见水中有几只小鸭子。太阳升起来以后，人渐渐多了起来。我们在长椅上休息了一会儿，然后一起回家吃早饭。",
+      "wav": "audio/processed/dev-long-05-final.wav",
+      "duration": 12.804666666666666,
+      "active_rms": 0.09999999422579987,
+      "peak": 0.6948865652084351
+    },
+    {
+      "id": "dev-long-06",
+      "chars": 83,
+      "text": "这次活动的安排和以前不太一样。上午先请老师介绍基本情况，然后由各组提出自己的问题。下午把讨论结果汇总，再挑出需要继续解决的部分。希望大家不要着急，认真把每个环节做好。",
+      "wav": "audio/processed/dev-long-06-final.wav",
+      "duration": 13.69,
+      "active_rms": 0.1000000128522507,
+      "peak": 0.6347192525863647
+    },
+    {
+      "id": "dev-long-07",
+      "chars": 79,
+      "text": "天气预报说今天可能会下雨，我出门时带了一把伞。走到车站才发现，天空已经慢慢放晴。回来的路上有人问我为什么还拿着伞。我笑着说，带了不用，总比需要的时候没有要好。",
+      "wav": "audio/processed/dev-long-07-final.wav",
+      "duration": 12.666,
+      "active_rms": 0.1000000128522507,
+      "peak": 0.6488280892372131
+    }
+  ],
+  "page": "最终配置-完整句试听.html",
+  "bytes": 11848320
+}
